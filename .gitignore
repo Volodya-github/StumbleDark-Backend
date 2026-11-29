@@ -1,0 +1,7 @@
+node_modules/
+.env
+local-037*.log
+users-037.json
+users-037.json.tmp
+
+*.before-vzleague.js

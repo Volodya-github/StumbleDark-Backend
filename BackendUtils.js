@@ -59,7 +59,7 @@ const BackendUtils = {
 class Database {
   constructor() {
     this.mongoUri = process.env.mongoUri;
-    this.dbName = 'StumbleDark';
+    this.dbName = process.env.MONGODB_DB || 'VZLeague';
     this.client = null;
     this.db = null;
     this.collections = {

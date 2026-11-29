@@ -1,0 +1,30 @@
+Render deployment for VZLeague 0.37
+
+Repository: https://github.com/Volodya-github/StumbleDark-Backend
+Deployment branch: render-vzleague
+Blueprint: render.yaml
+Runtime: Node.js 24
+Plan: Free
+Region: Frankfurt
+Build command: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+Start command: npm start
+Health check: /health
+
+Set mongoUri as a secret Render environment variable using the local .env value.
+Set MONGODB_DB to VZLeague. Render supplies PORT automatically.
+Account records and unique three-digit IDs persist in MongoDB across redeploys.
+Never upload .env, users-037.json, local logs, signing keys, or APK files to the repository.
+
+Once the Render service is created:
+1. Verify its public /health endpoint returns ok=true.
+2. Verify /shared/1/default returns the 0.37 catalog with only SKIN1/SKIN2 free.
+3. Update the Android APK to the actual HTTPS hostname and port 443, then sign and test it.
+The current APK still points to the local PC until that final URL is available.
+
+Free Render services sleep after 15 minutes without traffic and can take about a minute to wake.
+Open the health URL and wait for ok=true before launching the game after an idle period.
+
+Official documentation:
+https://render.com/docs/deploy-node-express-app
+https://render.com/docs/free
+https://render.com/docs/blueprint-spec

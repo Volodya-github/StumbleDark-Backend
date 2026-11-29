@@ -1,0 +1,72 @@
+'use strict';
+// VZLeague 0.37 compatibility service. Accounts persist in MongoDB.
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const shared = require('./shared-037.json');
+require('dotenv').config({path:path.join(__dirname,'.env'),quiet:true});
+const {MongoClient}=require('mongodb');
+const {AccountStore}=require('./accounts-037');
+let accounts;
+const client=new MongoClient(process.env.mongoUri,{serverSelectionTimeoutMS:15000});
+function send(res, status, value) { const body=typeof value==='string'?value:JSON.stringify(value); res.writeHead(status, {'Content-Type':typeof value==='string'?'text/plain; charset=utf-8':'application/json; charset=utf-8','Content-Length':Buffer.byteLength(body)}); res.end(body); }
+const server = http.createServer(async (req,res) => {
+ const url = new URL(req.url,'http://localhost'); const route=url.pathname; let body={};
+ try {
+  const chunks=[]; let size=0; for await(const c of req) { size+=c.length; if(size>1048576) {send(res,413,{error:'Request too large'});return;} chunks.push(c); }
+  let raw=Buffer.concat(chunks); const enc=req.headers['content-encoding'];
+  if(raw.length && enc==='gzip') raw=zlib.gunzipSync(raw);
+  if(raw.length && enc==='br') raw=zlib.brotliDecompressSync(raw);
+  if(raw.length) body=JSON.parse(raw.toString('utf8'));
+  console.log(new Date().toISOString(),req.method,route);
+  if(route==='/health') {
+   try {await client.db(process.env.MONGODB_DB||'VZLeague').command({ping:1},{timeoutMS:3000});return send(res,200,{ok:true,clientVersion:'0.37',mode:'vzleague-mongo'});}
+   catch {return send(res,503,{ok:false,error:'Database unavailable'});}
+  }
+  if(route==='/onlinecheck'||route==='/api/v1/ping') return send(res,200,'OK');
+  if(route.startsWith('/shared/')||route==='/user/config') return send(res,200,shared);
+  if(route==='/api/maintenance') return send(res,200,{maintenance:false});
+  if(route==='/api/update-required') return send(res,200,{updateRequired:false,requiredVersion:'0.37'});
+  let auth={}; try {auth=JSON.parse(req.headers.authorization||'{}');}catch{}
+  const device=body.DeviceId||auth.DeviceId;
+  if(route==='/user/login') {
+   if(!device) return send(res,400,{error:'DeviceId is required'});
+   const u=await accounts.login(device);return send(res,200,{User:u});
+  }
+  if(route==='/user/news'||route==='/news/getall') return send(res,200,{News:[],Version:0});
+  if(route==='/servers'||route.startsWith('/servers/')) return send(res,200,[]);
+  if(route.startsWith('/highscore/')) return send(res,200,[]);
+  if(route==='/analytics') return send(res,200,{});
+  const u=await accounts.find(device,auth.Id);
+  if(route==='/user/refresheconomy'||route==='/user/update') {
+   if(!u)return send(res,401,{error:'Login required'});return send(res,200,{User:u});
+  }
+  if(route==='/user/updateusername') {
+   if(!u)return send(res,401,{error:'Login required'});
+   return send(res,200,{User:u}); // League names are assigned by the server.
+
+  }
+  console.log('UNHANDLED',route);return send(res,404,{error:'Route not implemented for the local menu',route});
+ } catch(err) {console.error('Request failed:',err.code||err.name);if(!res.headersSent)send(res,err.code==='IDS_EXHAUSTED'?503:400,{error:err.code==='IDS_EXHAUSTED'?'No three-digit IDs remain':'Invalid request'});else res.end();}
+});
+async function start() {
+ await client.connect();
+ const db=client.db(process.env.MONGODB_DB||'VZLeague');accounts=new AccountStore(db,shared);await accounts.init();
+ const legacyFile=path.join(__dirname,'users-037.json');
+ const migrations=db.collection('Migrations037');
+ if(fs.existsSync(legacyFile)&&!await migrations.findOne({_id:'local-users-v1'})) {
+  await accounts.migrate(JSON.parse(fs.readFileSync(legacyFile,'utf8')));
+  await migrations.updateOne({_id:'local-users-v1'},{$set:{completedAt:new Date()}},{upsert:true});
+ }
+ server.listen(Number(process.env.PORT||8080),'0.0.0.0',()=>console.log('VZLeague 0.37 backend ready; database '+db.databaseName));
+}
+start().catch(async e=>{console.error('Backend startup failed:',e.code||e.name);await client.close();process.exitCode=1;});
+let stopping=false;
+async function stop(){
+ if(stopping)return;stopping=true;
+ const timeout=setTimeout(()=>process.exit(1),10000);timeout.unref();
+ await new Promise(resolve=>{server.close(resolve);server.closeIdleConnections();});
+ await client.close();clearTimeout(timeout);process.exit(0);
+}
+process.on('SIGINT',stop);process.on('SIGTERM',stop);

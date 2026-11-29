@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: vzleague-backend
+    runtime: node
+    plan: free
+    region: frankfurt
+    repo: https://github.com/Volodya-github/StumbleDark-Backend
+    branch: render-vzleague
+    buildCommand: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_DB
+        value: VZLeague
+      - key: mongoUri
+        sync: false
