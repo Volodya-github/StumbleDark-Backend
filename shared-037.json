@@ -353,1227 +353,275 @@
   ],
   "RoundLevels_v2": [
     {
+      "LevelID": "level1_whirly",
+      "MatchmakingPool": 0,
       "AllowedRounds": [
         {
-          "Chance": 0,
-          "RoundNumber": 1
+          "RoundNumber": 1,
+          "Chance": 1
         },
         {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
+          "RoundNumber": 2,
+          "Chance": 1
         }
-      ],
+      ]
+    },
+    {
+      "LevelID": "level10_soccer",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level11_lava",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level12_bomb",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level13_gravity",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level14_slide",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level15_laser",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level16_temple",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level17_rocket",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level18_jungle",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 1,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
+      "LevelID": "level19_block",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 1,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
+      ]
+    },
+    {
       "LevelID": "level2_tile",
       "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
+      "AllowedRounds": [
+        {
+          "RoundNumber": 1,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        }
       ]
     },
     {
+      "LevelID": "level20_paint",
+      "MatchmakingPool": 0,
       "AllowedRounds": [
         {
-          "Chance": 5,
-          "RoundNumber": 1
+          "RoundNumber": 1,
+          "Chance": 1
         },
         {
-          "Chance": 2,
-          "RoundNumber": 2
+          "RoundNumber": 2,
+          "Chance": 1
         },
         {
-          "Chance": 2,
-          "RoundNumber": 3
+          "RoundNumber": 3,
+          "Chance": 1
         }
-      ],
+      ]
+    },
+    {
       "LevelID": "level3_ice",
       "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
+      "AllowedRounds": [
+        {
+          "RoundNumber": 1,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
       ]
     },
     {
+      "LevelID": "level4_pushy",
+      "MatchmakingPool": 0,
       "AllowedRounds": [
         {
-          "Chance": 3,
-          "RoundNumber": 1
+          "RoundNumber": 1,
+          "Chance": 1
         },
         {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
+          "RoundNumber": 2,
+          "Chance": 1
         }
-      ],
+      ]
+    },
+    {
+      "LevelID": "level5_pivot",
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 1,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        }
+      ]
+    },
+    {
       "LevelID": "level6_hill",
       "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
+      "AllowedRounds": [
+        {
+          "RoundNumber": 1,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
       ]
     },
     {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level14_slide",
+      "LevelID": "level7_moving",
       "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
+      "AllowedRounds": [
+        {
+          "RoundNumber": 2,
+          "Chance": 1
+        },
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
       ]
     },
     {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level4_pushy",
-      "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level1_whirly",
-      "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level18_jungle",
-      "MatchmakingPool": 0,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level2_tile",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level3_ice",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level30_Jumping",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level14_slide",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level4_pushy",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level1_whirly",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level18_jungle",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 3
-        }
-      ],
       "LevelID": "level8_honey",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
+      "MatchmakingPool": 0,
+      "AllowedRounds": [
+        {
+          "RoundNumber": 3,
+          "Chance": 1
+        }
       ]
     },
     {
+      "LevelID": "level9_seesaw",
+      "MatchmakingPool": 0,
       "AllowedRounds": [
         {
-          "Chance": 0,
-          "RoundNumber": 1
+          "RoundNumber": 1,
+          "Chance": 1
         },
         {
-          "Chance": 1,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 3
+          "RoundNumber": 2,
+          "Chance": 1
         }
-      ],
-      "LevelID": "level19_block",
-      "MatchmakingPool": 1,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_059_Michael",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level30_Jumping",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 4,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level20_paint",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 4,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_044_Coconut",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level16_temple",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 4,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level3_ice",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level28_ufo",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level18_jungle",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level14_slide",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "SSL_015_slides",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 1,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_048_Protractor",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level15_laser",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level19_block",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level21_pillar",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level22_bot",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 1,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level24_streamtiles",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_056_Dancefloor",
-      "MatchmakingPool": 2,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_059_Michael",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "L_054_Bounce",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 4,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level20_paint",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 4,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_044_Coconut",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level16_temple",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 4,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level3_ice",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "L_037_UFO2",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level18_jungle",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 5,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level14_slide",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 3,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 0,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "SSL_015_slides",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 1,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_048_Protractor",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level15_laser",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level19_block",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 5,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level21_pillar",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level22_bot",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 2,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "level24_streamtiles",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 4,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "IPL_056_Dancefloor",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
-      ]
-    },
-    {
-      "AllowedRounds": [
-        {
-          "Chance": 0,
-          "RoundNumber": 1
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 2
-        },
-        {
-          "Chance": 3,
-          "RoundNumber": 3
-        }
-      ],
-      "LevelID": "eventlevel1_dash",
-      "MatchmakingPool": 3,
-      "Platforms": [
-        "ios",
-        "android",
-        "steam",
-        "web"
       ]
     }
   ],
@@ -1633,7 +681,7 @@
     "UseTestAds": false,
     "TestDevices": []
   },
-  "_SharedVersion": 38,
+  "_SharedVersion": 39,
   "Versions": {
     "Min": "0.37",
     "Max": "0.37",
@@ -1644,7 +692,17 @@
   "UseFirebase": false,
   "SharedType": "default",
   "PurchasableItems": [],
-  "MatchmakingPools": [],
+  "MatchmakingPools": [
+    {
+      "ID": 0,
+      "Name": "VZLeague",
+      "MinRating": -2147483648,
+      "MaxPlayers": 32,
+      "MinBotDifficulty": 50,
+      "MaxBotDifficulty": 90,
+      "WaitTime": 10
+    }
+  ],
   "Skins_v4": [
     {
       "FriendlyName": "Mr. Stumble",
@@ -5017,7 +4075,24 @@
   "GeneralSettings": {
     "AskNewConsent": false,
     "SkinOfferCost": 50,
-    "MatchmakingTimes": [],
+    "MatchmakingTimes": [
+      {
+        "Region": "EU",
+        "Time": 18
+      },
+      {
+        "Region": "US",
+        "Time": 18
+      },
+      {
+        "Region": "SA",
+        "Time": 18
+      },
+      {
+        "Region": "ASIA",
+        "Time": 18
+      }
+    ],
     "VariantPrices": [],
     "SkinDrops": [],
     "OverrideLevels": [],
