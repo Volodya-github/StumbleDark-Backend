@@ -7,7 +7,7 @@ function formatUsername(id) {
 }
 function applyPolicy(user) {
  return {...user, Username:formatUsername(user.LeagueId), Skins:[...STARTER_SKINS], SkinVariants:[],
- Emotes:[], Animations:[], Footsteps:[], Rewards:[], HasBattlePass:false, PremiumPassRewards:[],
+ Emotes:['emote_punch','emote_hug','emote_kick'], Animations:[], Footsteps:[], Rewards:[], HasBattlePass:false, PremiumPassRewards:[],
  BattlePass:{...user.BattlePass,HasPurchased:false,PremiumPassRewards:[]}};
 }
 function createUser(device, shared, legacy={}) {
@@ -44,3 +44,4 @@ class AccountStore {
  async migrate(legacy) {for(const [device,user] of Object.entries(legacy))await this.login(device,user);}
 }
 module.exports={AccountStore,applyPolicy,formatUsername,STARTER_SKINS};
+
