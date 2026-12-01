@@ -36,7 +36,7 @@ const server = http.createServer(async (req,res) => {
   }
   if(route==='/user/news'||route==='/news/getall') return send(res,200,{News:[],Version:0});
   if(route==='/servers'||route.startsWith('/servers/')) return send(res,200,[]);
-  if(route.startsWith('/highscore/')) return send(res,200,[]);
+  if(route.startsWith('/highscore/')) return send(res,200,{scores:[]});
   if(route==='/analytics') return send(res,200,{});
   const u=await accounts.find(device,auth.Id);
   if(route==='/user/refresheconomy'||route==='/user/update') {
@@ -70,3 +70,4 @@ async function stop(){
  await client.close();clearTimeout(timeout);process.exit(0);
 }
 process.on('SIGINT',stop);process.on('SIGTERM',stop);
+
