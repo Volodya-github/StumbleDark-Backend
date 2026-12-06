@@ -41,6 +41,7 @@ const server = http.createServer(async (req,res) => {
   if(route==='/servers'||route.startsWith('/servers/')) return send(res,200,[]);
   if(route.startsWith('/highscore/')) return send(res,200,{scores:[]});
   if(route==='/analytics') return send(res,200,{});
+  if(route==='/economy/offers/purchased/'||route==='/economy/offers/purchased') return send(res,200,{});
   if(route==='/user/inventory/selection') return send(res,200,{});
   if(route==='/usersettings') return send(res,200,{FriendIsOnlinePush:false,InvitedToPartyPush:false,PartyInviteToastNotification:false,PartyInviteInGameToastNotification:false});
   if(route==='/collection-events/me') return send(res,200,{CollectionEvents:[]});
@@ -77,6 +78,7 @@ async function stop(){
  await client.close();clearTimeout(timeout);process.exit(0);
 }
 process.on('SIGINT',stop);process.on('SIGTERM',stop);
+
 
 
 
