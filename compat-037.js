@@ -14,7 +14,7 @@ let accounts;
 const client=new MongoClient(process.env.mongoUri,{serverSelectionTimeoutMS:15000});
 function send(res, status, value) { const body=typeof value==='string'?value:JSON.stringify(value); res.writeHead(status, {'Content-Type':typeof value==='string'?'text/plain; charset=utf-8':'application/json; charset=utf-8','Content-Length':Buffer.byteLength(body)}); res.end(body); }
 const server = http.createServer(async (req,res) => {
- const url = new URL(req.url,'http://localhost'); const route=url.pathname; let body={};
+ const url = new URL(req.url,'http://localhost'); const is050=url.pathname.startsWith('/v050/'); const route=is050?url.pathname.slice(5):url.pathname; let body={};
  try {
   const chunks=[]; let size=0; for await(const c of req) { size+=c.length; if(size>1048576) {send(res,413,{error:'Request too large'});return;} chunks.push(c); }
   let raw=Buffer.concat(chunks); const enc=req.headers['content-encoding'];
@@ -27,7 +27,7 @@ const server = http.createServer(async (req,res) => {
    catch {return send(res,503,{ok:false,error:'Database unavailable'});}
   }
   if(route==='/onlinecheck'||route==='/api/v1/ping') return send(res,200,'OK');
-  if(route.startsWith('/shared/')) { const v=route.split('/')[2]; return send(res,200,Number(v)>=40||v==='0.50'?shared050:shared); }
+  if(route.startsWith('/shared/')) { const v=route.split('/')[2]; return send(res,200,is050||Number(v)>=40||v==='0.50'?shared050:shared); }
   if(route==='/user/config') return send(res,200,shared050);
   if(route==='/api/maintenance') return send(res,200,{maintenance:false});
   if(route==='/api/update-required') return send(res,200,{updateRequired:false,requiredVersion:'0.37'});
@@ -35,7 +35,7 @@ const server = http.createServer(async (req,res) => {
   const device=body.DeviceId||auth.DeviceId;
   if(route==='/user/login') {
    if(!device) return send(res,400,{error:'DeviceId is required'});
-   const u=await accounts.login(device); console.log('CLIENT_VERSION',body.Version||body.ClientVersion||'unspecified'); return send(res,200,{User:forVersion(u,body.Version||body.ClientVersion)});
+   const u=await accounts.login(device); console.log('CLIENT_VERSION',body.Version||body.ClientVersion||'unspecified'); return send(res,200,{User:forVersion(u,is050?'0.50':body.Version||body.ClientVersion)});
   }
   if(route==='/user/news'||route==='/news/getall') return send(res,200,{News:[],Version:0});
   if(route==='/servers'||route.startsWith('/servers/')) return send(res,200,[]);
@@ -77,6 +77,7 @@ async function stop(){
  await client.close();clearTimeout(timeout);process.exit(0);
 }
 process.on('SIGINT',stop);process.on('SIGTERM',stop);
+
 
 
 
