@@ -1,0 +1,8959 @@
+{
+  "Currencies": {
+    "General": [
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "coins",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 2,
+        "Name": "remove_ads",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 5000,
+        "Name": "video",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [],
+        "DefaultAmount": 0,
+        "ExcludedPlatforms": [],
+        "FriendlyName": "GEMS",
+        "Icon": "Gem_Icon",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "gems",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 10,
+        "Name": "video_gems",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "Icon": "Video_Coin_Icon",
+        "IsIAA": true,
+        "MaxAmount": 3,
+        "Name": "video_coins",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 3,
+        "Name": "special_video",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 5,
+        "Name": "skin_charge",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 7,
+        "Name": "skin_purchase",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 3,
+        "Name": "gem_charge",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 1,
+        "Name": "gem_purchase",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [],
+        "DefaultAmount": 0,
+        "ExcludedPlatforms": [],
+        "FriendlyName": "STUMBLE_TOKENS",
+        "Icon": "Dust_Icon",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "dust",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 1,
+        "Name": "default_free_spins",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [],
+        "DefaultAmount": 0,
+        "ExcludedPlatforms": [],
+        "IsIAA": false,
+        "MaxAmount": 16,
+        "Name": "default_free_ad_spins",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 2,
+        "Name": "remove_interstitial_ads",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 1,
+        "Name": "end_of_match",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "IsIAA": false,
+        "MaxAmount": 1,
+        "Name": "end_of_match_event",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "Icon": "Video_Coin_Icon",
+        "IsIAA": true,
+        "MaxAmount": 5,
+        "Name": "video_coins_02",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [],
+        "DefaultAmount": 0,
+        "ExcludedPlatforms": [],
+        "FriendlyName": "ACTION_EMOTE_SHARDS",
+        "Icon": "AES_icon",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "aes",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [],
+        "DefaultAmount": 0,
+        "ExcludedPlatforms": [],
+        "FriendlyName": "ACTION_EMOTE_CURRENCIES",
+        "Icon": "AEC_icon",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "aec",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [],
+        "DefaultAmount": 0,
+        "ExcludedPlatforms": [],
+        "IsIAA": false,
+        "MaxAmount": 3,
+        "Name": "ranked_friend_boost",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "UnitCost": 0
+      }
+    ],
+    "Limited": [
+      {
+        "DefaultAmount": 0,
+        "Description": "",
+        "EndDateTime": "2026-09-29T10:00:00",
+        "FriendlyName": "TOURNAMENT_TICKET_NAME",
+        "Icon": "",
+        "Icon3D": "",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "tournament_ticket_rare",
+        "SecondsPerUnit": 0,
+        "SoftCap": 3,
+        "StartDateTime": "2023-09-29T10:00:00",
+        "UnitCost": 0
+      },
+      {
+        "DefaultAmount": 0,
+        "Description": "",
+        "EndDateTime": "2026-09-29T10:00:00",
+        "FriendlyName": "PREMIUM_TOURNAMENT_TICKET_NAME",
+        "Icon": "",
+        "Icon3D": "",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "tournament_ticket_legendary",
+        "SecondsPerUnit": 0,
+        "SoftCap": 3,
+        "StartDateTime": "2023-09-29T10:00:00",
+        "UnitCost": 0
+      },
+      {
+        "AllowedPlatforms": [
+          "android",
+          "ios",
+          "steam",
+          "webgl"
+        ],
+        "DefaultAmount": 0,
+        "Description": "Helmets3_LTC_Desc_07082024",
+        "EndDateTime": "2024-09-26T10:00:00",
+        "ExcludedPlatforms": [
+          "switch",
+          "xbox",
+          "playstation"
+        ],
+        "FriendlyName": "Helmets2_LTC_Name_07082024",
+        "Icon": "Brawler_LTC2",
+        "Icon3D": "",
+        "IsIAA": false,
+        "MaxAmount": 0,
+        "Name": "StumbleRumble_LTC",
+        "SecondsPerUnit": 0,
+        "SoftCap": 0,
+        "StartDateTime": "2024-08-29T12:00:00",
+        "UnitCost": 0
+      }
+    ]
+  },
+  "RewardPacks": [
+    {
+      "CanClaimOnce": false,
+      "Drops": [
+        [
+          {
+            "chance": 1,
+            "max": 250,
+            "min": 200,
+            "type": "CURRENCY",
+            "typeInfo": "coins"
+          }
+        ]
+      ],
+      "Name": "coinPack"
+    }
+  ],
+  "Levels": [
+    {
+      "RequiredXP": 1000
+    },
+    {
+      "RequiredXP": 2000
+    },
+    {
+      "RequiredXP": 4000
+    },
+    {
+      "RequiredXP": 8000
+    },
+    {
+      "RequiredXP": 12000
+    },
+    {
+      "RequiredXP": 20000
+    },
+    {
+      "RequiredXP": 30000
+    },
+    {
+      "RequiredXP": 40000
+    },
+    {
+      "RequiredXP": 60000
+    },
+    {
+      "RequiredXP": 80000
+    },
+    {
+      "RequiredXP": 120000
+    },
+    {
+      "RequiredXP": 140000
+    },
+    {
+      "RequiredXP": 160000
+    },
+    {
+      "RequiredXP": 180000
+    },
+    {
+      "RequiredXP": 200000
+    },
+    {
+      "RequiredXP": 220000
+    },
+    {
+      "RequiredXP": 240000
+    },
+    {
+      "RequiredXP": 260000
+    },
+    {
+      "RequiredXP": 280000
+    },
+    {
+      "RequiredXP": 300000
+    }
+  ],
+  "RoundLevels_v2": [
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level2_tile",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level3_ice",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level6_hill",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level14_slide",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level4_pushy",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level1_whirly",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level18_jungle",
+      "MatchmakingPool": 0,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level2_tile",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level3_ice",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level30_Jumping",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level14_slide",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level4_pushy",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level1_whirly",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level18_jungle",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level8_honey",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 1,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level19_block",
+      "MatchmakingPool": 1,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level30_Jumping",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 4,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level20_paint",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level16_temple",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 4,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level3_ice",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level28_ufo",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level18_jungle",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level14_slide",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level15_laser",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level19_block",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level21_pillar",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level22_bot",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 1,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level24_streamtiles",
+      "MatchmakingPool": 2,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 4,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level20_paint",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level16_temple",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 4,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level3_ice",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 3,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level18_jungle",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 5,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 0,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level14_slide",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level15_laser",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level19_block",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 5,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level21_pillar",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level22_bot",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 4,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 2,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "level24_streamtiles",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    },
+    {
+      "AllowedRounds": [
+        {
+          "Chance": 0,
+          "RoundNumber": 1
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 2
+        },
+        {
+          "Chance": 3,
+          "RoundNumber": 3
+        }
+      ],
+      "LevelID": "eventlevel1_dash",
+      "MatchmakingPool": 3,
+      "Platforms": [
+        "ios",
+        "android",
+        "steam",
+        "web"
+      ]
+    }
+  ],
+  "RoundRewards": [
+    {
+      "Crowns": 0,
+      "PassTokens": 150,
+      "Rating": -5,
+      "Trophies": 0,
+      "XP": 200
+    },
+    {
+      "Crowns": 0,
+      "PassTokens": 200,
+      "Rating": 0,
+      "Trophies": 10,
+      "XP": 250
+    },
+    {
+      "Crowns": 0,
+      "PassTokens": 250,
+      "Rating": 15,
+      "Trophies": 20,
+      "XP": 300
+    },
+    {
+      "Crowns": 1,
+      "PassTokens": 500,
+      "Rating": 30,
+      "Trophies": 30,
+      "XP": 500
+    }
+  ],
+  "AdSettings": {
+    "AdRankLimit": 999999,
+    "BannerSettings": {
+      "Countries": [
+        "FI"
+      ],
+      "UseBanners": false
+    },
+    "DisableForDevices": [],
+    "InterstitialSettings": {
+      "CountrySettings": [
+        {
+          "Country": "IN",
+          "DisableInterstitials": false,
+          "IntervalSeconds": 100
+        }
+      ],
+      "DefaultDisableInterstitials": false,
+      "DefaultIntervalSeconds": 240
+    },
+    "RewardedCount": 4,
+    "RewardedDisabled": false,
+    "UseRewardedAdLimit": false,
+    "UseTestAds": false,
+    "TestDevices": []
+  },
+  "_SharedVersion": 50,
+  "Versions": {
+    "Min": "0.50",
+    "Max": "0.50",
+    "MaxIOS": "0.50"
+  },
+  "DisableAds": true,
+  "DisableAdmob": true,
+  "UseFirebase": false,
+  "SharedType": "default",
+  "PurchasableItems": [],
+  "MatchmakingPools": [
+    {
+      "ID": 0,
+      "Name": "VZLeague",
+      "MinRating": -2147483648,
+      "MaxPlayers": 32,
+      "MinBotDifficulty": 50,
+      "MaxBotDifficulty": 90,
+      "WaitTime": 10
+    }
+  ],
+  "Skins_v4": [
+    {
+      "FriendlyName": "Mr. Stumble",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN1",
+      "Tier": 0
+    },
+    {
+      "FriendlyName": "Sorcerer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN100",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumble Mage",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN101",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Black Knight",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN102",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Sir Robin",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN103",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Nurse Annie",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN104",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Nurse Carita",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN105",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Farmer Jeremiah",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN106",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Farmer Caleb",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN107",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Chef Jamie",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN108",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Chef Anthony",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN109",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Viking Bj\u00f8rn",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN11",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Ninja Ryu",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN110",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Ninja Jiro",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN111",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pirate Seadog",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN112",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pirate Morgan",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN113",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumblenaut",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN114",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Sisunaut",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN115",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Swimmer Brody",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN116",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Swimmer Blake",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN117",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Blue Demon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN118",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Black Demon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN119",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Disco Dan",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN12",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Pathfinder",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN120",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pioneer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN121",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Boxer Floyd",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN122",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "FRANKO",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN123",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Decimus",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN124",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Meridius",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN125",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumble Mei",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN126",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumble Li",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN127",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumble Jun",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN128",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Yellow Racer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN129",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Officer Mark",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN13",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Blue Racer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN130",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Mime Weaver",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN131",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Mime Grimaldi",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN132",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Winter Fancy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN133",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Winter Sweet",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN134",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Inmate 176",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN135",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Inmate 007",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN136",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pedro Atacante",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN137",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Thomas Score",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN138",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Diver Cameron",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN139",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Dusty Carson",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN14",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Diver Cahill",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN140",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Ranger Rango",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN141",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Ranger King",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN142",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Disco Dylan",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN143",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "The Mountain",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN144",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Champion",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN145",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Luis Baller",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN146",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "G\u00fcnter St\u00fcrmer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN147",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Swimmer Barbara",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN148",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Swimmer Bea",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN149",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Green Hood",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN15",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Swamp Troll",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN150",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Brown Hen",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN151",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Rooster",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN152",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Clown Jingles",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN153",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Clown Bozo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN154",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Orange Martian",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN155",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pink Alien",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN156",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumblebug",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN157",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Emperor",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN158",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Lord Byron",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN159",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Wizard",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN16",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Hatshepsut",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN160",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Ramesses",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN161",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "StumbleBot Mk3",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN162",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "StumbleBot Mk1",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN163",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Olafson",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN164",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Haraldson",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN165",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Yukon Sam",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN166",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Old McBucket",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN167",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Crimson Skull",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN168",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Swamp Skeleton",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN169",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Sir Lancelot",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN17",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Beret Flint",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN170",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Beret Duke",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN171",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Quarterback",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN172",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Tackler",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN173",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Wizardess",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN174",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Enchantress",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN175",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Willy Penguin",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN176",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Wheezy Penguin",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN177",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Scratchy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN178",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Kiara",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN179",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Nurse Joy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN18",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Ragged Tooth",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN180",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Loneshark",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN181",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Silver Fox",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN182",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Chomper",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN183",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Sharptooth",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN184",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Warthog",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN185",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Porkchop",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN186",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Grizzly",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN187",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Black Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN188",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Dr. Malice",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN189",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Farmer Eli",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN19",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Dr. Oddlove",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN190",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Exterminator",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN191",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Chemical Corps",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN192",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Tourist Tyler",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN193",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Tourist Tucker",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN194",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Streamer Sophia",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN195",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Podcaster Mia",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN196",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pilot Hoover",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN197",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pilot Crasher",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN198",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Pilot Flighty",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN199",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Ms. Stumble",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN2",
+      "Tier": 0
+    },
+    {
+      "FriendlyName": "Chef Gordon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN20",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Stumble Queen",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN200",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Princess",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN201",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Monarch",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN202",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Spring Beauty",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN203",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Lucky Flower",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN204",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "White Cherry",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN205",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Panda Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN206",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Bamboozle",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN207",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Marshmallow",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN208",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Samurai",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN209",
+      "Tier": 4,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Ninja Higure",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN21",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Wanderer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN210",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Shogun Master",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN211",
+      "Tier": 5,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Capt. Goldheart",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN212",
+      "Tier": 6,
+      "Version": "0.31"
+    },
+    {
+      "FriendlyName": "Inferno Dragon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN213",
+      "Tier": 6,
+      "Version": "0.31"
+    },
+    {
+      "FriendlyName": "Dynamitron",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN214",
+      "Tier": 6,
+      "Version": "0.31"
+    },
+    {
+      "FriendlyName": "Sei Taishogun",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN215",
+      "Tier": 6,
+      "Version": "0.31"
+    },
+    {
+      "FriendlyName": "Ragoon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN216",
+      "Tier": 4,
+      "Version": "0.34"
+    },
+    {
+      "FriendlyName": "Detective",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN217",
+      "Tier": 3,
+      "Version": "0.34"
+    },
+    {
+      "FriendlyName": "Goblin Mech",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN218",
+      "Tier": 5,
+      "Version": "0.34"
+    },
+    {
+      "FriendlyName": "Valkyrie",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN219",
+      "Tier": 5,
+      "Version": "0.34"
+    },
+    {
+      "FriendlyName": "Pirate Jack",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN22",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Bard Jeldore",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN220",
+      "Tier": 3,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Bard Dandie",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN221",
+      "Tier": 3,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Stabby Kate",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN222",
+      "Tier": 2,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Ronia Nimblefoot",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN223",
+      "Tier": 2,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Athena",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN224",
+      "Tier": 4,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Nyx",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN225",
+      "Tier": 4,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Berserker",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN226",
+      "Tier": 4,
+      "Version": "0.38"
+    },
+    {
+      "FriendlyName": "Banana Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN227",
+      "Tier": 5,
+      "Version": "0.40"
+    },
+    {
+      "FriendlyName": "Meow",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN228",
+      "Tier": 4,
+      "Version": "0.40"
+    },
+    {
+      "FriendlyName": "Super Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN229",
+      "Tier": 5,
+      "Version": "0.40"
+    },
+    {
+      "FriendlyName": "Astronaut",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN23",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Ms. Miaow",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN230",
+      "Tier": 4,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Puppet",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN231",
+      "Tier": 3,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Swimmer Bob",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN24",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Red Demon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN26",
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Explorer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN28",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Boxer Mike",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN29",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Mr. Business",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN3",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Maximus",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN30",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Brainy Brian",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN300",
+      "Tier": 5,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Dead Fred",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN301",
+      "Tier": 5,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Jack Lantern",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN302",
+      "Tier": 5,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Stumblestein",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN303",
+      "Tier": 5,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Countess Stumbula",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN304",
+      "Tier": 4,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Bride of Stumblestein",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN305",
+      "Tier": 4,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Lilith Nightshade",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN306",
+      "Tier": 4,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Mr. Stumblebot",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN307",
+      "Tier": 4,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Captain Noheart",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN308",
+      "Tier": 4,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Anubis",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN309",
+      "Tier": 5,
+      "Version": "0.41"
+    },
+    {
+      "FriendlyName": "Stumble Jin",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN31",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Luchador",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN310",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Battle Angel",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN311",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Sugar Skull",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN312",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Cyborg",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN313",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Sprinkles",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN314",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Super Gal",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN315",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "England Knight",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN316",
+      "Tier": 3,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "USA Astronaut",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN317",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "German Lion",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN318",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "French Rex",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN319",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Spanish Boar",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN320",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Argentinian Shark",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN321",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Mexican Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN322",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Brazil King",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN323",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Senegal Lion",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN324",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Japan Robot",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN325",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Italy Troll",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN326",
+      "Tier": 3,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "South Korea Tiger",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN327",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Evil Referee",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN328",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Super Fan",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN329",
+      "Tier": 4,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Red Racer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN33",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "1nflu3nZ0r",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN330",
+      "Tier": 6,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Frozen Valkyrie",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN331",
+      "Tier": 6,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Amethyst Nyx",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN332",
+      "Tier": 6,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Gingerbread Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN333",
+      "Tier": 5,
+      "Version": "0.43"
+    },
+    {
+      "FriendlyName": "Gingerbread Gal",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN334",
+      "Tier": 5,
+      "Version": "0.43"
+    },
+    {
+      "FriendlyName": "Santa Claws",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN335",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Christmas Future",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN336",
+      "Tier": 5,
+      "Version": "0.43"
+    },
+    {
+      "FriendlyName": "Snowman",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN337",
+      "Tier": 4,
+      "Version": "0.43"
+    },
+    {
+      "FriendlyName": "Jacked Rudolph",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN338",
+      "Tier": 5,
+      "Version": "0.43"
+    },
+    {
+      "FriendlyName": "Mrs. Claus",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN339",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Merry Skeleton",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN340",
+      "Tier": 5,
+      "Version": "0.43"
+    },
+    {
+      "FriendlyName": "Racecar Driver",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN341",
+      "Tier": 4,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Pixel Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN342",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Retro Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN343",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Meowmer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN344",
+      "Tier": 3,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Skeletal Dragon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN345",
+      "Tier": 6,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Cyb3rP!nk",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN346",
+      "Tier": 4,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Glowman",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN347",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "i <3 Skele",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN348",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Bunny Knight",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN349",
+      "Tier": 4,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Frost Yeti",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN35",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Army Man",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN350",
+      "Tier": 4,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Retro Robo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN351",
+      "Tier": 4,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Babydoll",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN352",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Horus",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN353",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Cleopatra",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN354",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Pharaoh",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN355",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Mr. Invisible",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN356",
+      "Tier": 5,
+      "Version": "0.42"
+    },
+    {
+      "FriendlyName": "Ms. Invisible",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN357",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Capybara",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN358",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Nian Beast",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN359",
+      "Tier": 5,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Mime Rowan",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN36",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Lunar Rabbit",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN360",
+      "Tier": 3,
+      "Version": "0.44"
+    },
+    {
+      "FriendlyName": "Gobble Gobble",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN361",
+      "Tier": 5,
+      "Version": "0.43.1"
+    },
+    {
+      "FriendlyName": "Golden Banana",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN362",
+      "Tier": 5,
+      "Version": "0.43.1"
+    },
+    {
+      "FriendlyName": "Ruby Cupid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN363",
+      "Tier": 6,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Roboham Lincoln",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN364",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Golden Gloves",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN365",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Inside Out",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN366",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "The Free Spirit",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN367",
+      "Tier": 6,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Queen Of Hearts",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN368",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Angel",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN369",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Winter Blues",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN37",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Carnivaler",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN370",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Sensei Firefist",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN371",
+      "Tier": 6,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Pixel Gal",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN372",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Dark Angel",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN373",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Stumble Love",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN374",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Smoke",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN375",
+      "Tier": 6,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Gridiron",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN376",
+      "Tier": 6,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Robo Washington",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN377",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Dallas Cowboys",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN378",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Kansas City Chiefs",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN379",
+      "Tier": 5,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "San Francisco 49ers",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN381",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Philadelphia Eagles",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN382",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Miami Dolphins",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN383",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Minnesota Vikings",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN384",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Tampa Bay Buccaneers",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN385",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Buffalo Bills",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN386",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Baltimore Ravens",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN387",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Seattle Seahawks",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN388",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Cincinnati Bengals",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN389",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Boxing Roo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN392",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Metal Ninja",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN393",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Metal Alien",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN394",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Metal Hatchling",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN395",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Fly Kween",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN396",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Orbit",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN397",
+      "Tier": 6,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "DJ Jet",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN398",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "H.W. Bonefield",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN399",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Inmate 613",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN40",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Apocalypse",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN400",
+      "Tier": 6,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Banana Surfer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN401",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Veloci T",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN402",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Chibi Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN403",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Chibi Gal",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN404",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN405",
+      "Tier": 4,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Rabbid Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN406",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Rabbid Rider",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN407",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Skeleton Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN408",
+      "Tier": 4,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Sensei Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN409",
+      "Tier": 5,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Mateo Defensor",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN41",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "NY Giants",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN410",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "LA Chargers",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN412",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Jacksonville Jaguars",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN417",
+      "Tier": 4,
+      "Version": "0.45"
+    },
+    {
+      "FriendlyName": "Rane Ryder",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN419",
+      "Tier": 6,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Deep Diver",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN42",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Candie Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN420",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Bolt",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN421",
+      "Tier": 6,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Super Banana",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN422",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Super Bones",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN423",
+      "Tier": 5,
+      "Version": "0.46.3"
+    },
+    {
+      "FriendlyName": "Diamond Banana",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN424",
+      "Tier": 6,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Onijutsu",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN425",
+      "Tier": 5,
+      "Version": "0.46.3"
+    },
+    {
+      "FriendlyName": "Eggstravaganza",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN426",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Darkslide",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN428",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Shiro",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN429",
+      "Tier": 4,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Ranger Walker",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN43",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "0ni",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN430",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Cmdr. Hopscotch",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN431",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "DJ R4bbit",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN432",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Furiken",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN433",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Pixel Blue Ninja",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN436",
+      "Tier": 5,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Rain",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN437",
+      "Tier": 6,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Neturny7x",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN438",
+      "Tier": 4,
+      "Version": "0.47"
+    },
+    {
+      "FriendlyName": "Gold Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN439",
+      "Tier": 6,
+      "Version": "0.46"
+    },
+    {
+      "FriendlyName": "Disco Daryl",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN44",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Good n' Evil",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN440",
+      "Tier": 5,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Cereal Killer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN441",
+      "Tier": 5,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Kayo Rayo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN442",
+      "Tier": 6,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Kayo Fuego",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN443",
+      "Tier": 6,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Dark Firefist",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN444",
+      "Tier": 6,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Lt. Dogface",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN445",
+      "Tier": 4,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Capn. Catface",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN446",
+      "Tier": 4,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "RIP Streamer",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN447",
+      "Tier": 5,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Pepperoni 2100",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN448",
+      "Tier": 5,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Robot Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN449",
+      "Tier": 5,
+      "Version": "0.48"
+    },
+    {
+      "FriendlyName": "Crusader",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN45",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Non-Binary Pride",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN450",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Ace Pride",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN451",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Trans Pride",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN452",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Stumble Invaders",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN453",
+      "Tier": 5,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Twister",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN454",
+      "Tier": 6,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Neon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN455",
+      "Tier": 5,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Block Dasher",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN456",
+      "Tier": 5,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Laser Shark",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN457",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Ninjacopter",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN458",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Liquid Rainbow",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN459",
+      "Tier": 6,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Roberto Artilheiro",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN46",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "3D Guy",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN460",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Jetpack Jones",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN461",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Sundark Angel",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN462",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Darkpeel",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN463",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Pixel Orbit",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN464",
+      "Tier": 6,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Pixel Taishogun",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN465",
+      "Tier": 6,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Swimmer Bella",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN47",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Bigfoot",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN48",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Judge Rindhold",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN481",
+      "Tier": 5,
+      "Version": "0.50"
+    },
+    {
+      "FriendlyName": "Chicken",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN49",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Diamond Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN498",
+      "Tier": 6,
+      "Version": "0.50"
+    },
+    {
+      "FriendlyName": "Red Skeleton Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN499",
+      "Tier": 4,
+      "Version": "0.50"
+    },
+    {
+      "FriendlyName": "Punk Dude",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN5",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Stumble Santa",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN50",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Pirate Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN500",
+      "Tier": 5,
+      "Version": "0.50"
+    },
+    {
+      "FriendlyName": "Luchador Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN501",
+      "Tier": 5,
+      "Version": "0.50"
+    },
+    {
+      "FriendlyName": "Royal Rabbid",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN502",
+      "Tier": 5,
+      "Version": "0.50"
+    },
+    {
+      "FriendlyName": "Christmas Elf",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN51",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Clown Fizbo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN52",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Green Alien",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN53",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Capt. Diamondheart",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN532",
+      "Tier": 6,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Golden Sensei",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN533",
+      "Tier": 6,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Diamond Demon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN534",
+      "Tier": 6,
+      "Version": "0.48.1"
+    },
+    {
+      "FriendlyName": "Cherri Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN535",
+      "Tier": 4,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Razzi Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN536",
+      "Tier": 3,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Pineapple Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN537",
+      "Tier": 4,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Gummy Bara",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN538",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Golden Robo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN539",
+      "Tier": 6,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Stumblebee",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN54",
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Jade Nian Beast",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN540",
+      "Tier": 6,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Metal Goblin Mech",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN541",
+      "Tier": 5,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Metal Viking",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN542",
+      "Tier": 4,
+      "Version": "0.49"
+    },
+    {
+      "FriendlyName": "Stumble King",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN55",
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Tutankhamun",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN56",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "StumbleBot Mk2",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN57",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Erikson",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN58",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Gold Digger",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN59",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Fireman Ash",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN6",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Dry Bones",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN60",
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Beret Flint",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN61",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Linebacker",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN62",
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Stumble Witch",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN63",
+      "Tier": 3,
+      "Version": "0.22"
+    },
+    {
+      "FriendlyName": "Chilly Penguin",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN64",
+      "Tier": 4,
+      "Version": "0.22"
+    },
+    {
+      "FriendlyName": "Leonidas",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN65",
+      "Tier": 5,
+      "Version": "0.22"
+    },
+    {
+      "FriendlyName": "Megalodon",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN66",
+      "Tier": 4,
+      "Version": "0.23"
+    },
+    {
+      "FriendlyName": "Hatchling",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN67",
+      "Tier": 3,
+      "Version": "0.24"
+    },
+    {
+      "FriendlyName": "Red Fox",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN68",
+      "Tier": 4,
+      "Version": "0.24"
+    },
+    {
+      "FriendlyName": "T-Rex",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN69",
+      "Tier": 4,
+      "Version": "0.24"
+    },
+    {
+      "FriendlyName": "Sailor Sean",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN7",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Mr. Pig",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN70",
+      "Tier": 4,
+      "Version": "0.24"
+    },
+    {
+      "FriendlyName": "Red Panda",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN71",
+      "Tier": 5,
+      "Version": "0.25"
+    },
+    {
+      "FriendlyName": "Polar Bear",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN72",
+      "Tier": 5,
+      "Version": "0.25"
+    },
+    {
+      "FriendlyName": "Dr. Neo",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "SkinID": "SKIN73",
+      "Tier": 4,
+      "Version": "0.27"
+    },
+    {
+      "FriendlyName": "Hazmat NBC",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "SkinID": "SKIN74",
+      "Tier": 5,
+      "Version": "0.27"
+    },
+    {
+      "FriendlyName": "Tourist Ted",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN75",
+      "Tier": 2,
+      "Version": "0.29"
+    },
+    {
+      "FriendlyName": "Gamer Gina",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN76",
+      "Tier": 3,
+      "Version": "0.29"
+    },
+    {
+      "FriendlyName": "Stumble James",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN77",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumble Jack",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN78",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Stumble Jill",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN79",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Miner Mike",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN8",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Stumble Julia",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN80",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Mobster Stu",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN81",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Mr. Fabio",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN82",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Cyberpunk",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN83",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Punk Rock",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "SkinID": "SKIN84",
+      "Tier": 3,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Fireman Smokey",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN85",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Fireman Torch",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN86",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Sailor Spinach",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN87",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Sailor Sam",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN88",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Miner Herber",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN89",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Private Davis",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN9",
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Miner George",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN90",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Private Pyle",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN91",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Private Evans",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN92",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Viking Olaf",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN93",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Officer Dave",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN94",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Officer Lee",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN95",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Kit Garson",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN96",
+      "Tier": 1,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Tex Miller",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN97",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Red Hood",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN98",
+      "Tier": 2,
+      "Version": "0.30"
+    },
+    {
+      "FriendlyName": "Blue Hood",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": false,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "SkinID": "SKIN99",
+      "Tier": 2,
+      "Version": "0.30"
+    }
+  ],
+  "ShopDef": {
+    "Offers": [],
+    "Categories": [],
+    "OfferRotations": []
+  },
+  "BattlePass": {
+    "PremiumCost": 1200,
+    "TierCost": 30,
+    "Tiers": [
+      {
+        "Tokens": 50,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 100,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 150,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 200,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 250,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 300,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 350,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 400,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 450,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 500,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 550,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 600,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 650,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 700,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 750,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 800,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 850,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 900,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 950,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1000,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1050,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1100,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1150,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1200,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1250,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1300,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1350,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1400,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1450,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      },
+      {
+        "Tokens": 1500,
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "PremiumReward": [
+          {
+            "Amount": 25,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0
+      }
+    ]
+  },
+  "BattlePasses": [
+    {
+      "PassID": 1,
+      "PremiumCost": 1200,
+      "TierCost": 30,
+      "Tiers": [
+        {
+          "Tokens": 50,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 100,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 150,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 200,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 250,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 300,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 350,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 400,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 450,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 500,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 550,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 600,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 650,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 700,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 750,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 800,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 850,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 900,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 950,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1000,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1050,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1100,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1150,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1200,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1250,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1300,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1350,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1400,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1450,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        },
+        {
+          "Tokens": 1500,
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "PremiumReward": [
+            {
+              "Amount": 25,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0
+        }
+      ]
+    }
+  ],
+  "GeneralSettings": {
+    "AskNewConsent": false,
+    "SkinOfferCost": 50,
+    "MatchmakingTimes": [
+      {
+        "Region": "EU",
+        "Time": 18
+      },
+      {
+        "Region": "US",
+        "Time": 18
+      },
+      {
+        "Region": "SA",
+        "Time": 18
+      },
+      {
+        "Region": "ASIA",
+        "Time": 18
+      }
+    ],
+    "VariantPrices": [],
+    "SkinDrops": [],
+    "OverrideLevels": [],
+    "UseOverrideLevels": false,
+    "AndroidInstallRefer": false,
+    "SteamPurchaseGems": 0,
+    "UseLegacyNews": true,
+    "DropSettings": {
+      "DropDefs": [],
+      "Purchases": []
+    },
+    "SkinDrops_v2": {
+      "DuplicateRewards": [
+        {
+          "Currency": "dust",
+          "Rarity": "COMMON",
+          "Tier": 0,
+          "Value": 3
+        },
+        {
+          "Currency": "dust",
+          "Rarity": "UNCOMMON",
+          "Tier": 1,
+          "Value": 5
+        },
+        {
+          "Currency": "dust",
+          "Rarity": "RARE",
+          "Tier": 2,
+          "Value": 10
+        },
+        {
+          "Currency": "dust",
+          "Rarity": "EPIC",
+          "Tier": 3,
+          "Value": 15
+        },
+        {
+          "Currency": "dust",
+          "Rarity": "LEGENDARY",
+          "Tier": 4,
+          "Value": 30
+        },
+        {
+          "Currency": "dust",
+          "Rarity": "MYTHIC",
+          "Tier": 5,
+          "Value": 1
+        },
+        {
+          "Currency": "dust",
+          "Rarity": "SPECIAL",
+          "Tier": 6,
+          "Value": 700
+        }
+      ],
+      "MaxRarity": "LEGENDARY",
+      "MaxTier": 5,
+      "Purchases": [
+        {
+          "Category": "SKINS",
+          "Drops": [
+            3,
+            2,
+            1,
+            2,
+            1,
+            3,
+            1,
+            2,
+            1,
+            2,
+            3,
+            2,
+            1,
+            4,
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            3,
+            1,
+            2,
+            2,
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            4,
+            1,
+            2,
+            3,
+            3,
+            1,
+            1,
+            3,
+            2,
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            2,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            4,
+            1,
+            2,
+            2,
+            3,
+            2,
+            1,
+            2,
+            1,
+            3,
+            1,
+            3,
+            3,
+            1,
+            2,
+            2,
+            2,
+            4,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            1,
+            2,
+            3,
+            2,
+            2
+          ],
+          "Drops_v2": [
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "EPIC",
+            "COMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "EPIC",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "RARE",
+            "COMMON",
+            "COMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "EPIC",
+            "COMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "RARE",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "EPIC",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "UNCOMMON"
+          ],
+          "ID": "FREE",
+          "MaxID": 100,
+          "MinRarity": "COMMON",
+          "MinTier": 1,
+          "Prices": [
+            {
+              "Amount": 1,
+              "Currency": "skin_purchase"
+            },
+            {
+              "Amount": 5,
+              "Currency": "skin_charge"
+            }
+          ],
+          "Priority": 9,
+          "Visible": true
+        },
+        {
+          "Category": "SKINS",
+          "Drops": [
+            3,
+            4,
+            1,
+            2,
+            1,
+            3,
+            1,
+            2,
+            1,
+            2,
+            3,
+            2,
+            1,
+            4,
+            1,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            3,
+            1,
+            2,
+            3,
+            1,
+            2,
+            4,
+            1,
+            2,
+            3,
+            1,
+            2,
+            1,
+            3,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            1,
+            4,
+            1,
+            2,
+            3,
+            3,
+            1,
+            1,
+            3,
+            2,
+            1,
+            3,
+            2,
+            3,
+            2,
+            3,
+            4,
+            1,
+            3,
+            1,
+            2,
+            2,
+            1,
+            3,
+            1,
+            4,
+            1,
+            2,
+            2,
+            3,
+            2,
+            1,
+            2,
+            1,
+            3,
+            3,
+            3,
+            4,
+            5,
+            2,
+            2,
+            2,
+            4,
+            2,
+            1,
+            3,
+            1,
+            1,
+            2,
+            1,
+            3,
+            2,
+            4,
+            2,
+            3,
+            2,
+            2
+          ],
+          "Drops_v2": [
+            "RARE",
+            "EPIC",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "EPIC",
+            "COMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "EPIC",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "EPIC",
+            "COMMON",
+            "UNCOMMON",
+            "RARE",
+            "RARE",
+            "COMMON",
+            "COMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "RARE",
+            "EPIC",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "EPIC",
+            "COMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "LEGENDARY",
+            "UNCOMMON",
+            "UNCOMMON",
+            "UNCOMMON",
+            "EPIC",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "COMMON",
+            "COMMON",
+            "UNCOMMON",
+            "COMMON",
+            "RARE",
+            "UNCOMMON",
+            "EPIC",
+            "UNCOMMON",
+            "RARE",
+            "UNCOMMON",
+            "UNCOMMON"
+          ],
+          "ID": "COMMON",
+          "MaxID": 75,
+          "MinRarity": "COMMON",
+          "MinTier": 1,
+          "Prices": [
+            {
+              "Amount": 55,
+              "Currency": "gems"
+            }
+          ],
+          "Priority": 10,
+          "Visible": true
+        },
+        {
+          "Category": "SKINS",
+          "Drops": [
+            4,
+            4,
+            4,
+            3,
+            4,
+            3,
+            5,
+            3,
+            3,
+            4,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            4,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            5,
+            3,
+            3,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            3,
+            3,
+            4,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            3,
+            5,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3,
+            4,
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            3
+          ],
+          "Drops_v2": [
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "LEGENDARY",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "LEGENDARY",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "EPIC",
+            "RARE",
+            "LEGENDARY",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE",
+            "RARE",
+            "RARE",
+            "EPIC",
+            "RARE",
+            "RARE"
+          ],
+          "ID": "RARE",
+          "MaxID": 100,
+          "MinRarity": "RARE",
+          "MinTier": 3,
+          "Prices": [
+            {
+              "Amount": 90,
+              "Currency": "gems"
+            }
+          ],
+          "Priority": 20,
+          "Visible": true
+        },
+        {
+          "Category": "SKINS",
+          "Drops": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            5,
+            4,
+            6
+          ],
+          "Drops_v2": [
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "EPIC",
+            "LEGENDARY",
+            "EPIC",
+            "SPECIAL"
+          ],
+          "ID": "EPIC",
+          "MaxID": 80,
+          "MinRarity": "EPIC",
+          "MinTier": 4,
+          "Prices": [
+            {
+              "Amount": 90,
+              "Currency": "dust"
+            }
+          ],
+          "Priority": 30,
+          "Visible": false
+        }
+      ],
+      "UpgradePercent": 0.5
+    }
+  },
+  "CustomPartySettings": {
+    "ExcludedMaps": [
+      "eventlevel13_block_legendary",
+      "SSL_011_SharkPirate",
+      "IPL_033_OrangeDM",
+      "IPL_034_OrangeGravity",
+      "IPL_039_Cheese1",
+      "IPL_041_Cheese3",
+      "IPL_038_Capital",
+      "SSL_014_Sharktanic",
+      "level6_hill_sb",
+      "IPL_060_Quaver",
+      "L_058_Niles",
+      "level15_laser_teams",
+      "level15_laser_endless",
+      "L_066_Hydrogen",
+      "level29_rollingtowers_teams",
+      "level6_hill_teams",
+      "Level3_Ice_teams",
+      "level16_temple_teams",
+      "level5_pivot_teams",
+      "level1_whirly_teams",
+      "level14_slide_teams",
+      "level2_tile_teams",
+      "L_062_LaserDashLegendary_quirk_explosive",
+      "L_062_LaserDashLegendary_quirk_green",
+      "L_037_UFO2_quirk_grapple",
+      "L_042_Chicken_quirk_explosive",
+      "L_042_Chicken_quirk_grapple",
+      "L_054_Bounce_quirk_grapple",
+      "L_058_Niles_quirk_explosive",
+      "level8_honey_quirk_green",
+      "level8_honey_quirk_redblue",
+      "level11_lava_quirk_redblue",
+      "level11_lava_quirk_explosive",
+      "level12_bomb_quirk_explosive",
+      "level19_legendary_quirk_green",
+      "level19_legendary_quirk_redblue",
+      "level19_block_quirk_green",
+      "level21_pillar_quirk_green",
+      "level28_ufo_quirk_grapple",
+      "L_051_Avalanche_quirk_redblue",
+      "SSL_014_Sharktanic_quirk_redblue",
+      "L_068_Brawler",
+      "level28_ufo_teams",
+      "L_035_beachCarnival_teams",
+      "level18_jungle_teams",
+      "level11_lava_teams",
+      "level7_moving_teams",
+      "level20_paint_teams",
+      "level13_gravity_teams",
+      "level30_Jumping_teams",
+      "eventlevel7_pivotsl_teams",
+      "level24_streamtiles_teams",
+      "level22_bot_teams",
+      "level15_laser_teams",
+      "level1_whirly_teams",
+      "level2_tile_teams",
+      "level14_slide_teams",
+      "L_042_Chicken_teams",
+      "level5_pivot_teams",
+      "L_071_Chronos",
+      "L_071_Chronos_Easy",
+      "L_069_Square",
+      "L_068_Brawler_teams",
+      "L_037_UFO2_teams",
+      "eventlevel9_cannonchaos_teams",
+      "L_058_Niles_teams",
+      "level9_seesaw_teams",
+      "level4_pushy_teams",
+      "SSL_016_IceSki_teams",
+      "eventlevel10_terrortumble_teams",
+      "eventlevel6_lavasl_teams",
+      "eventlevel5_paintsl_teams",
+      "SSL_015_slides_teams",
+      "L_054_Bounce_teams"
+    ],
+    "ExcludedMapsForLastRound": [
+      "level10_soccer",
+      "level17_rocket",
+      "IPL_060_Quaver",
+      "level15_laser_teams",
+      "level29_rollingtowers_teams",
+      "level6_hill_teams",
+      "Level3_Ice_teams",
+      "level16_temple_teams",
+      "level5_pivot_teams",
+      "level1_whirly_teams",
+      "level14_slide_teams",
+      "level2_tile_teams",
+      "L_066_Hydrogen",
+      "level24_streamtiles_teams",
+      "level22_bot_teams",
+      "level15_laser_teams",
+      "level1_whirly_teams",
+      "level2_tile_teams",
+      "level14_slide_teams",
+      "L_042_Chicken_teams",
+      "level5_pivot_teams",
+      "L_071_Chronos",
+      "L_071_Chronos_Easy",
+      "L_069_Square",
+      "L_068_Brawler_teams",
+      "L_037_UFO2_teams",
+      "eventlevel9_cannonchaos_teams",
+      "L_058_Niles_teams",
+      "level9_seesaw_teams",
+      "level4_pushy_teams",
+      "SSL_016_IceSki_teams",
+      "eventlevel10_terrortumble_teams",
+      "eventlevel6_lavasl_teams",
+      "eventlevel5_paintsl_teams",
+      "SSL_015_slides_teams",
+      "L_054_Bounce_teams"
+    ],
+    "ExcludedMapsPerRound": {
+      "1": [
+        "eventlevel13_block_legendary",
+        "IPL_039_Cheese1",
+        "IPL_041_Cheese3",
+        "IPL_038_Capital",
+        "SSL_011_SharkPirate",
+        "IPL_033_OrangeDM",
+        "IPL_034_OrangeGravity",
+        "SSL_014_Sharktanic",
+        "level6_hill_sb",
+        "IPL_060_Quaver",
+        "L_058_Niles",
+        "level15_laser_teams",
+        "level15_laser_endless",
+        "L_066_Hydrogen",
+        "level29_rollingtowers_teams",
+        "level6_hill_teams",
+        "Level3_Ice_teams",
+        "level16_temple_teams",
+        "level5_pivot_teams",
+        "level1_whirly_teams",
+        "level14_slide_teams",
+        "level2_tile_teams",
+        "L_062_LaserDashLegendary_quirk_explosive",
+        "L_062_LaserDashLegendary_quirk_green",
+        "L_037_UFO2_quirk_grapple",
+        "L_042_Chicken_quirk_explosive",
+        "L_042_Chicken_quirk_grapple",
+        "L_054_Bounce_quirk_grapple",
+        "L_058_Niles_quirk_explosive",
+        "level8_honey_quirk_green",
+        "level8_honey_quirk_redblue",
+        "level11_lava_quirk_redblue",
+        "level11_lava_quirk_explosive",
+        "level12_bomb_quirk_explosive",
+        "level19_legendary_quirk_green",
+        "level19_legendary_quirk_redblue",
+        "level19_block_quirk_green",
+        "level21_pillar_quirk_green",
+        "level28_ufo_quirk_grapple",
+        "L_051_Avalanche_quirk_redblue",
+        "SSL_014_Sharktanic_quirk_redblue",
+        "L_068_Brawler",
+        "level28_ufo_teams",
+        "L_035_beachCarnival_teams",
+        "level18_jungle_teams",
+        "level11_lava_teams",
+        "level7_moving_teams",
+        "level20_paint_teams",
+        "level13_gravity_teams",
+        "level30_Jumping_teams",
+        "eventlevel7_pivotsl_teams",
+        "level24_streamtiles_teams",
+        "level22_bot_teams",
+        "level15_laser_teams",
+        "level1_whirly_teams",
+        "level2_tile_teams",
+        "level14_slide_teams",
+        "L_042_Chicken_teams",
+        "level5_pivot_teams",
+        "L_071_Chronos",
+        "L_071_Chronos_Easy",
+        "L_069_Square",
+        "L_068_Brawler_teams",
+        "L_037_UFO2_teams",
+        "eventlevel9_cannonchaos_teams",
+        "L_058_Niles_teams",
+        "level9_seesaw_teams",
+        "level4_pushy_teams",
+        "SSL_016_IceSki_teams",
+        "eventlevel10_terrortumble_teams",
+        "eventlevel6_lavasl_teams",
+        "eventlevel5_paintsl_teams",
+        "SSL_015_slides_teams",
+        "L_054_Bounce_teams"
+      ],
+      "2": [
+        "eventlevel13_block_legendary",
+        "SSL_011_SharkPirate",
+        "IPL_039_Cheese1",
+        "IPL_041_Cheese3",
+        "IPL_038_Capital",
+        "IPL_033_OrangeDM",
+        "IPL_034_OrangeGravity",
+        "SSL_014_Sharktanic",
+        "level6_hill_sb",
+        "L_058_Niles",
+        "IPL_060_Quaver",
+        "SSL_017_Vertigo",
+        "SSL_017_Vertigo_Easy",
+        "level15_laser_teams",
+        "level15_laser_endless",
+        "L_066_Hydrogen",
+        "level29_rollingtowers_teams",
+        "level6_hill_teams",
+        "Level3_Ice_teams",
+        "level16_temple_teams",
+        "level5_pivot_teams",
+        "level1_whirly_teams",
+        "level14_slide_teams",
+        "level2_tile_teams",
+        "L_062_LaserDashLegendary_quirk_explosive",
+        "L_062_LaserDashLegendary_quirk_green",
+        "L_037_UFO2_quirk_grapple",
+        "L_042_Chicken_quirk_explosive",
+        "L_042_Chicken_quirk_grapple",
+        "L_054_Bounce_quirk_grapple",
+        "L_058_Niles_quirk_explosive",
+        "level8_honey_quirk_green",
+        "level8_honey_quirk_redblue",
+        "level11_lava_quirk_redblue",
+        "level11_lava_quirk_explosive",
+        "level12_bomb_quirk_explosive",
+        "level19_legendary_quirk_green",
+        "level19_legendary_quirk_redblue",
+        "level19_block_quirk_green",
+        "level21_pillar_quirk_green",
+        "level28_ufo_quirk_grapple",
+        "L_051_Avalanche_quirk_redblue",
+        "SSL_014_Sharktanic_quirk_redblue",
+        "L_066_Hydrogen",
+        "L_068_Brawler",
+        "level28_ufo_teams",
+        "L_035_beachCarnival_teams",
+        "level18_jungle_teams",
+        "level11_lava_teams",
+        "level7_moving_teams",
+        "level20_paint_teams",
+        "level13_gravity_teams",
+        "level30_Jumping_teams",
+        "eventlevel7_pivotsl_teams",
+        "level24_streamtiles_teams",
+        "level22_bot_teams",
+        "level15_laser_teams",
+        "level1_whirly_teams",
+        "level2_tile_teams",
+        "level14_slide_teams",
+        "L_042_Chicken_teams",
+        "level5_pivot_teams",
+        "L_071_Chronos",
+        "L_071_Chronos_Easy",
+        "L_069_Square",
+        "L_068_Brawler_teams",
+        "L_037_UFO2_teams",
+        "eventlevel9_cannonchaos_teams",
+        "L_058_Niles_teams",
+        "level9_seesaw_teams",
+        "level4_pushy_teams",
+        "SSL_016_IceSki_teams",
+        "eventlevel10_terrortumble_teams",
+        "eventlevel6_lavasl_teams",
+        "eventlevel5_paintsl_teams",
+        "SSL_015_slides_teams",
+        "L_054_Bounce_teams"
+      ],
+      "3": [
+        "eventlevel13_block_legendary",
+        "SSL_011_SharkPirate",
+        "IPL_039_Cheese1",
+        "IPL_041_Cheese3",
+        "IPL_038_Capital",
+        "IPL_033_OrangeDM",
+        "IPL_034_OrangeGravity",
+        "SSL_014_Sharktanic",
+        "level6_hill_sb",
+        "level10_soccer",
+        "level17_rocket",
+        "L_058_Niles",
+        "IPL_060_Quaver",
+        "SSL_017_Vertigo",
+        "SSL_017_Vertigo_Easy",
+        "level15_laser_teams",
+        "level15_laser_endless",
+        "L_066_Hydrogen",
+        "level29_rollingtowers_teams",
+        "level6_hill_teams",
+        "Level3_Ice_teams",
+        "level16_temple_teams",
+        "level5_pivot_teams",
+        "level1_whirly_teams",
+        "level14_slide_teams",
+        "level2_tile_teams",
+        "L_062_LaserDashLegendary_quirk_explosive",
+        "L_062_LaserDashLegendary_quirk_green",
+        "L_037_UFO2_quirk_grapple",
+        "L_042_Chicken_quirk_explosive",
+        "L_042_Chicken_quirk_grapple",
+        "L_054_Bounce_quirk_grapple",
+        "L_058_Niles_quirk_explosive",
+        "level8_honey_quirk_green",
+        "level8_honey_quirk_redblue",
+        "level11_lava_quirk_redblue",
+        "level11_lava_quirk_explosive",
+        "level12_bomb_quirk_explosive",
+        "level19_legendary_quirk_green",
+        "level19_legendary_quirk_redblue",
+        "level19_block_quirk_green",
+        "level21_pillar_quirk_green",
+        "level28_ufo_quirk_grapple",
+        "L_051_Avalanche_quirk_redblue",
+        "SSL_014_Sharktanic_quirk_redblue",
+        "L_066_Hydrogen",
+        "L_068_Brawler",
+        "level28_ufo_teams",
+        "L_035_beachCarnival_teams",
+        "level18_jungle_teams",
+        "level11_lava_teams",
+        "level7_moving_teams",
+        "level20_paint_teams",
+        "level13_gravity_teams",
+        "level30_Jumping_teams",
+        "eventlevel7_pivotsl_teams",
+        "level24_streamtiles_teams",
+        "level22_bot_teams",
+        "level15_laser_teams",
+        "level1_whirly_teams",
+        "level2_tile_teams",
+        "level14_slide_teams",
+        "L_042_Chicken_teams",
+        "level5_pivot_teams",
+        "L_071_Chronos",
+        "L_071_Chronos_Easy",
+        "L_069_Square",
+        "L_068_Brawler_teams",
+        "L_037_UFO2_teams",
+        "eventlevel9_cannonchaos_teams",
+        "L_058_Niles_teams",
+        "level9_seesaw_teams",
+        "level4_pushy_teams",
+        "SSL_016_IceSki_teams",
+        "eventlevel10_terrortumble_teams",
+        "eventlevel6_lavasl_teams",
+        "eventlevel5_paintsl_teams",
+        "SSL_015_slides_teams",
+        "L_054_Bounce_teams"
+      ]
+    },
+    "MaxStartingPlayers": 32,
+    "MaxStartingRounds": 3,
+    "PlayWithBotsSelected": true,
+    "RoundsLogic": [
+      {
+        "FromPlayers": 1,
+        "MaxRoundsAllowed": 1,
+        "ToPlayers": 2
+      },
+      {
+        "FromPlayers": 3,
+        "MaxRoundsAllowed": 2,
+        "ToPlayers": 3
+      },
+      {
+        "FromPlayers": 4,
+        "MaxRoundsAllowed": 3,
+        "ToPlayers": 32
+      }
+    ],
+    "RoundsQualificationLogic": {
+      "1": [
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 1
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 2
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 3
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 4
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 5
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 6
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 7
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 8
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 9
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 10
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 11
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 12
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 13
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 14
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 15
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 16
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 17
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 18
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 19
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 20
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 21
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 22
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 23
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 24
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 25
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 26
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 27
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 28
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 29
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 30
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 31
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 32
+        }
+      ],
+      "2": [
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 1
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 2
+        },
+        {
+          "Qualified": [
+            2,
+            1
+          ],
+          "StartingPlayers": 3
+        },
+        {
+          "Qualified": [
+            2,
+            1
+          ],
+          "StartingPlayers": 4
+        },
+        {
+          "Qualified": [
+            3,
+            1
+          ],
+          "StartingPlayers": 5
+        },
+        {
+          "Qualified": [
+            3,
+            1
+          ],
+          "StartingPlayers": 6
+        },
+        {
+          "Qualified": [
+            4,
+            1
+          ],
+          "StartingPlayers": 7
+        },
+        {
+          "Qualified": [
+            4,
+            1
+          ],
+          "StartingPlayers": 8
+        },
+        {
+          "Qualified": [
+            5,
+            1
+          ],
+          "StartingPlayers": 9
+        },
+        {
+          "Qualified": [
+            5,
+            1
+          ],
+          "StartingPlayers": 10
+        },
+        {
+          "Qualified": [
+            6,
+            1
+          ],
+          "StartingPlayers": 11
+        },
+        {
+          "Qualified": [
+            6,
+            1
+          ],
+          "StartingPlayers": 12
+        },
+        {
+          "Qualified": [
+            7,
+            1
+          ],
+          "StartingPlayers": 13
+        },
+        {
+          "Qualified": [
+            7,
+            1
+          ],
+          "StartingPlayers": 14
+        },
+        {
+          "Qualified": [
+            8,
+            1
+          ],
+          "StartingPlayers": 15
+        },
+        {
+          "Qualified": [
+            8,
+            1
+          ],
+          "StartingPlayers": 16
+        },
+        {
+          "Qualified": [
+            9,
+            1
+          ],
+          "StartingPlayers": 17
+        },
+        {
+          "Qualified": [
+            9,
+            1
+          ],
+          "StartingPlayers": 18
+        },
+        {
+          "Qualified": [
+            10,
+            1
+          ],
+          "StartingPlayers": 19
+        },
+        {
+          "Qualified": [
+            10,
+            1
+          ],
+          "StartingPlayers": 20
+        },
+        {
+          "Qualified": [
+            11,
+            1
+          ],
+          "StartingPlayers": 21
+        },
+        {
+          "Qualified": [
+            11,
+            1
+          ],
+          "StartingPlayers": 22
+        },
+        {
+          "Qualified": [
+            12,
+            1
+          ],
+          "StartingPlayers": 23
+        },
+        {
+          "Qualified": [
+            12,
+            1
+          ],
+          "StartingPlayers": 24
+        },
+        {
+          "Qualified": [
+            13,
+            1
+          ],
+          "StartingPlayers": 25
+        },
+        {
+          "Qualified": [
+            13,
+            1
+          ],
+          "StartingPlayers": 26
+        },
+        {
+          "Qualified": [
+            14,
+            1
+          ],
+          "StartingPlayers": 27
+        },
+        {
+          "Qualified": [
+            14,
+            1
+          ],
+          "StartingPlayers": 28
+        },
+        {
+          "Qualified": [
+            15,
+            1
+          ],
+          "StartingPlayers": 29
+        },
+        {
+          "Qualified": [
+            15,
+            1
+          ],
+          "StartingPlayers": 30
+        },
+        {
+          "Qualified": [
+            16,
+            1
+          ],
+          "StartingPlayers": 31
+        },
+        {
+          "Qualified": [
+            16,
+            1
+          ],
+          "StartingPlayers": 32
+        }
+      ],
+      "3": [
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 1
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 2
+        },
+        {
+          "Qualified": [
+            1
+          ],
+          "StartingPlayers": 3
+        },
+        {
+          "Qualified": [
+            3,
+            2,
+            1
+          ],
+          "StartingPlayers": 4
+        },
+        {
+          "Qualified": [
+            3,
+            2,
+            1
+          ],
+          "StartingPlayers": 5
+        },
+        {
+          "Qualified": [
+            3,
+            2,
+            1
+          ],
+          "StartingPlayers": 6
+        },
+        {
+          "Qualified": [
+            4,
+            2,
+            1
+          ],
+          "StartingPlayers": 7
+        },
+        {
+          "Qualified": [
+            4,
+            2,
+            1
+          ],
+          "StartingPlayers": 8
+        },
+        {
+          "Qualified": [
+            5,
+            3,
+            1
+          ],
+          "StartingPlayers": 9
+        },
+        {
+          "Qualified": [
+            5,
+            3,
+            1
+          ],
+          "StartingPlayers": 10
+        },
+        {
+          "Qualified": [
+            6,
+            3,
+            1
+          ],
+          "StartingPlayers": 11
+        },
+        {
+          "Qualified": [
+            6,
+            3,
+            1
+          ],
+          "StartingPlayers": 12
+        },
+        {
+          "Qualified": [
+            7,
+            4,
+            1
+          ],
+          "StartingPlayers": 13
+        },
+        {
+          "Qualified": [
+            7,
+            4,
+            1
+          ],
+          "StartingPlayers": 14
+        },
+        {
+          "Qualified": [
+            8,
+            4,
+            1
+          ],
+          "StartingPlayers": 15
+        },
+        {
+          "Qualified": [
+            8,
+            4,
+            1
+          ],
+          "StartingPlayers": 16
+        },
+        {
+          "Qualified": [
+            9,
+            5,
+            1
+          ],
+          "StartingPlayers": 17
+        },
+        {
+          "Qualified": [
+            9,
+            5,
+            1
+          ],
+          "StartingPlayers": 18
+        },
+        {
+          "Qualified": [
+            10,
+            5,
+            1
+          ],
+          "StartingPlayers": 19
+        },
+        {
+          "Qualified": [
+            10,
+            5,
+            1
+          ],
+          "StartingPlayers": 20
+        },
+        {
+          "Qualified": [
+            11,
+            6,
+            1
+          ],
+          "StartingPlayers": 21
+        },
+        {
+          "Qualified": [
+            11,
+            6,
+            1
+          ],
+          "StartingPlayers": 22
+        },
+        {
+          "Qualified": [
+            12,
+            6,
+            1
+          ],
+          "StartingPlayers": 23
+        },
+        {
+          "Qualified": [
+            12,
+            6,
+            1
+          ],
+          "StartingPlayers": 24
+        },
+        {
+          "Qualified": [
+            13,
+            7,
+            1
+          ],
+          "StartingPlayers": 25
+        },
+        {
+          "Qualified": [
+            13,
+            7,
+            1
+          ],
+          "StartingPlayers": 26
+        },
+        {
+          "Qualified": [
+            14,
+            7,
+            1
+          ],
+          "StartingPlayers": 27
+        },
+        {
+          "Qualified": [
+            14,
+            7,
+            1
+          ],
+          "StartingPlayers": 28
+        },
+        {
+          "Qualified": [
+            15,
+            8,
+            1
+          ],
+          "StartingPlayers": 29
+        },
+        {
+          "Qualified": [
+            15,
+            8,
+            1
+          ],
+          "StartingPlayers": 30
+        },
+        {
+          "Qualified": [
+            16,
+            8,
+            1
+          ],
+          "StartingPlayers": 31
+        },
+        {
+          "Qualified": [
+            16,
+            8,
+            1
+          ],
+          "StartingPlayers": 32
+        }
+      ]
+    }
+  },
+  "FriendsListSettings": {
+    "MaxFriendsNumber": 100,
+    "NickNameColor": "#00FF00",
+    "SecondsToInviteAgainToAParty": 5,
+    "SecondsToRefreshFriendsData": 60
+  },
+  "PhotonSettings": {
+    "AmountOfPingsToConsiderItAHighConfidentPing": 25,
+    "BotsSettings": {
+      "MaxAddTimer": 1,
+      "MaxBotTimerIncreaseFast": 1,
+      "MaxBotTimerIncreaseSlow": 0.2,
+      "MaxChanceToSlowDownBotTimerIncrease": 10,
+      "MinAddTimer": 1,
+      "MinBotTimerIncreaseFast": 1.8,
+      "MinBotTimerIncreaseSlow": 0.4,
+      "MinChanceToSlowDownBotTimerIncrease": 3
+    },
+    "CarouselWarningThresholdSeconds": 45,
+    "ClientDisconnectTimeoutMillis": 20000,
+    "ClientSentCountAllowance": 5,
+    "DefaultPhotonRegionsConfiguration": {
+      "DefaultRegion": "EU",
+      "RegionsByContinent": [
+        {
+          "Continent": "AS",
+          "DefaultRegion": "ASIA"
+        },
+        {
+          "Continent": "OC",
+          "DefaultRegion": "ASIA"
+        },
+        {
+          "Continent": "NA",
+          "DefaultRegion": "US"
+        },
+        {
+          "Continent": "SA",
+          "DefaultRegion": "SA"
+        }
+      ],
+      "RegionsByCountry": [
+        {
+          "Country": "MX",
+          "DefaultRegion": "USSC"
+        }
+      ]
+    },
+    "DelayToCloseRoomSeconds": 5,
+    "DisconnectAfterKeepAlive": false,
+    "DisconnectAfterKeepAliveMatchmaking": false,
+    "ExtraTimeToJoinMasterIfPartyMergeFailedSeconds": 3,
+    "GoodPingThreshold": 50,
+    "ManualDisconnectTimeout": 0.5,
+    "MapBakingTimeoutSeconds": 24,
+    "MapHydrationTimeoutSeconds": 12,
+    "MatchmakingLoadWaitTimerSeconds": 15,
+    "MatchmakingTimeoutSeconds": 45,
+    "MaxRoomMergeSearchTimeSeconds": 10,
+    "MaxTotalTimeToForceDisconnectSeconds": 90,
+    "MinimumPingDifferenceToRecommendAChange": 20,
+    "NetworkKeepAlive": true,
+    "NetworkKeepAliveTime": 20,
+    "NetworkKeepAliveTimeMatchmaking": 15,
+    "PhotonAppIdMappers": [
+      {
+        "AppId": "0a7dcef2-fa08-477c-b070-700fbb112248",
+        "MinVersion": "0.45"
+      }
+    ],
+    "PhotonRegions": [
+      {
+        "IsAvailable": true,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_ASIA",
+        "LocalizedNameKey": "SERVER_REGION_NAME_ASIA",
+        "RegionCode": "ASIA"
+      },
+      {
+        "IsAvailable": true,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_EUROPE",
+        "LocalizedNameKey": "SERVER_REGION_NAME_EUROPE",
+        "RegionCode": "EU"
+      },
+      {
+        "IsAvailable": false,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_INDIA",
+        "LocalizedNameKey": "SERVER_REGION_NAME_INDIA",
+        "RegionCode": "IN"
+      },
+      {
+        "IsAvailable": true,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_INDIA_WEST",
+        "LocalizedNameKey": "SERVER_REGION_NAME_INDIA_WEST",
+        "RegionCode": "INW"
+      },
+      {
+        "IsAvailable": false,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_TURKEY",
+        "LocalizedNameKey": "SERVER_REGION_NAME_TURKEY",
+        "RegionCode": "TR"
+      },
+      {
+        "IsAvailable": true,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_NORTH_AMERICA",
+        "LocalizedNameKey": "SERVER_REGION_NAME_NORTH_AMERICA",
+        "RegionCode": "US"
+      },
+      {
+        "IsAvailable": true,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_SOUTH_AMERICA",
+        "LocalizedNameKey": "SERVER_REGION_NAME_SOUTH_AMERICA",
+        "RegionCode": "SA"
+      },
+      {
+        "IsAvailable": true,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_US_SOUTH_CENTRAL",
+        "LocalizedNameKey": "SERVER_REGION_NAME_US_SOUTH_CENTRAL",
+        "RegionCode": "USSC"
+      },
+      {
+        "IsAvailable": false,
+        "LocalizedCodeKey": "SERVER_REGION_CODE_US_WEST",
+        "LocalizedNameKey": "SERVER_REGION_NAME_US_WEST",
+        "RegionCode": "USW"
+      }
+    ],
+    "PhotonServiceTimeWarningThresholdSeconds": 3,
+    "PingCalculationIntervalSeconds": 3600,
+    "QuantumRuntimeConfig": {
+      "GameStartFrame": 330,
+      "LevelIntroFrame": 90,
+      "LevelPickFrame": 30,
+      "StartTimerFrame": 240
+    },
+    "RegionsWithMergeParties": [
+      "ASIA",
+      "EU",
+      "IN",
+      "INW",
+      "TR",
+      "USSC",
+      "USW",
+      "SA",
+      "US"
+    ],
+    "RegionsWithPluginFactory": [
+      "ASIA",
+      "EU",
+      "IN",
+      "INW",
+      "TR",
+      "USSC",
+      "USW",
+      "SA",
+      "US"
+    ],
+    "RegionsWithRoomManagement": [
+      "ASIA",
+      "EU",
+      "IN",
+      "INW",
+      "TR",
+      "USSC",
+      "USW",
+      "SA",
+      "US"
+    ],
+    "TournamentRoundsSettings": {
+      "ExpectedPlayersOnTournamentSecondRound": 16,
+      "ExpectedPlayersOnTournamentThirdRound": 8
+    }
+  },
+  "InGameNotifications": {
+    "PartyInviteBlackoutSeconds": 60,
+    "TimeDisplayingNotification": 5
+  },
+  "SupportSettings": {
+    "EnableSupportRequests": true,
+    "MaxLogConditionLength": 150,
+    "SendAnyLogs": false,
+    "SendNormalLogs": false,
+    "SkipLogsStartingWith": [
+      "Adjusting Clock"
+    ]
+  },
+  "PusherSettings": {},
+  "AnalyticsSettings": {
+    "PerformanceAnalyticsIntervalMinutes": 10
+  },
+  "GameEvents": [],
+  "GameEventProgressions": [],
+  "GameEventXPTypes": [],
+  "GameEventsLeaderboardRewards": [],
+  "LocalNotifications": {},
+  "Emotes_v2": [],
+  "Footsteps_v2": [],
+  "Animations_v2": []
+}

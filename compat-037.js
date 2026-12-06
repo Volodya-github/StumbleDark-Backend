@@ -5,6 +5,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const zlib = require('node:zlib');
 const shared = require('./shared-037.json');
+const shared050 = require('./shared-050.json');
+function forVersion(user, version) { return version && version.startsWith('0.50') ? {...user, Version:'0.50', FeaturesEnabled:user.FeaturesEnabled||[], StumbleId:user.StumbleId||user.UniqueId, LatestNewsIdBackend:0} : user; }
 require('dotenv').config({path:path.join(__dirname,'.env'),quiet:true});
 const {MongoClient}=require('mongodb');
 const {AccountStore}=require('./accounts-037');
@@ -25,14 +27,15 @@ const server = http.createServer(async (req,res) => {
    catch {return send(res,503,{ok:false,error:'Database unavailable'});}
   }
   if(route==='/onlinecheck'||route==='/api/v1/ping') return send(res,200,'OK');
-  if(route.startsWith('/shared/')||route==='/user/config') return send(res,200,shared);
+  if(route.startsWith('/shared/')) { const v=route.split('/')[2]; return send(res,200,Number(v)>=40||v==='0.50'?shared050:shared); }
+  if(route==='/user/config') return send(res,200,shared050);
   if(route==='/api/maintenance') return send(res,200,{maintenance:false});
   if(route==='/api/update-required') return send(res,200,{updateRequired:false,requiredVersion:'0.37'});
   let auth={}; try {auth=JSON.parse(req.headers.authorization||'{}');}catch{}
   const device=body.DeviceId||auth.DeviceId;
   if(route==='/user/login') {
    if(!device) return send(res,400,{error:'DeviceId is required'});
-   const u=await accounts.login(device);return send(res,200,{User:u});
+   const u=await accounts.login(device); console.log('CLIENT_VERSION',body.Version||body.ClientVersion||'unspecified'); return send(res,200,{User:forVersion(u,body.Version||body.ClientVersion)});
   }
   if(route==='/user/news'||route==='/news/getall') return send(res,200,{News:[],Version:0});
   if(route==='/servers'||route.startsWith('/servers/')) return send(res,200,[]);
@@ -70,4 +73,5 @@ async function stop(){
  await client.close();clearTimeout(timeout);process.exit(0);
 }
 process.on('SIGINT',stop);process.on('SIGTERM',stop);
+
 
