@@ -8978,7 +8978,163 @@
   "GameEventXPTypes": [],
   "GameEventsLeaderboardRewards": [],
   "LocalNotifications": {},
-  "Emotes_v2": [],
+  "Emotes_v2": [
+    {
+      "ID": "emote_angry",
+      "Hidden": false,
+      "FriendlyName": "emote_angry"
+    },
+    {
+      "ID": "emote_boo",
+      "Hidden": false,
+      "FriendlyName": "emote_boo"
+    },
+    {
+      "ID": "emote_cool",
+      "Hidden": false,
+      "FriendlyName": "emote_cool"
+    },
+    {
+      "ID": "emote_crown",
+      "Hidden": false,
+      "FriendlyName": "emote_crown"
+    },
+    {
+      "ID": "emote_cry",
+      "Hidden": false,
+      "FriendlyName": "emote_cry"
+    },
+    {
+      "ID": "emote_dab",
+      "Hidden": false,
+      "FriendlyName": "emote_dab"
+    },
+    {
+      "ID": "emote_gg",
+      "Hidden": false,
+      "FriendlyName": "emote_gg"
+    },
+    {
+      "ID": "emote_go",
+      "Hidden": false,
+      "FriendlyName": "emote_go"
+    },
+    {
+      "ID": "emote_haha",
+      "Hidden": false,
+      "FriendlyName": "emote_haha"
+    },
+    {
+      "ID": "emote_happy",
+      "Hidden": false,
+      "FriendlyName": "emote_happy"
+    },
+    {
+      "ID": "emote_hi",
+      "Hidden": false,
+      "FriendlyName": "emote_hi"
+    },
+    {
+      "ID": "emote_hug",
+      "Hidden": false,
+      "FriendlyName": "emote_hug"
+    },
+    {
+      "ID": "emote_kick",
+      "Hidden": false,
+      "FriendlyName": "emote_kick"
+    },
+    {
+      "ID": "emote_punch",
+      "Hidden": false,
+      "FriendlyName": "emote_punch"
+    },
+    {
+      "ID": "emote_rip",
+      "Hidden": false,
+      "FriendlyName": "emote_rip"
+    },
+    {
+      "ID": "emote_skull",
+      "Hidden": false,
+      "FriendlyName": "emote_skull"
+    },
+    {
+      "ID": "emote_taunt1",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt1"
+    },
+    {
+      "ID": "emote_taunt10",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt10"
+    },
+    {
+      "ID": "emote_taunt11",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt11"
+    },
+    {
+      "ID": "emote_taunt12",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt12"
+    },
+    {
+      "ID": "emote_taunt13",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt13"
+    },
+    {
+      "ID": "emote_taunt2",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt2"
+    },
+    {
+      "ID": "emote_taunt3",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt3"
+    },
+    {
+      "ID": "emote_taunt4",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt4"
+    },
+    {
+      "ID": "emote_taunt5",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt5"
+    },
+    {
+      "ID": "emote_taunt6",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt6"
+    },
+    {
+      "ID": "emote_taunt7",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt7"
+    },
+    {
+      "ID": "emote_taunt8",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt8"
+    },
+    {
+      "ID": "emote_taunt9",
+      "Hidden": false,
+      "FriendlyName": "emote_taunt9"
+    },
+    {
+      "ID": "emote_thumb",
+      "Hidden": false,
+      "FriendlyName": "emote_thumb"
+    },
+    {
+      "ID": "emote_thumb2",
+      "Hidden": false,
+      "FriendlyName": "emote_thumb2"
+    }
+  ],
   "Footsteps_v2": [],
   "Animations_v2": []
 }
