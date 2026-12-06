@@ -5652,7 +5652,32 @@
   "ShopDef": {
     "Offers": [],
     "Categories": [],
-    "OfferRotations": []
+    "OfferRotations": [],
+    "OfferRotations_v2": [],
+    "Offers_v2": [],
+    "Gachas": [],
+    "LuckySpinWheelPurchasableItems": [],
+    "CreatorCode": {},
+    "LuckySpinWheel": {
+      "Id": "lucky_spin_wheel",
+      "ShopItemHeader": "FREE_PRIZES",
+      "ShopItemDescription": "",
+      "ShopItemBackgroundImage": "orangePanel",
+      "PopupHeader": "FREE_PRIZES",
+      "PopupSubHeader": "",
+      "PopupDescription": "",
+      "PopupBackgroundImage": "orangePanel",
+      "SpinHeader": "FREE_PRIZES",
+      "LuckySpinWheelPurchasableItem": "lucky_spin_wheel",
+      "RotationItemList": [],
+      "SpinVisualDropsList": [],
+      "DropChancesVisuals": {},
+      "AdSpinCooldownSeconds": 900,
+      "GlobalResetTimeSeconds": 86400,
+      "RawGlobalResetTimeSeconds": 86400,
+      "GlobalResetTimeOffsetSeconds": 0,
+      "AdSpinMaxAmountPerCycle": 0
+    }
   },
   "BattlePass": {
     "PremiumCost": 1200,
