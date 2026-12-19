@@ -7736,6 +7736,10 @@
         }
       ],
       "UpgradePercent": 0.5
+    },
+    "RoomCode": {
+      "Min": 10000,
+      "Max": 100000
     }
   },
   "CustomPartySettings": {
