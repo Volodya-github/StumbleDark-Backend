@@ -5647,6 +5647,17 @@
       "SkinID": "SKIN99",
       "Tier": 2,
       "Version": "0.30"
+    },
+    {
+      "FriendlyName": "PIKACHU",
+      "Hidden": false,
+      "IsFallback": false,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "SkinID": "SKIN999",
+      "Tier": 6,
+      "Version": "0.50"
     }
   ],
   "ShopDef": {
@@ -7736,10 +7747,6 @@
         }
       ],
       "UpgradePercent": 0.5
-    },
-    "RoomCode": {
-      "Min": 10000,
-      "Max": 100000
     }
   },
   "CustomPartySettings": {
@@ -9139,6 +9146,1268 @@
       "FriendlyName": "emote_thumb2"
     }
   ],
-  "Footsteps_v2": [],
-  "Animations_v2": []
+  "Footsteps_v2": [
+    {
+      "FriendlyName": "Bubbles",
+      "Hidden": false,
+      "ID": "footsteps_bubble",
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Confetti",
+      "Hidden": false,
+      "ID": "footsteps_confetti",
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Default",
+      "Hidden": false,
+      "ID": "footsteps_smoke",
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Sparkles",
+      "Hidden": false,
+      "ID": "footsteps_sparkles",
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Fire",
+      "Hidden": false,
+      "ID": "footsteps_fire",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Haha",
+      "Hidden": false,
+      "ID": "footsteps_haha",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Heart",
+      "Hidden": false,
+      "ID": "footsteps_heart",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Money",
+      "Hidden": false,
+      "ID": "footsteps_money",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Notes",
+      "Hidden": false,
+      "ID": "footsteps_note",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Skulls",
+      "Hidden": false,
+      "ID": "footsteps_skull",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Rainbow",
+      "Hidden": false,
+      "ID": "footsteps_rainbow",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Candies",
+      "Hidden": false,
+      "ID": "footsteps_candy",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Machine Parts",
+      "Hidden": false,
+      "ID": "footsteps_machine",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Slime",
+      "Hidden": false,
+      "ID": "footsteps_slime",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Soccer Ball",
+      "Hidden": false,
+      "ID": "Steps016_SoccerBall",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Trophies",
+      "Hidden": false,
+      "ID": "Steps017_Trophies",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Crowns",
+      "Hidden": false,
+      "ID": "Steps018_Crowns",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Presents",
+      "Hidden": false,
+      "ID": "Steps036_ChristmasGifts",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Smoke",
+      "Hidden": false,
+      "ID": "Steps040_Smoke",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Banana",
+      "Hidden": false,
+      "ID": "footsteps_banana",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Lightning",
+      "Hidden": false,
+      "ID": "Steps019_Lightning",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Snowflakes",
+      "Hidden": false,
+      "ID": "Steps020_Snowflakes",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Carrots",
+      "Hidden": false,
+      "ID": "Steps032_Carrots",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "#1",
+      "Hidden": false,
+      "ID": "Steps031_Number1",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Fireworks",
+      "Hidden": false,
+      "ID": "Steps035_Fireworks",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "American Footballs",
+      "Hidden": false,
+      "ID": "Steps041_AmericanFootballs",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Boxing Gloves",
+      "Hidden": false,
+      "ID": "Steps043_BoxingGloves",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Heart Pop",
+      "Hidden": false,
+      "ID": "Steps045_Hearts",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Flowers Steps",
+      "Hidden": false,
+      "ID": "Steps060_SproutingFlowers",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Doves",
+      "Hidden": false,
+      "ID": "Steps073_Doves",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Sunglass Sun",
+      "Hidden": false,
+      "ID": "Steps076_SunglassSun",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Vroooom",
+      "Hidden": false,
+      "ID": "Steps078_Vroom",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "USA Flag",
+      "Hidden": false,
+      "ID": "Steps023_UsaTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Germany Flag",
+      "Hidden": false,
+      "ID": "Steps024_GermanyTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Italy Flag",
+      "Hidden": false,
+      "ID": "Steps025_ItalyTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Spain Flag",
+      "Hidden": false,
+      "ID": "Steps026_SpainTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Mexico Flag",
+      "Hidden": false,
+      "ID": "Steps027_MexicoTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Indonesia Flag",
+      "Hidden": false,
+      "ID": "Steps028_IndonesiaTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Brazil Flag",
+      "Hidden": false,
+      "ID": "Steps029_BrazilTrail",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "2023",
+      "Hidden": false,
+      "ID": "Steps030_2023",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Red Packets",
+      "Hidden": false,
+      "ID": "Steps034_RedPackets",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Firecrackers",
+      "Hidden": false,
+      "ID": "Steps033_Firecrackers",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Liquid Metal",
+      "Hidden": false,
+      "ID": "Steps042_Metal",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "PowBamWhack!",
+      "Hidden": false,
+      "ID": "Steps044_PowBamWhack",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Magic Butterflies",
+      "Hidden": false,
+      "ID": "Steps048_MagicButterflies",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Evil Fairies",
+      "Hidden": false,
+      "ID": "Steps049_EvilMagicFairies",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "HA HA Flag",
+      "Hidden": false,
+      "ID": "Steps050_HAHAHAFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Bye Bye Flag",
+      "Hidden": false,
+      "ID": "Steps051_ByeByeFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "France Flag",
+      "Hidden": false,
+      "ID": "Steps053_FrenchFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Poland Flag",
+      "Hidden": false,
+      "ID": "Steps054_PolandFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "China Flag",
+      "Hidden": false,
+      "ID": "Steps055_ChinaFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "India Flag",
+      "Hidden": false,
+      "ID": "Steps056_IndiaFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Argentina Flag",
+      "Hidden": false,
+      "ID": "Steps057_ArgentinaFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Colombia Flag",
+      "Hidden": false,
+      "ID": "Steps058_ColumbiaFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Egg Steps",
+      "Hidden": false,
+      "ID": "Steps059_EasterEgg",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Ripple Steps",
+      "Hidden": false,
+      "ID": "Steps061_Ripples",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Pirate Flag",
+      "Hidden": false,
+      "ID": "Steps065_PirateFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "UK Flag",
+      "Hidden": false,
+      "ID": "Steps066_UKFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Pizza Flag",
+      "Hidden": false,
+      "ID": "Steps067_PizzaFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Crowns",
+      "Hidden": false,
+      "ID": "Steps068_FlagOfCrowns",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Pride",
+      "Hidden": false,
+      "ID": "Steps069_PrideFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "ZOOM!",
+      "Hidden": false,
+      "ID": "Steps071_ZoomFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Trans Flag",
+      "Hidden": false,
+      "ID": "Steps074_TransFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Lightspeed",
+      "Hidden": false,
+      "ID": "Steps075_Speedy",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Ace Flag",
+      "Hidden": false,
+      "ID": "Steps079_AsexualFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Non-Binary Flag",
+      "Hidden": false,
+      "ID": "Steps080_NonBinaryFlag",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Palm Tree Pops",
+      "Hidden": false,
+      "ID": "Steps082_PalmTreePopUps",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Rainbow Rayos",
+      "Hidden": false,
+      "ID": "Steps037_RainbowLightning",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Hyperdrive",
+      "Hidden": false,
+      "ID": "Steps038_SpiralEnergy",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Mach 10",
+      "Hidden": false,
+      "ID": "Steps039_EnergyBlast",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Rabbid Ears",
+      "Hidden": false,
+      "ID": "Steps046_RabbidRabbitEars",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Rabbid Face",
+      "Hidden": false,
+      "ID": "Steps047_RabbidFaceFlag",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Water Jet",
+      "Hidden": false,
+      "ID": "Steps052_WaterFlag",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Shuriken Steps",
+      "Hidden": false,
+      "ID": "Steps062_Shuriken",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Pixel Steps",
+      "Hidden": false,
+      "ID": "Steps063_VoxelPixel",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Skeleton",
+      "Hidden": false,
+      "ID": "Steps070_SkeletonFlag",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Shark Chase",
+      "Hidden": false,
+      "ID": "Steps077_SharkChase",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    }
+  ],
+  "Animations_v2": [
+    {
+      "FriendlyName": "Victory",
+      "Hidden": false,
+      "ID": "animation1",
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Jumping Jacks",
+      "Hidden": false,
+      "ID": "animation3",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Celebrate",
+      "Hidden": false,
+      "ID": "animation4",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Footwork",
+      "Hidden": false,
+      "ID": "animation6",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Shimmy",
+      "Hidden": false,
+      "ID": "animation7",
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Zombie Dance",
+      "Hidden": false,
+      "ID": "animation_zombie",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Sway",
+      "Hidden": false,
+      "ID": "animation2",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Ripaska",
+      "Hidden": false,
+      "ID": "animation5",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Breakdown",
+      "Hidden": false,
+      "ID": "animation8",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Posing",
+      "Hidden": false,
+      "ID": "animation9",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Backflip",
+      "Hidden": false,
+      "ID": "animation10",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Shuffle",
+      "Hidden": false,
+      "ID": "Victory015_Shuffle",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Selfie",
+      "Hidden": false,
+      "ID": "Victory017_Selfie",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Fighting",
+      "Hidden": false,
+      "ID": "Victory018_Fighting",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Bow",
+      "Hidden": false,
+      "ID": "Victory019_Bow",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "The Robot",
+      "Hidden": false,
+      "ID": "Victory022_TheRobot",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "<3",
+      "Hidden": false,
+      "ID": "Victory026_Hearts",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Shadow Boxing",
+      "Hidden": false,
+      "ID": "Victory031_ShadowBoxing",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Crane Kick",
+      "Hidden": false,
+      "ID": "Victory032_CraneKick",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Gym Flex",
+      "Hidden": false,
+      "ID": "Victory041_FlexingMuscles",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Samba Dance",
+      "Hidden": false,
+      "ID": "Victory042_Samba",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Bunny Hop",
+      "Hidden": false,
+      "ID": "Victory047_RabbitImitation",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "The Macarena",
+      "Hidden": false,
+      "ID": "Victory049_TheMacarena",
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Thriller Dance",
+      "Hidden": false,
+      "ID": "animation_thriller",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Dab",
+      "Hidden": false,
+      "ID": "animation11",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "ROFL",
+      "Hidden": false,
+      "ID": "animation12",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Moonwalk",
+      "Hidden": false,
+      "ID": "Victory016_Moonwalk",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Floss",
+      "Hidden": false,
+      "ID": "Victory020_Floss",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Airplane",
+      "Hidden": false,
+      "ID": "Victory021_Airplane",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Running Man",
+      "Hidden": false,
+      "ID": "Victory023_RunningMan",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "The Worm",
+      "Hidden": false,
+      "ID": "Victory024_TheWorm",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Egyptian Dance",
+      "Hidden": false,
+      "ID": "Victory025_EgyptianDance",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Butt Shake",
+      "Hidden": false,
+      "ID": "Victory028_ButtShake",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Big Chicken",
+      "Hidden": false,
+      "ID": "Victory029_Wings",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Meditate",
+      "Hidden": false,
+      "ID": "Victory033_Meditating",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Griddy Dance",
+      "Hidden": false,
+      "ID": "Victory038_GriddyDance",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Head Spin",
+      "Hidden": false,
+      "ID": "Victory045_HeadSpinBreakdance",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Surf Mime",
+      "Hidden": false,
+      "ID": "Victory046_PretendSurfing",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Get Sturdy Dance",
+      "Hidden": false,
+      "ID": "Victory054_GetSturdyDance",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Style Dance",
+      "Hidden": false,
+      "ID": "Victory058_GSDance",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Side Wiggle",
+      "Hidden": false,
+      "ID": "Victory063_SideWiggle",
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Rave",
+      "Hidden": false,
+      "ID": "Victory027_RaveDance",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "So Sad!",
+      "Hidden": false,
+      "ID": "Victory030_Sobs",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "My Crown!",
+      "Hidden": false,
+      "ID": "Victory034_Crown",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Guitar Solo!",
+      "Hidden": false,
+      "ID": "Victory035_Guitar",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Champagne Shake",
+      "Hidden": false,
+      "ID": "Victory036_Champagne",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Touchdown!",
+      "Hidden": false,
+      "ID": "Victory037_Football",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "DJ Moves",
+      "Hidden": false,
+      "ID": "Victory043_DJingMoves",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Going Super",
+      "Hidden": false,
+      "ID": "Victory044_GoingSuper",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Smoke Bomb",
+      "Hidden": false,
+      "ID": "Victory048_SmokeBomb",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Neon Heart",
+      "Hidden": false,
+      "ID": "Victory050_NeonHeart",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Neon Smiley Face",
+      "Hidden": false,
+      "ID": "Victory051_NeonSmileyFace",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Rainbow Wave",
+      "Hidden": false,
+      "ID": "Victory052_RainbowWave",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "PBJ Dance",
+      "Hidden": false,
+      "ID": "Victory053_PBJDance",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Ninja Run",
+      "Hidden": false,
+      "ID": "Victory055_NinjaRun",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Vroom Vroom",
+      "Hidden": false,
+      "ID": "Victory056_VroomVroom",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "RIP: YOU",
+      "Hidden": false,
+      "ID": "Victory057_RipYou",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Fireworks Fire",
+      "Hidden": false,
+      "ID": "Victory059_FireworksFire",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Tiny Bike",
+      "Hidden": false,
+      "ID": "Victory060_TinyBike",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "You Like Me!",
+      "Hidden": false,
+      "ID": "Victory061_YouLikeMe",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Make it Rain",
+      "Hidden": false,
+      "ID": "Victory062_MoneyRain",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Fireworks Show",
+      "Hidden": false,
+      "ID": "Victory064_FireworksLaunch",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "2B or Not 2B",
+      "Hidden": false,
+      "ID": "Victory065_Hamlet",
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    }
+  ]
 }
