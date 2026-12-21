@@ -1345,7 +1345,7 @@
     "UseTestAds": false,
     "TestDevices": []
   },
-  "_SharedVersion": 52,
+  "_SharedVersion": 53,
   "Versions": {
     "Min": "0.50",
     "Max": "0.50",
@@ -5767,7 +5767,14 @@
         ]
       }
     ],
-    "CreatorCode": {},
+    "CreatorCode": {
+      "Id": "creator_codes",
+      "SecondsToRefreshData": 60,
+      "ShopItemBackgroundImage": "charBG_creatorcode",
+      "ShopItemHeader": "CONTENT_CREATOR_HEADER",
+      "ShopItemNotSupportingDescription": "CONTENT_CREATOR_ENTER_CODE_TEXT",
+      "ShopItemSupportingDescription": "CONTENT_CREATOR_SUPPORT"
+    },
     "LuckySpinWheel": {
       "Id": "lucky_spin_wheel",
       "ShopItemHeader": "FREE_PRIZES",
@@ -5787,9 +5794,34 @@
         "gems2",
         "gems3",
         "gems4",
+        "rare",
         "gems2",
         "gems3",
-        "rare"
+        "gems1",
+        "gems1",
+        "gems2",
+        "gems3",
+        "gems4",
+        "rare",
+        "gems2",
+        "gems3",
+        "gems1",
+        "gems1",
+        "gems2",
+        "gems3",
+        "gems4",
+        "rare",
+        "gems2",
+        "gems3",
+        "gems1",
+        "gems1",
+        "gems2",
+        "gems3",
+        "gems4",
+        "rare",
+        "gems2",
+        "gems3",
+        "gems1"
       ],
       "DropChancesVisuals": {
         "gems": {

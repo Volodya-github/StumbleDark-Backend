@@ -23,6 +23,10 @@ test('tier purchases unlock exactly the next tier for configured price',()=>{
 });
 test('free wheel has a persistent cooldown and only supported rewards',()=>{
  assert(shared.ShopDef.LuckySpinWheel.RotationItemList.length>0,'native rotating preview requires an item');
+ assert.equal(shared.ShopDef.LuckySpinWheel.SpinVisualDropsList.length,32,'0.50 animation indexes a 32-section wheel');
+ const groups=new Set(shared.ShopDef.LuckySpinWheelPurchasableItems[0].rewards.map(r=>r.dropGroup));
+ for(const group of shared.ShopDef.LuckySpinWheel.SpinVisualDropsList)assert(groups.has(group));
+ assert.equal(typeof shared.ShopDef.CreatorCode.Id,'string','shop requires an identifier even without a selected creator');
  for(const skin of shared.ShopDef.LuckySpinWheel.RotationItemList)assert(shared.Skins_v4.some(s=>s.SkinID===skin));
  const u=user(),now=Date.now();e.refresh(u,now);assert.equal(e.balance(u,'default_free_spins').Amount,1);e.luckySpin(u,shared,now);assert.equal(u.Rewards.length,1);assert.throws(()=>e.luckySpin(u,shared,now+1));
  const next=applyPolicy(u);e.refresh(next,now+1);assert.equal(e.balance(next,'default_free_spins').Amount,0);e.luckySpin(next,shared,now+86400000);assert.equal(next.Rewards.length,1);
