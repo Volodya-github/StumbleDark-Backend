@@ -62,7 +62,9 @@ test('concurrent pass purchases charge once and claims award once',async()=>{
 
 test('all sample pass rewards resolve to real 0.50 inventory items; Banana precedes Pikachu',()=>{
  const u=user();e.balance(u,'gems').Amount=100000;e.purchasePass(u,shared);u.BattlePass.PassTokens=shared.BattlePass.Tiers.at(-1).Tokens;
- for(let i=0;i<shared.BattlePass.Tiers.length;i++)for(const premium of [false,true])e.claimPass(u,{TierIndex:i,IsPremium:premium},shared);
+ for(let i=0;i<shared.BattlePass.Tiers.length;i++)for(const premium of [false,true])if(premium||shared.BattlePass.Tiers[i].FreeReward)e.claimPass(u,{TierIndex:i,IsPremium:premium},shared);
  assert(u.Emotes.includes('Emote055_Banana'));assert(u.Skins.includes('SKIN999'));assert(!u.Skins.includes('COMMON'));assert(!u.Skins.includes('RARE'));assert(!u.Skins.includes('EPIC'));
  assert.equal(shared.BattlePass.Tiers[28].PremiumReward[0].TypeInfo,'Emote055_Banana');assert.equal(shared.BattlePass.Tiers[29].PremiumReward[0].TypeInfo,'SKIN999');
 });
+
+test('tiers without free rewards use null for the 0.50 client and cannot be claimed',()=>{assert.equal(shared.BattlePass.Tiers[1].FreeReward,null);assert.throws(()=>e.claimPass(user(),{TierIndex:1,IsPremium:false},shared),/No reward/);});

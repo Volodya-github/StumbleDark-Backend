@@ -1345,7 +1345,7 @@
     "UseTestAds": false,
     "TestDevices": []
   },
-  "_SharedVersion": 54,
+  "_SharedVersion": 55,
   "Versions": {
     "Min": "0.50",
     "Max": "0.50",
@@ -5890,7 +5890,7 @@
           }
         ],
         "Tokens": 110,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -5920,7 +5920,7 @@
           }
         ],
         "Tokens": 260,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -5950,7 +5950,7 @@
           }
         ],
         "Tokens": 440,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -5980,7 +5980,7 @@
           }
         ],
         "Tokens": 630,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6010,7 +6010,7 @@
           }
         ],
         "Tokens": 850,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6040,7 +6040,7 @@
           }
         ],
         "Tokens": 1090,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6070,7 +6070,7 @@
           }
         ],
         "Tokens": 1360,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6100,7 +6100,7 @@
           }
         ],
         "Tokens": 1660,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6130,7 +6130,7 @@
           }
         ],
         "Tokens": 1990,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6160,7 +6160,7 @@
           }
         ],
         "Tokens": 2350,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6190,7 +6190,7 @@
           }
         ],
         "Tokens": 2730,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6220,7 +6220,7 @@
           }
         ],
         "Tokens": 3150,
-        "FreeReward": []
+        "FreeReward": null
       },
       {
         "FreeReward": [
@@ -6366,7 +6366,7 @@
             }
           ],
           "Tokens": 110,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6396,7 +6396,7 @@
             }
           ],
           "Tokens": 260,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6426,7 +6426,7 @@
             }
           ],
           "Tokens": 440,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6456,7 +6456,7 @@
             }
           ],
           "Tokens": 630,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6486,7 +6486,7 @@
             }
           ],
           "Tokens": 850,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6516,7 +6516,7 @@
             }
           ],
           "Tokens": 1090,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6546,7 +6546,7 @@
             }
           ],
           "Tokens": 1360,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6576,7 +6576,7 @@
             }
           ],
           "Tokens": 1660,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6606,7 +6606,7 @@
             }
           ],
           "Tokens": 1990,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6636,7 +6636,7 @@
             }
           ],
           "Tokens": 2350,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6666,7 +6666,7 @@
             }
           ],
           "Tokens": 2730,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [
@@ -6696,7 +6696,7 @@
             }
           ],
           "Tokens": 3150,
-          "FreeReward": []
+          "FreeReward": null
         },
         {
           "FreeReward": [

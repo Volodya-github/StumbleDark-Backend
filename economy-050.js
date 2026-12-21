@@ -44,11 +44,13 @@ function claimPass(u,body,shared){
  const index=body.TierIndex,premium=body.IsPremium===true;
  if(!Number.isInteger(index)||index<0||index>=shared.BattlePass.Tiers.length)fail('Invalid pass tier');
  const tier=shared.BattlePass.Tiers[index];
+ const rewards=premium?tier.PremiumReward:tier.FreeReward;
+ if(!Array.isArray(rewards)||!rewards.length)fail('No reward on this tier');
  if(u.BattlePass.PassTokens<tier.Tokens)fail('Earn more pass stars first');
  if(premium&&!u.BattlePass.HasPurchased)fail('Purchase VZ Pass first');
  const claimed=premium?u.BattlePass.PremiumPassRewards:u.BattlePass.FreePassRewards;
  u.Rewards=[];if(claimed.includes(index))return;
- u.Rewards=(premium?tier.PremiumReward:tier.FreeReward).map(r=>award(u,r,shared));claimed.push(index);syncPass(u);
+ u.Rewards=rewards.map(r=>award(u,r,shared));claimed.push(index);syncPass(u);
 }
 function purchaseTier(u,shared){const next=shared.BattlePass.Tiers.find(t=>t.Tokens>u.BattlePass.PassTokens);if(!next)fail('Pass already complete');charge(u,'gems',shared.BattlePass.TierCost);u.BattlePass.PassTokens=next.Tokens;u.Rewards=[];syncPass(u);}
 function chooseWeighted(items){const total=items.reduce((s,r)=>s+(r.chance||1),0);let pick=randomInt(1000000)/1000000*total;for(const r of items){pick-=r.chance||1;if(pick<0)return r;}return items.at(-1);}
