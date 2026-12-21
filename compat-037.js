@@ -37,7 +37,8 @@ const server = http.createServer(async (req,res) => {
   if(route==='/user/login') {
    if(!device) return send(res,400,{error:'DeviceId is required'});
    await accounts.login(device);
-   const u=await accounts.mutate(device,null,u=>economy.refresh(u));
+   const requestedVersion=is050?'0.50':body.Version||body.ClientVersion;
+   const u=await accounts.mutate(device,null,u=>{if(/^0\.(37|50)(\.|$)/.test(requestedVersion||''))u.Version=requestedVersion;economy.refresh(u);});
    console.log('CLIENT_VERSION',body.Version||body.ClientVersion||'unspecified'); return send(res,200,{User:forVersion(u,is050?'0.50':body.Version||body.ClientVersion)});
   }
   if(route==='/user/news'||route==='/news/getall') return send(res,200,{News:[],Version:0});

@@ -22,6 +22,8 @@ test('tier purchases unlock exactly the next tier for configured price',()=>{
  const u=user();e.purchaseTier(u,shared);assert.equal(u.PassTokens,50);assert.equal(e.balance(u,'gems').Amount,2970);e.purchaseTier(u,shared);assert.equal(u.PassTokens,100);
 });
 test('free wheel has a persistent cooldown and only supported rewards',()=>{
+ assert(shared.ShopDef.LuckySpinWheel.RotationItemList.length>0,'native rotating preview requires an item');
+ for(const skin of shared.ShopDef.LuckySpinWheel.RotationItemList)assert(shared.Skins_v4.some(s=>s.SkinID===skin));
  const u=user(),now=Date.now();e.refresh(u,now);assert.equal(e.balance(u,'default_free_spins').Amount,1);e.luckySpin(u,shared,now);assert.equal(u.Rewards.length,1);assert.throws(()=>e.luckySpin(u,shared,now+1));
  const next=applyPolicy(u);e.refresh(next,now+1);assert.equal(e.balance(next,'default_free_spins').Amount,0);e.luckySpin(next,shared,now+86400000);assert.equal(next.Rewards.length,1);
 });
