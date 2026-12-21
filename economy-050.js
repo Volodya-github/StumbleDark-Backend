@@ -65,12 +65,12 @@ function luckySpin(u,shared,now=Date.now()){
  if(!item?.rewards?.length)fail('Wheel unavailable');
  const reward=chooseWeighted(item.rewards);
  u.Rewards=[award(u,reward,shared)];u.NextLuckySpinAt=now+cooldown;
- balance(u,'default_free_spins').Amount=0;
+ refresh(u,now);
 }
 function refresh(u,now=Date.now()){
  const ready=!u.NextLuckySpinAt||now>=u.NextLuckySpinAt;
  const b=balance(u,'default_free_spins');b.Amount=ready?1:0;
- if(!ready){b.SecondsPerUnit=Math.max(1,Math.ceil((u.NextLuckySpinAt-now)/1000));b.MaxAmount=1;b.SecondsSince=0;}
+ if(!ready){const given=u.NextLuckySpinAt-86400000;b.SecondsPerUnit=86400;b.MaxAmount=1;b.SecondsSince=Math.max(0,Math.floor((now-given)/1000));b.LastGiven=new Date(given).toISOString();}
  else {b.SecondsPerUnit=0;b.MaxAmount=1;}
 }
 module.exports={balance,award,rename,purchasePass,claimPass,purchaseTier,skinSpin,luckySpin,refresh};
