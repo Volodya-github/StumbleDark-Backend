@@ -29,7 +29,8 @@ test('free wheel has a persistent cooldown and only supported rewards',()=>{
  assert.equal(typeof shared.ShopDef.CreatorCode.Id,'string','shop requires an identifier even without a selected creator');
  for(const skin of shared.ShopDef.LuckySpinWheel.RotationItemList)assert(shared.Skins_v4.some(s=>s.SkinID===skin));
  const u=user(),now=Date.now();e.refresh(u,now);assert.equal(e.balance(u,'default_free_spins').Amount,1);e.luckySpin(u,shared,now);assert.equal(u.Rewards.length,1);assert.throws(()=>e.luckySpin(u,shared,now+1));
- const next=applyPolicy(u);e.refresh(next,now+1000);const counter=e.balance(next,'default_free_spins');assert.equal(counter.Amount,0);assert.equal(counter.LastGiven,new Date(now).toISOString());assert.equal(counter.SecondsPerUnit,86400);assert.equal(counter.SecondsSince,1);e.luckySpin(next,shared,now+86400000);assert.equal(next.Rewards.length,1);
+ const periodStart=Math.floor(now/86400000)*86400000;
+ const next=applyPolicy(u);e.refresh(next,now+1000);const counter=e.balance(next,'default_free_spins');assert.equal(counter.Amount,0);assert.equal(counter.LastGiven,new Date(periodStart).toISOString());assert.equal(counter.SecondsPerUnit,86400);assert.equal(counter.SecondsSince,Math.floor((now+1000-periodStart)/1000));assert.throws(()=>e.luckySpin(next,shared,periodStart+86400000-1));e.luckySpin(next,shared,periodStart+86400000);assert.equal(next.Rewards.length,1);
 });
 test('skin wheels charge per spin, preserve winnings, exclude pass-exclusive Pikachu',()=>{
  const u=user();e.skinSpin(u,'COMMON',3,shared);assert.equal(e.balance(u,'gems').Amount,2835);assert.equal(u.Rewards.length,3);assert(!u.Rewards.some(r=>r.TypeInfo==='SKIN999'));

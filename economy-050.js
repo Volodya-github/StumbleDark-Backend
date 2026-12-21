@@ -59,15 +59,16 @@ function skinSpin(u,id,count,shared){
  }
 }
 function luckySpin(u,shared,now=Date.now()){
- const cooldown=shared.ShopDef.LuckySpinWheel.GlobalResetTimeSeconds*1000;
+ const nextReset=(Math.floor(now/86400000)+1)*86400000;
  if(u.NextLuckySpinAt&&now<u.NextLuckySpinAt)fail('Free spin is not ready yet');
  const item=shared.ShopDef.LuckySpinWheelPurchasableItems.find(p=>(p.Name||p.name)==='lucky_spin_wheel');
  if(!item?.rewards?.length)fail('Wheel unavailable');
  const reward=chooseWeighted(item.rewards);
- u.Rewards=[award(u,reward,shared)];u.NextLuckySpinAt=now+cooldown;
+ u.Rewards=[award(u,reward,shared)];u.NextLuckySpinAt=nextReset;
  refresh(u,now);
 }
 function refresh(u,now=Date.now()){
+ if(u.NextLuckySpinAt>now)u.NextLuckySpinAt=Math.min(u.NextLuckySpinAt,(Math.floor(now/86400000)+1)*86400000);
  const ready=!u.NextLuckySpinAt||now>=u.NextLuckySpinAt;
  const b=balance(u,'default_free_spins');b.Amount=ready?1:0;
  if(!ready){const given=u.NextLuckySpinAt-86400000;b.SecondsPerUnit=86400;b.MaxAmount=1;b.SecondsSince=Math.max(0,Math.floor((now-given)/1000));b.LastGiven=new Date(given).toISOString();}
