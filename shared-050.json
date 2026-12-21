@@ -30,7 +30,7 @@
       },
       {
         "AllowedPlatforms": [],
-        "DefaultAmount": 0,
+        "DefaultAmount": 1000,
         "ExcludedPlatforms": [],
         "FriendlyName": "GEMS",
         "Icon": "Gem_Icon",
@@ -119,7 +119,7 @@
         "UnitCost": 0
       },
       {
-        "DefaultAmount": 0,
+        "DefaultAmount": 1,
         "IsIAA": false,
         "MaxAmount": 1,
         "Name": "default_free_spins",
@@ -1345,7 +1345,7 @@
     "UseTestAds": false,
     "TestDevices": []
   },
-  "_SharedVersion": 50,
+  "_SharedVersion": 51,
   "Versions": {
     "Min": "0.50",
     "Max": "0.50",
@@ -1355,7 +1355,6967 @@
   "DisableAdmob": true,
   "UseFirebase": false,
   "SharedType": "default",
-  "PurchasableItems": [],
+  "PurchasableItems": [
+    {
+      "Name": "lucky_spin_wheel",
+      "prices": [
+        {
+          "currency": "default_free_spins",
+          "amount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "chance": 40,
+          "dropGroup": "gems1",
+          "min": 5,
+          "max": 5,
+          "type": "CURRENCY",
+          "typeInfo": "gems"
+        },
+        {
+          "chance": 35,
+          "dropGroup": "gems2",
+          "min": 10,
+          "max": 10,
+          "type": "CURRENCY",
+          "typeInfo": "gems"
+        },
+        {
+          "chance": 20,
+          "dropGroup": "gems3",
+          "min": 15,
+          "max": 15,
+          "type": "CURRENCY",
+          "typeInfo": "gems"
+        },
+        {
+          "chance": 5,
+          "dropGroup": "gems4",
+          "min": 50,
+          "max": 50,
+          "type": "CURRENCY",
+          "typeInfo": "gems"
+        }
+      ]
+    },
+    {
+      "Name": "COMMON",
+      "Source": "Default",
+      "prices": [
+        {
+          "currency": "gems",
+          "amount": 55
+        }
+      ],
+      "rewards": [
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN100",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN103",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN124",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN125",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN128",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN129",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN130",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN139",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN140",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN145",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN150",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN151",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN152",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN155",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN156",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN157",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN16",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN164",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN17",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN174",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN175",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN176",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN177",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN182",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN195",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN196",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN197",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN198",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN199",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN203",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN206",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN210",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN217",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN22",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN220",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN221",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN231",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN316",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN326",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN33",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN344",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN360",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN44",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN45",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN48",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN49",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN51",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN53",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN536",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN54",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN63",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN67",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN76",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN84",
+          "min": 1,
+          "max": 1,
+          "chance": 0.46296296296296297,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN102",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN110",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN114",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN118",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN119",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN144",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN158",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN159",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN161",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN163",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN169",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN178",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN179",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN181",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN183",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN184",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN186",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN187",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN188",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN190",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN191",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN192",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN201",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN202",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN204",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN205",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN207",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN209",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN21",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN216",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN224",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN225",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN226",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN228",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN23",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN230",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN30",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN304",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN305",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN306",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN307",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN308",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN310",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN312",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN317",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN319",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN321",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN322",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN324",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN327",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN328",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN329",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN337",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN341",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN346",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN349",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN35",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN350",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN351",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN364",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN377",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN378",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN381",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN382",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN383",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN384",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN385",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN386",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN387",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN388",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN389",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN392",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN393",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN394",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN395",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN405",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN408",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN410",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN412",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN417",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN42",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN429",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN438",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN445",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN446",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN499",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN50",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN535",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN537",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN542",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN56",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN57",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN60",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN64",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN66",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN68",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN69",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN70",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN73",
+          "min": 1,
+          "max": 1,
+          "chance": 0.09090909090909091,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN104",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN105",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN106",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN107",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN109",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN121",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN136",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN137",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN138",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN14",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN146",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN147",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN148",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN149",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN166",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN167",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN18",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN19",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN20",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN28",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN3",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN31",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN40",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN47",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN59",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN6",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN7",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN77",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN78",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN79",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN8",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN80",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN81",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN85",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN86",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN87",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN88",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN89",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN9",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN90",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN91",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN96",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8333333333333334,
+          "dropGroup": "1"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN101",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN108",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN11",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN112",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN113",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN116",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN117",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN12",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN120",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN122",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN123",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN126",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN127",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN13",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN131",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN132",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN133",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN134",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN135",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN141",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN142",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN143",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN15",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN153",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN154",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN165",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN170",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN171",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN172",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN173",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN193",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN194",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN222",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN223",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN24",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN29",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN36",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN37",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN41",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN43",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN46",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN5",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN52",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN58",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN61",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN62",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN75",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN82",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN83",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN92",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN93",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN94",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN95",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN97",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN98",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN99",
+          "min": 1,
+          "max": 1,
+          "chance": 0.5357142857142857,
+          "dropGroup": "2"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN111",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN115",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN160",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN162",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN168",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN180",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN185",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN189",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN200",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN208",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN211",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN218",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN219",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN227",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN229",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN26",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN300",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN301",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN302",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN303",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN309",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN311",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN313",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN314",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN315",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN318",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN320",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN323",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN325",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN333",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN334",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN335",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN336",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN338",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN339",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN340",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN342",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN343",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN347",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN348",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN352",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN353",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN354",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN355",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN356",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN357",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN358",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN359",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN361",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN362",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN365",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN366",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN368",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN369",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN370",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN372",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN373",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN374",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN379",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN396",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN398",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN399",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN401",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN402",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN403",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN404",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN406",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN407",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN409",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN420",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN422",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN423",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN425",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN426",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN428",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN430",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN431",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN432",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN433",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN436",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN440",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN441",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN447",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN448",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN449",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN450",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN451",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN452",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN453",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN455",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN456",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN457",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN458",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN460",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN461",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN462",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN463",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN481",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN500",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN501",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN502",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN538",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN541",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN55",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN65",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN71",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN72",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN74",
+          "min": 1,
+          "max": 1,
+          "chance": 0.009259259259259259,
+          "dropGroup": "5"
+        }
+      ]
+    },
+    {
+      "Name": "RARE",
+      "Source": "Default",
+      "prices": [
+        {
+          "currency": "gems",
+          "amount": 90
+        }
+      ],
+      "rewards": [
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN102",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN110",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN114",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN118",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN119",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN144",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN158",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN159",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN161",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN163",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN169",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN178",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN179",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN181",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN183",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN184",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN186",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN187",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN188",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN190",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN191",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN192",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN201",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN202",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN204",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN205",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN207",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN209",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN21",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN216",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN224",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN225",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN226",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN228",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN23",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN230",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN30",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN304",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN305",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN306",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN307",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN308",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN310",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN312",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN317",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN319",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN321",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN322",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN324",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN327",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN328",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN329",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN337",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN341",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN346",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN349",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN35",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN350",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN351",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN364",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN377",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN378",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN381",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN382",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN383",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN384",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN385",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN386",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN387",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN388",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN389",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN392",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN393",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN394",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN395",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN405",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN408",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN410",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN412",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN417",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN42",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN429",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN438",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN445",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN446",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN499",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN50",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN535",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN537",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN542",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN56",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN57",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN60",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN64",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN66",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN68",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN69",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN70",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN73",
+          "min": 1,
+          "max": 1,
+          "chance": 0.31313131313131315,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN100",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN103",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN124",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN125",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN128",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN129",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN130",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN139",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN140",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN145",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN150",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN151",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN152",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN155",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN156",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN157",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN16",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN164",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN17",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN174",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN175",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN176",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN177",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN182",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN195",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN196",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN197",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN198",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN199",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN203",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN206",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN210",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN217",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN22",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN220",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN221",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN231",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN316",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN326",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN33",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN344",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN360",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN44",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN45",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN48",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN49",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN51",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN53",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN536",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN54",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN63",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN67",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN76",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN84",
+          "min": 1,
+          "max": 1,
+          "chance": 1.2222222222222223,
+          "dropGroup": "3"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN111",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN115",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN160",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN162",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN168",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN180",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN185",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN189",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN200",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN208",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN211",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN218",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN219",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN227",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN229",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN26",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN300",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN301",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN302",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN303",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN309",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN311",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN313",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN314",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN315",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN318",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN320",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN323",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN325",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN333",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN334",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN335",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN336",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN338",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN339",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN340",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN342",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN343",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN347",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN348",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN352",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN353",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN354",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN355",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN356",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN357",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN358",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN359",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN361",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN362",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN365",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN366",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN368",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN369",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN370",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN372",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN373",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN374",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN379",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN396",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN398",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN399",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN401",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN402",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN403",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN404",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN406",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN407",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN409",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN420",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN422",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN423",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN425",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN426",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN428",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN430",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN431",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN432",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN433",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN436",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN440",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN441",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN447",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN448",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN449",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN450",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN451",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN452",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN453",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN455",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN456",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN457",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN458",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN460",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN461",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN462",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN463",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN481",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN500",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN501",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN502",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN538",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN541",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN55",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN65",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN71",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN72",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN74",
+          "min": 1,
+          "max": 1,
+          "chance": 0.027777777777777776,
+          "dropGroup": "5"
+        }
+      ]
+    },
+    {
+      "Name": "EPIC",
+      "Source": "Default",
+      "prices": [
+        {
+          "currency": "dust",
+          "amount": 90
+        }
+      ],
+      "rewards": [
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN102",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN110",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN114",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN118",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN119",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN144",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN158",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN159",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN161",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN163",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN169",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN178",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN179",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN181",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN183",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN184",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN186",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN187",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN188",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN190",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN191",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN192",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN201",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN202",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN204",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN205",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN207",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN209",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN21",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN216",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN224",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN225",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN226",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN228",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN23",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN230",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN30",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN304",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN305",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN306",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN307",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN308",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN310",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN312",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN317",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN319",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN321",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN322",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN324",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN327",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN328",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN329",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN337",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN341",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN346",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN349",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN35",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN350",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN351",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN364",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN377",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN378",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN381",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN382",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN383",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN384",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN385",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN386",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN387",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN388",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN389",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN392",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN393",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN394",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN395",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN405",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN408",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN410",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN412",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN417",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN42",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN429",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN438",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN445",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN446",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN499",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN50",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN535",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN537",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN542",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN56",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN57",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN60",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN64",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN66",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN68",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN69",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN70",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN73",
+          "min": 1,
+          "max": 1,
+          "chance": 0.8888888888888888,
+          "dropGroup": "4"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN111",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN115",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN160",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN162",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN168",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN180",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN185",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN189",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN200",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN208",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN211",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN218",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN219",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN227",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN229",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN26",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN300",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN301",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN302",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN303",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN309",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN311",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN313",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN314",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN315",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN318",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN320",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN323",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN325",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN333",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN334",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN335",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN336",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN338",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN339",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN340",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN342",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN343",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN347",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN348",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN352",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN353",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN354",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN355",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN356",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN357",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN358",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN359",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN361",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN362",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN365",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN366",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN368",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN369",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN370",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN372",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN373",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN374",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN379",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN396",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN398",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN399",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN401",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN402",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN403",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN404",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN406",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN407",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN409",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN420",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN422",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN423",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN425",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN426",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN428",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN430",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN431",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN432",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN433",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN436",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN440",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN441",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN447",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN448",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN449",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN450",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN451",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN452",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN453",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN455",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN456",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN457",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN458",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN460",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN461",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN462",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN463",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN481",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN500",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN501",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN502",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN538",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN541",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN55",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN65",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN71",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN72",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN74",
+          "min": 1,
+          "max": 1,
+          "chance": 0.10185185185185185,
+          "dropGroup": "5"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN212",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN213",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN214",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN215",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN330",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN331",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN332",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN345",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN363",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN367",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN371",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN375",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN376",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN397",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN400",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN419",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN421",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN424",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN437",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN439",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN442",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN443",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN444",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN454",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN459",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN464",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN465",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN498",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN532",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN533",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN534",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN539",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        },
+        {
+          "type": "SKIN",
+          "typeInfo": "SKIN540",
+          "min": 1,
+          "max": 1,
+          "chance": 0.030303030303030304,
+          "dropGroup": "6"
+        }
+      ]
+    }
+  ],
   "MatchmakingPools": [
     {
       "ID": 0,
@@ -1489,7 +8449,7 @@
       "Version": "0.30"
     },
     {
-      "FriendlyName": "Viking Bj\u00f8rn",
+      "FriendlyName": "Viking Bjørn",
       "Hidden": false,
       "IsFallback": false,
       "NoGacha": false,
@@ -1936,7 +8896,7 @@
       "Version": "0.30"
     },
     {
-      "FriendlyName": "G\u00fcnter St\u00fcrmer",
+      "FriendlyName": "Günter Stürmer",
       "Hidden": false,
       "IsFallback": false,
       "NoGacha": false,
@@ -5666,23 +12626,122 @@
     "OfferRotations": [],
     "OfferRotations_v2": [],
     "Offers_v2": [],
-    "Gachas": [],
-    "LuckySpinWheelPurchasableItems": [],
+    "Gachas": [
+      {
+        "Id": "COMMON",
+        "Category": "SKINS",
+        "Priority": 1,
+        "Header": "COMMON",
+        "Description": "SPIN_NOW_CHANCES_DESC",
+        "BackgroundImage": "orangePanel",
+        "PurchasableItem": "COMMON",
+        "RotationItemList": [],
+        "Popup": false,
+        "Version": "0.50"
+      },
+      {
+        "Id": "RARE",
+        "Category": "SKINS",
+        "Priority": 2,
+        "Header": "RARE",
+        "Description": "SPIN_NOW_CHANCES_DESC",
+        "BackgroundImage": "orangePanel",
+        "PurchasableItem": "RARE",
+        "RotationItemList": [],
+        "Popup": false,
+        "Version": "0.50"
+      },
+      {
+        "Id": "EPIC",
+        "Category": "SKINS",
+        "Priority": 3,
+        "Header": "EPIC",
+        "Description": "SPIN_NOW_CHANCES_DESC",
+        "BackgroundImage": "orangePanel",
+        "PurchasableItem": "EPIC",
+        "RotationItemList": [],
+        "Popup": false,
+        "Version": "0.50"
+      }
+    ],
+    "LuckySpinWheelPurchasableItems": [
+      {
+        "Name": "lucky_spin_wheel",
+        "name": "lucky_spin_wheel",
+        "rewards": [
+          {
+            "chance": 40,
+            "dropGroup": "gems1",
+            "min": 5,
+            "max": 5,
+            "type": "CURRENCY",
+            "typeInfo": "gems"
+          },
+          {
+            "chance": 35,
+            "dropGroup": "gems2",
+            "min": 10,
+            "max": 10,
+            "type": "CURRENCY",
+            "typeInfo": "gems"
+          },
+          {
+            "chance": 20,
+            "dropGroup": "gems3",
+            "min": 15,
+            "max": 15,
+            "type": "CURRENCY",
+            "typeInfo": "gems"
+          },
+          {
+            "chance": 5,
+            "dropGroup": "gems4",
+            "min": 50,
+            "max": 50,
+            "type": "CURRENCY",
+            "typeInfo": "gems"
+          }
+        ]
+      }
+    ],
     "CreatorCode": {},
     "LuckySpinWheel": {
       "Id": "lucky_spin_wheel",
       "ShopItemHeader": "FREE_PRIZES",
       "ShopItemDescription": "",
-      "ShopItemBackgroundImage": "orangePanel",
+      "ShopItemBackgroundImage": "charBG_luckytile",
       "PopupHeader": "FREE_PRIZES",
       "PopupSubHeader": "",
       "PopupDescription": "",
-      "PopupBackgroundImage": "orangePanel",
+      "PopupBackgroundImage": "charBG_luckyinfo",
       "SpinHeader": "FREE_PRIZES",
       "LuckySpinWheelPurchasableItem": "lucky_spin_wheel",
       "RotationItemList": [],
-      "SpinVisualDropsList": [],
-      "DropChancesVisuals": {},
+      "SpinVisualDropsList": [
+        "gems1",
+        "gems2",
+        "gems3",
+        "gems4",
+        "gems2",
+        "gems3"
+      ],
+      "DropChancesVisuals": {
+        "gems": {
+          "BackgroundImage": "spr_wheel_bg_gems",
+          "DropGroups": [
+            "gems1",
+            "gems2",
+            "gems3",
+            "gems4"
+          ],
+          "FriendlyName": "GEMS",
+          "ItemSprite": "gem_icon",
+          "Rarity": "UNCOMMON",
+          "RewardType": "CURRENCY",
+          "RewardTypeInfo": "gems",
+          "TextColor": "#7DFF8E"
+        }
+      },
       "AdSpinCooldownSeconds": 900,
       "GlobalResetTimeSeconds": 86400,
       "RawGlobalResetTimeSeconds": 86400,
@@ -5691,7 +12750,7 @@
     }
   },
   "BattlePass": {
-    "PremiumCost": 1200,
+    "PremiumCost": 2100,
     "TierCost": 30,
     "Tiers": [
       {
@@ -6227,9 +13286,9 @@
         ],
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "amount": 1,
+            "type": "SKIN",
+            "typeInfo": "SKIN999"
           }
         ],
         "OverrideIndex": 0
@@ -6239,7 +13298,7 @@
   "BattlePasses": [
     {
       "PassID": 1,
-      "PremiumCost": 1200,
+      "PremiumCost": 2100,
       "TierCost": 30,
       "Tiers": [
         {
@@ -6775,9 +13834,9 @@
           ],
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "amount": 1,
+              "type": "SKIN",
+              "typeInfo": "SKIN999"
             }
           ],
           "OverrideIndex": 0
@@ -7751,7 +14810,13 @@
     "RoomCode": {
       "Min": 10000,
       "Max": 100000
-    }
+    },
+    "NameChangePrices": [
+      {
+        "Amount": 100,
+        "Currency": "gems"
+      }
+    ]
   },
   "CustomPartySettings": {
     "ExcludedMaps": [

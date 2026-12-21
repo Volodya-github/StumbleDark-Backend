@@ -1,0 +1,76 @@
+'use strict';
+const {randomInt}=require('node:crypto');
+function fail(message,status=400){const e=new Error(message);e.status=status;throw e;}
+function balance(u,name){let b=u.Balances.find(b=>b.Name===name);if(!b)u.Balances.push(b={Name:name,Amount:0});return b;}
+function charge(u,name,amount){if(!Number.isSafeInteger(amount)||amount<0)fail('Invalid price');const b=balance(u,name);if(b.Amount<amount)fail('Not enough '+name);b.Amount-=amount;}
+function award(u,raw,shared){
+ const type=String(raw.Type??raw.type).toUpperCase(),info=raw.TypeInfo??raw.typeInfo??'';
+ const amount=raw.Amount??raw.amount??raw.min??1;
+ if(!Number.isSafeInteger(amount)||amount<0)fail('Invalid reward');
+ const r={Type:type,TypeInfo:info,Amount:amount};
+ if(type==='CURRENCY')balance(u,info).Amount+=amount;
+ else if(type==='PASSTOKENS'){u.BattlePass.PassTokens+=amount;u.PassTokens=u.BattlePass.PassTokens;}
+ else if(type==='XP')u.Experience+=amount;
+ else if(type==='CROWNS')u.Crowns+=amount;
+ else if(type==='TROPHIES')u.SkillRating+=amount;
+ else {
+  const key={SKIN:'Skins',EMOTE:'Emotes',ANIMATION:'Animations',FOOTSTEPS:'Footsteps'}[type];
+  if(!key)fail('Unsupported reward');
+  if(u[key].includes(info)){
+   const tier=shared.Skins_v4.find(s=>s.SkinID===info)?.Tier||0;
+   const duplicate=shared.GeneralSettings.SkinDrops_v2.DuplicateRewards.find(d=>d.Tier===tier);
+   r.duplicateCurrency=duplicate?.Currency||'dust';r.duplicateCurrencyAmount=duplicate?.Value||3;r.isDuplicatedOrigin=true;
+   balance(u,r.duplicateCurrency).Amount+=r.duplicateCurrencyAmount;
+  }else {u[key].push(info);if(type==='SKIN')u.EarnedSkins=[...new Set([...u.EarnedSkins||[],info])];}
+ }
+ return r;
+}
+function syncPass(u){u.HasBattlePass=u.BattlePass.HasPurchased;u.PassTokens=u.BattlePass.PassTokens;u.FreePassRewards=u.BattlePass.FreePassRewards;u.PremiumPassRewards=u.BattlePass.PremiumPassRewards;}
+function rename(u,name){
+ if(typeof name!=='string')fail('Enter a name');name=name.trim().normalize('NFC');
+ if([...name].length<2||[...name].length>16||/[<>\p{Cc}\p{Cf}]/u.test(name))fail('Use 2–16 characters without formatting tags');
+ if(name===u.CustomUsername)return;
+ charge(u,'gems',u.NameChangeCount>0?100:0);
+ u.NameChangeCount++;u.CustomUsername=name;u.Username=name;
+}
+function purchasePass(u,shared){if(u.BattlePass.HasPurchased)return;charge(u,'gems',shared.BattlePass.PremiumCost);u.BattlePass.HasPurchased=true;u.Rewards=[];syncPass(u);}
+function claimPass(u,body,shared){
+ const index=body.TierIndex,premium=body.IsPremium===true;
+ if(!Number.isInteger(index)||index<0||index>=shared.BattlePass.Tiers.length)fail('Invalid pass tier');
+ const tier=shared.BattlePass.Tiers[index];
+ if(u.BattlePass.PassTokens<tier.Tokens)fail('Earn more pass stars first');
+ if(premium&&!u.BattlePass.HasPurchased)fail('Purchase VZ Pass first');
+ const claimed=premium?u.BattlePass.PremiumPassRewards:u.BattlePass.FreePassRewards;
+ u.Rewards=[];if(claimed.includes(index))return;
+ u.Rewards=(premium?tier.PremiumReward:tier.FreeReward).map(r=>award(u,r,shared));claimed.push(index);syncPass(u);
+}
+function purchaseTier(u,shared){const next=shared.BattlePass.Tiers.find(t=>t.Tokens>u.BattlePass.PassTokens);if(!next)fail('Pass already complete');charge(u,'gems',shared.BattlePass.TierCost);u.BattlePass.PassTokens=next.Tokens;u.Rewards=[];syncPass(u);}
+function chooseWeighted(items){const total=items.reduce((s,r)=>s+(r.chance||1),0);let pick=randomInt(1000000)/1000000*total;for(const r of items){pick-=r.chance||1;if(pick<0)return r;}return items.at(-1);}
+function skinSpin(u,id,count,shared){
+ if(!Number.isInteger(count)||count<1||count>10)fail('Choose 1–10 spins');
+ const p=shared.GeneralSettings.SkinDrops_v2.Purchases.find(p=>p.ID===id);
+ if(!p||id==='FREE')fail('Wheel unavailable');
+ const price=p.Prices[0];charge(u,price.Currency,price.Amount*count);u.Rewards=[];
+ for(let i=0;i<count;i++){
+  const tier=p.Drops[randomInt(p.Drops.length)];
+  const skins=shared.Skins_v4.filter(s=>s.Tier===tier&&!s.Hidden&&!s.NoGacha&&s.SkinID!=='SKIN999');
+  if(!skins.length)fail('Wheel reward unavailable');
+  u.Rewards.push(award(u,{Type:'SKIN',TypeInfo:skins[randomInt(skins.length)].SkinID,Amount:1},shared));
+ }
+}
+function luckySpin(u,shared,now=Date.now()){
+ const cooldown=shared.ShopDef.LuckySpinWheel.GlobalResetTimeSeconds*1000;
+ if(u.NextLuckySpinAt&&now<u.NextLuckySpinAt)fail('Free spin is not ready yet');
+ const item=shared.ShopDef.LuckySpinWheelPurchasableItems.find(p=>(p.Name||p.name)==='lucky_spin_wheel');
+ if(!item?.rewards?.length)fail('Wheel unavailable');
+ const reward=chooseWeighted(item.rewards);
+ u.Rewards=[award(u,reward,shared)];u.NextLuckySpinAt=now+cooldown;
+ balance(u,'default_free_spins').Amount=0;
+}
+function refresh(u,now=Date.now()){
+ const ready=!u.NextLuckySpinAt||now>=u.NextLuckySpinAt;
+ const b=balance(u,'default_free_spins');b.Amount=ready?1:0;
+ if(!ready){b.SecondsPerUnit=Math.max(1,Math.ceil((u.NextLuckySpinAt-now)/1000));b.MaxAmount=1;b.SecondsSince=0;}
+ else {b.SecondsPerUnit=0;b.MaxAmount=1;}
+}
+module.exports={balance,award,rename,purchasePass,claimPass,purchaseTier,skinSpin,luckySpin,refresh};

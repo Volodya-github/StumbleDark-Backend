@@ -1,20 +1,33 @@
 'use strict';
 const crypto = require('node:crypto');
-const STARTER_SKINS = Object.freeze(['SKIN1', 'SKIN2', 'SKIN999']);
+const STARTER_SKINS = Object.freeze(['SKIN1', 'SKIN2']);
 function formatUsername(id) {
  if(!/^\d{3}$/.test(id)) throw new Error('Invalid league ID');
  return `VZLeague<sup><#fc9803>${id}`;
 }
 function applyPolicy(user) {
- return {...user, Username:formatUsername(user.LeagueId), Skins:[...STARTER_SKINS], SkinVariants:[],
- Emotes:['emote_punch','emote_hug','emote_kick'], Animations:[], Footsteps:[], Rewards:[], HasBattlePass:false, PremiumPassRewards:[],
- BattlePass:{...user.BattlePass,HasPurchased:false,PremiumPassRewards:[]}};
+ const u=structuredClone(user);
+ // Remove the temporary Pikachu testing grant once, without resetting earned inventory.
+ if((u.EconomyPolicyVersion||0)<2) {
+  u.Skins=(u.Skins||[]).filter(s=>s!=='SKIN999'||(u.EarnedSkins||[]).includes(s));
+  u.EconomyPolicyVersion=2;
+ }
+ u.Username=u.CustomUsername||formatUsername(u.LeagueId);
+ u.Skins=[...new Set([...STARTER_SKINS,...u.Skins||[]])];
+ u.Emotes=[...new Set(['emote_punch','emote_hug','emote_kick',...u.Emotes||[]])];
+ for(const key of ['SkinVariants','Animations','Footsteps','Rewards','FreePassRewards','PremiumPassRewards'])u[key]||=[];
+ u.BattlePass={PassID:1,PassTokens:u.PassTokens||0,HasPurchased:!!u.HasBattlePass,SecondsToEnd:2592000,
+  FreePassRewards:u.FreePassRewards,PremiumPassRewards:u.PremiumPassRewards,...u.BattlePass};
+ u.HasBattlePass=!!u.BattlePass.HasPurchased;u.PassTokens=u.BattlePass.PassTokens;
+ u.FreePassRewards=u.BattlePass.FreePassRewards;u.PremiumPassRewards=u.BattlePass.PremiumPassRewards;
+ u.NameChangeCount||=0;
+ return u;
 }
 function createUser(device, shared, legacy={}) {
  const now=new Date().toISOString();
  return {...legacy, Id:legacy.Id||crypto.randomInt(100000,2000000000), UniqueId:legacy.UniqueId||crypto.randomUUID(),DeviceId:device,
  Token:legacy.Token||crypto.randomBytes(24).toString('hex'), Country:legacy.Country||'NL',Region:legacy.Region||'EU',Version:'0.37',VersionResult:'OK',
- Friends:legacy.Friends||[], Balances:legacy.Balances||shared.Currencies.General.map(c=>({Name:c.Name,Amount:c.DefaultAmount||0})),
+ Friends:legacy.Friends||[], Balances:legacy.Balances||shared.Currencies.General.map(c=>({Name:c.Name,Amount:c.Name==='gems'?1000:c.DefaultAmount||0})),
  Created:legacy.Created||now,LastLogin:now,SkillRating:legacy.SkillRating||0,Crowns:legacy.Crowns||0,HiddenRating:legacy.HiddenRating||0,Experience:legacy.Experience||0,
  NewsVersion:0,AvailableNewsVersion:0,PassTokens:0,FreePassRewards:[],SecondsSinceCreated:0,RewardID:'',
  BattlePass:legacy.BattlePass||{PassID:1,PassTokens:0,HasPurchased:false,SecondsToEnd:2592000,FreePassRewards:[],PremiumPassRewards:[]}};
@@ -37,10 +50,21 @@ class AccountStore {
   if(!user.LeagueId) {
    const id=await this.allocateId();await this.users.updateOne({_id:user._id,LeagueId:{$exists:false}},{$set:{LeagueId:id}});user=await this.users.findOne({_id:user._id});
   }
-  const {_id,...updated}=applyPolicy({...user,LastLogin:new Date().toISOString()});
-  await this.users.updateOne({_id},{$set:updated});return updated;
+  return this.mutate(device,user.Id,u=>{u.LastLogin=new Date().toISOString();u.Rewards=[];});
  }
  async find(device,id) {const user=await this.users.findOne(device?{DeviceId:device}:{Id:Number(id)});if(!user)return null;const {_id,...result}=applyPolicy(user);return result;}
+ async mutate(device,id,fn) {
+  for(let attempt=0;attempt<12;attempt++) {
+   const current=await this.users.findOne(device?{DeviceId:device}:{Id:Number(id)});
+   if(!current){const e=new Error('Login required');e.status=401;throw e;}
+   const {_id:ignored,...next}=applyPolicy(current);await fn(next);
+   const revision=current.EconomyRevision;
+   next.EconomyRevision=(revision||0)+1;
+   const result=await this.users.updateOne({_id:current._id,EconomyRevision:revision===undefined?{$exists:false}:revision},{$set:next});
+   if(result.matchedCount)return next;
+  }
+  const e=new Error('Account busy; please retry');e.status=409;throw e;
+ }
  async migrate(legacy) {for(const [device,user] of Object.entries(legacy))await this.login(device,user);}
 }
 module.exports={AccountStore,applyPolicy,formatUsername,STARTER_SKINS};

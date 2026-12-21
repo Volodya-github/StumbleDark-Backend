@@ -10,6 +10,7 @@ function forVersion(user, version) { return version && version.startsWith('0.50'
 require('dotenv').config({path:path.join(__dirname,'.env'),quiet:true});
 const {MongoClient}=require('mongodb');
 const {AccountStore}=require('./accounts-037');
+const economy=require('./economy-050');
 let accounts;
 const client=new MongoClient(process.env.mongoUri,{serverSelectionTimeoutMS:15000});
 function send(res, status, value) { const body=typeof value==='string'?value:JSON.stringify(value); res.writeHead(status, {'Content-Type':typeof value==='string'?'text/plain; charset=utf-8':'application/json; charset=utf-8','Content-Length':Buffer.byteLength(body)}); res.end(body); }
@@ -35,7 +36,9 @@ const server = http.createServer(async (req,res) => {
   const device=body.DeviceId||auth.DeviceId;
   if(route==='/user/login') {
    if(!device) return send(res,400,{error:'DeviceId is required'});
-   const u=await accounts.login(device); console.log('CLIENT_VERSION',body.Version||body.ClientVersion||'unspecified'); return send(res,200,{User:forVersion(u,is050?'0.50':body.Version||body.ClientVersion)});
+   await accounts.login(device);
+   const u=await accounts.mutate(device,null,u=>economy.refresh(u));
+   console.log('CLIENT_VERSION',body.Version||body.ClientVersion||'unspecified'); return send(res,200,{User:forVersion(u,is050?'0.50':body.Version||body.ClientVersion)});
   }
   if(route==='/user/news'||route==='/news/getall') return send(res,200,{News:[],Version:0});
   if(route==='/servers'||route.startsWith('/servers/')) return send(res,200,[]);
@@ -47,23 +50,37 @@ const server = http.createServer(async (req,res) => {
   if(route==='/collection-events/me') return send(res,200,{CollectionEvents:[]});
   if(route.startsWith('/game-events/me')) return send(res,200,{GameEvents:[],Progressions:[],Events:[]});
   const u=await accounts.find(device,auth.Id);
-  if(route==='/user/refresheconomy'||route==='/user/update') {
-   if(!u)return send(res,401,{error:'Login required'});return send(res,200,{User:u});
+  const config=is050?shared050:shared;
+  const respondUser=updated=>send(res,200,{User:forVersion(updated,is050?'0.50':null),Rewards:updated.Rewards||[],BattlePass:updated.BattlePass});
+  const mutate=async fn=>{
+   if(!u){const e=new Error('Login required');e.status=401;throw e;}
+   return accounts.mutate(device,auth.Id,updated=>{updated.Rewards=[];economy.refresh(updated);return fn(updated);});
+  };
+  if(route==='/user/refresheconomy'||(route==='/user/update'&&!Object.hasOwn(body,'Username'))) {
+   return respondUser(await mutate(()=>{}));
   }
-  if(route==='/user/updateusername') {
-   if(!u)return send(res,401,{error:'Login required'});
-   return send(res,200,{User:u}); // League names are assigned by the server.
-
+  if(route==='/user/updateusername'||(route==='/user/update'&&Object.hasOwn(body,'Username'))) {
+   return respondUser(await mutate(updated=>economy.rename(updated,body.Username)));
   }
+  if(route==='/battlepass') {if(!u)return send(res,401,{error:'Login required'});return respondUser(u);}
+  if(['/battlepass/purchase','/battlepass/purchasev2'].includes(route))return respondUser(await mutate(updated=>economy.purchasePass(updated,config)));
+  if(['/battlepass/claim','/battlepass/claimv2','/battlepass/claimv3'].includes(route))return respondUser(await mutate(updated=>economy.claimPass(updated,body,config)));
+  if(['/battlepass/purchasetier','/battlepass/purchasetierv2'].includes(route))return respondUser(await mutate(updated=>economy.purchaseTier(updated,config)));
+  if(['/economy/purchaseluckyspinwheel','/economy/purchaseluckyspin'].includes(route))return respondUser(await mutate(updated=>economy.luckySpin(updated,config)));
+  const spin=route.match(/^\/economy\/(?:purchasedrop|skindrop|purchasegasha|purchasegacha)\/([^/]+)\/(\d+)$/);
+  if(spin)return respondUser(await mutate(updated=>economy.skinSpin(updated,decodeURIComponent(spin[1]),Number(spin[2]),config)));
+  const skin=route.match(/^\/economy\/purchaseskinv2\/([^/]+)$/);
+  if(skin)return respondUser(await mutate(updated=>economy.skinSpin(updated,decodeURIComponent(skin[1]),1,config)));
   console.log('UNHANDLED',route);return send(res,404,{error:'Route not implemented for the local menu',route});
- } catch(err) {console.error('Request failed:',err.code||err.name);if(!res.headersSent)send(res,err.code==='IDS_EXHAUSTED'?503:400,{error:err.code==='IDS_EXHAUSTED'?'No three-digit IDs remain':'Invalid request'});else res.end();}
+ } catch(err) {console.error('Request failed:',err.code||err.name);if(!res.headersSent)send(res,err.code==='IDS_EXHAUSTED'?503:err.status||400,{error:err.code==='IDS_EXHAUSTED'?'No three-digit IDs remain':err.status?err.message:'Invalid request'});else res.end();}
 });
 async function start() {
  await client.connect();
- const db=client.db(process.env.MONGODB_DB||'VZLeague');accounts=new AccountStore(db,shared);await accounts.init();
+ const db=client.db(process.env.MONGODB_DB||'VZLeague');accounts=new AccountStore(db,shared050,
+  {users:process.env.MONGODB_USERS||'Users037',counters:process.env.MONGODB_COUNTERS||'Counters037'});await accounts.init();
  const legacyFile=path.join(__dirname,'users-037.json');
  const migrations=db.collection('Migrations037');
- if(fs.existsSync(legacyFile)&&!await migrations.findOne({_id:'local-users-v1'})) {
+ if(!process.env.MONGODB_USERS&&fs.existsSync(legacyFile)&&!await migrations.findOne({_id:'local-users-v1'})) {
   await accounts.migrate(JSON.parse(fs.readFileSync(legacyFile,'utf8')));
   await migrations.updateOne({_id:'local-users-v1'},{$set:{completedAt:new Date()}},{upsert:true});
  }
