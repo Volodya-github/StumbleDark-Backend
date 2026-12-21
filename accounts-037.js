@@ -1,5 +1,6 @@
 'use strict';
 const crypto = require('node:crypto');
+const SPECIAL_EMOTES = Object.freeze(require('./shared-050.json').Emotes_v2.filter(e=>e.Rarity==='SPECIAL'&&!e.Hidden).map(e=>e.ID));
 const STARTER_SKINS = Object.freeze(['SKIN1', 'SKIN2']);
 function formatUsername(id) {
  if(!/^\d{3}$/.test(id)) throw new Error('Invalid league ID');
@@ -14,7 +15,7 @@ function applyPolicy(user) {
  }
  u.Username=u.CustomUsername||formatUsername(u.LeagueId);
  u.Skins=[...new Set([...STARTER_SKINS,...u.Skins||[]])];
- u.Emotes=[...new Set(['emote_punch','emote_hug','emote_kick',...u.Emotes||[]])];
+ u.Emotes=[...new Set([...SPECIAL_EMOTES,...u.Emotes||[]])];
  for(const key of ['SkinVariants','Animations','Footsteps','Rewards','FreePassRewards','PremiumPassRewards'])u[key]||=[];
  u.BattlePass={PassID:1,PassTokens:u.PassTokens||0,HasPurchased:!!u.HasBattlePass,SecondsToEnd:2592000,
   FreePassRewards:u.FreePassRewards,PremiumPassRewards:u.PremiumPassRewards,...u.BattlePass};

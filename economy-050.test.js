@@ -60,11 +60,11 @@ test('concurrent pass purchases charge once and claims award once',async()=>{
  const u=await s.login('race');assert.equal(e.balance(u,'gems').Amount,900);assert.deepEqual(u.BattlePass.FreePassRewards,[0]);
 });
 
-test('all sample pass rewards resolve to real 0.50 inventory items; Banana precedes Pikachu',()=>{
+test('all sample pass rewards resolve to real 0.50 inventory items; 500 gems precede Pikachu',()=>{
  const u=user();e.balance(u,'gems').Amount=100000;e.purchasePass(u,shared);u.BattlePass.PassTokens=shared.BattlePass.Tiers.at(-1).Tokens;
  for(let i=0;i<shared.BattlePass.Tiers.length;i++)for(const premium of [false,true])if(premium||shared.BattlePass.Tiers[i].FreeReward)e.claimPass(u,{TierIndex:i,IsPremium:premium},shared);
  assert(u.Emotes.includes('Emote055_Banana'));assert(u.Skins.includes('SKIN999'));assert(!u.Skins.includes('COMMON'));assert(!u.Skins.includes('RARE'));assert(!u.Skins.includes('EPIC'));
- assert.equal(shared.BattlePass.Tiers[28].PremiumReward[0].TypeInfo,'Emote055_Banana');assert.equal(shared.BattlePass.Tiers[29].PremiumReward[0].TypeInfo,'SKIN999');
+ assert.deepEqual(shared.BattlePass.Tiers[28].PremiumReward,[{Type:'CURRENCY',TypeInfo:'gems',Amount:500}]);assert.equal(shared.BattlePass.Tiers[29].PremiumReward[0].TypeInfo,'SKIN999');
 });
 
 test('tiers without free rewards use null for the 0.50 client and cannot be claimed',()=>{assert.equal(shared.BattlePass.Tiers[1].FreeReward,null);assert.throws(()=>e.claimPass(user(),{TierIndex:1,IsPremium:false},shared),/No reward/);});
@@ -90,4 +90,17 @@ test('free wheel honors zero odds, configured ranges and rejects invalid weights
  const s=structuredClone(shared);s.ShopDef.LuckySpinWheelPurchasableItems[0].rewards=[{type:'CURRENCY',typeInfo:'gems',min:999,max:999,chance:0},{type:'CURRENCY',typeInfo:'gems',min:11,max:12,chance:1}];
  for(let i=0;i<20;i++){const u=user();e.luckySpin(u,s);assert([11,12].includes(u.Rewards[0].Amount));assert.equal(u.RewardID,'gems');}
  for(const weight of [-1,NaN,Infinity,0]){s.ShopDef.LuckySpinWheelPurchasableItems[0].rewards=[{type:'CURRENCY',typeInfo:'gems',min:10,max:10,chance:weight}];const u=user(),before=structuredClone(u);assert.throws(()=>e.luckySpin(u,s));assert.deepEqual(u,before);}
+});
+
+
+test('all special emotes are granted once to existing and new accounts',async()=>{
+ const specials=shared.Emotes_v2.filter(e=>e.Rarity==='SPECIAL'&&!e.Hidden).map(e=>e.ID);
+ assert.equal(specials.length,8);
+ const existing=applyPolicy({...user(),Emotes:['Emote033_FoamHand','emote_punch']});
+ for(const id of specials)assert(existing.Emotes.includes(id));
+ assert(existing.Emotes.includes('Emote033_FoamHand'));assert.deepEqual(applyPolicy(existing).Emotes,existing.Emotes);
+ const s=store();const fresh=await s.login('specials');for(const id of specials)assert(fresh.Emotes.includes(id));
+ const u=user(),before=e.balance(u,'gems').Amount;u.BattlePass.HasPurchased=true;u.BattlePass.PassTokens=shared.BattlePass.Tiers[28].Tokens;
+ e.claimPass(u,{TierIndex:28,IsPremium:true},shared);assert.equal(e.balance(u,'gems').Amount,before+500);
+ e.claimPass(u,{TierIndex:28,IsPremium:true},shared);assert.equal(e.balance(u,'gems').Amount,before+500);
 });

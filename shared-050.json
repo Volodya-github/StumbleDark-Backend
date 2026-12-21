@@ -6305,9 +6305,9 @@
         "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Type": "EMOTE",
-            "TypeInfo": "Emote055_Banana",
-            "Amount": 1
+            "Type": "CURRENCY",
+            "TypeInfo": "gems",
+            "Amount": 500
           }
         ],
         "Tokens": 4450
@@ -6781,9 +6781,9 @@
           "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Type": "EMOTE",
-              "TypeInfo": "Emote055_Banana",
-              "Amount": 1
+              "Type": "CURRENCY",
+              "TypeInfo": "gems",
+              "Amount": 500
             }
           ],
           "Tokens": 4450
