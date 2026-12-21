@@ -1345,7 +1345,7 @@
     "UseTestAds": false,
     "TestDevices": []
   },
-  "_SharedVersion": 53,
+  "_SharedVersion": 54,
   "Versions": {
     "Min": "0.50",
     "Max": "0.50",
@@ -5863,1092 +5863,948 @@
     "TierCost": 30,
     "Tiers": [
       {
-        "Tokens": 50,
+        "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "SKIN227"
+          }
+        ],
+        "Tokens": 50
+      },
+      {
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
+          }
+        ],
+        "Tokens": 110,
+        "FreeReward": []
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 50,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "dust"
+          }
+        ],
+        "Tokens": 180
+      },
+      {
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 50,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "Tokens": 260,
+        "FreeReward": []
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "ANIMATION",
+            "TypeInfo": "Victory064_FireworksLaunch"
+          }
+        ],
+        "Tokens": 350
+      },
+      {
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
+          }
+        ],
+        "Tokens": 440,
+        "FreeReward": []
+      },
+      {
         "FreeReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
+        "OverrideIndex": 0,
         "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 100,
-        "FreeReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
+        "Tokens": 535
+      },
+      {
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
+            "Amount": 50,
             "Type": "CURRENCY",
             "TypeInfo": "gems"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 630,
+        "FreeReward": []
       },
       {
-        "Tokens": 150,
         "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
+        "Tokens": 740
       },
       {
-        "Tokens": 200,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
           }
         ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 250,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 300,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 350,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 400,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 450,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 500,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 550,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 600,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 650,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 700,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 750,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
-        "Tokens": 800,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
-      },
-      {
         "Tokens": 850,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
+        "FreeReward": []
       },
       {
-        "Tokens": 900,
         "FreeReward": [
           {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "EMOTE",
+            "TypeInfo": "Emote125_Pizza"
           }
         ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "EMOTE",
+            "TypeInfo": "Emote136_NoCake"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 970
       },
       {
-        "Tokens": 950,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
+            "Amount": 50,
             "Type": "CURRENCY",
             "TypeInfo": "gems"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 1090,
+        "FreeReward": []
       },
       {
-        "Tokens": 1000,
         "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
+        "Tokens": 1225
       },
       {
-        "Tokens": 1050,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 1360,
+        "FreeReward": []
       },
       {
-        "Tokens": 1100,
         "FreeReward": [
           {
-            "Amount": 10,
+            "Amount": 50,
             "Type": "CURRENCY",
             "TypeInfo": "gems"
           }
         ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "EMOTE",
+            "TypeInfo": "Emote139_Taunt_FireworksLaunch"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 1510
       },
       {
-        "Tokens": 1150,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
+            "Amount": 50,
             "Type": "CURRENCY",
             "TypeInfo": "gems"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 1660,
+        "FreeReward": []
       },
       {
-        "Tokens": 1200,
         "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
+        "Tokens": 1825
       },
       {
-        "Tokens": 1250,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 1990,
+        "FreeReward": []
       },
       {
-        "Tokens": 1300,
         "FreeReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
+            "Amount": 50,
             "Type": "CURRENCY",
             "TypeInfo": "gems"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 2170
       },
       {
-        "Tokens": 1350,
-        "FreeReward": [
+        "OverrideIndex": 0,
+        "PremiumReward": [
           {
             "Amount": 10,
             "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "TypeInfo": "dust"
           }
         ],
-        "PremiumReward": [
-          {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
-        "OverrideIndex": 0
+        "Tokens": 2350,
+        "FreeReward": []
       },
       {
-        "Tokens": 1400,
         "FreeReward": [
           {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
           }
         ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "ANIMATION",
+            "TypeInfo": "Victory062_MoneyRain"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 2540
       },
       {
-        "Tokens": 1450,
-        "FreeReward": [
-          {
-            "Amount": 10,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
-          }
-        ],
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "Amount": 25,
-            "Type": "CURRENCY",
-            "TypeInfo": "gems"
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 2730,
+        "FreeReward": []
       },
       {
-        "Tokens": 1500,
         "FreeReward": [
           {
-            "Amount": 10,
+            "Amount": 1,
+            "Type": "EMOTE",
+            "TypeInfo": "Emote033_FoamHand"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 50,
             "Type": "CURRENCY",
             "TypeInfo": "gems"
           }
         ],
+        "Tokens": 2940
+      },
+      {
+        "OverrideIndex": 0,
         "PremiumReward": [
           {
-            "amount": 1,
-            "type": "SKIN",
-            "typeInfo": "SKIN999"
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "dust"
           }
         ],
-        "OverrideIndex": 0
+        "Tokens": 3150,
+        "FreeReward": []
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 50,
+            "Type": "CURRENCY",
+            "TypeInfo": "gems"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "FOOTSTEPS",
+            "TypeInfo": "Steps068_FlagOfCrowns"
+          }
+        ],
+        "Tokens": 3390
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 10,
+            "Type": "CURRENCY",
+            "TypeInfo": "dust"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
+          }
+        ],
+        "Tokens": 3630
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "COMMON"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "EMOTE",
+            "TypeInfo": "Emote137_Taunt_MoneyRain"
+          }
+        ],
+        "Tokens": 3900
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "FOOTSTEPS",
+            "TypeInfo": "Steps067_PizzaFlag"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "EPIC"
+          }
+        ],
+        "Tokens": 4170
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "RARE"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Type": "EMOTE",
+            "TypeInfo": "Emote055_Banana",
+            "Amount": 1
+          }
+        ],
+        "Tokens": 4450
+      },
+      {
+        "FreeReward": [
+          {
+            "Amount": 1,
+            "Type": "SKIN",
+            "TypeInfo": "SKIN429"
+          }
+        ],
+        "OverrideIndex": 0,
+        "PremiumReward": [
+          {
+            "Type": "SKIN",
+            "TypeInfo": "SKIN999",
+            "Amount": 1
+          }
+        ],
+        "Tokens": 4730
       }
     ]
   },
   "BattlePasses": [
     {
-      "PassID": 1,
+      "PassID": 14,
       "PremiumCost": 2100,
       "TierCost": 30,
       "Tiers": [
         {
-          "Tokens": 50,
+          "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "SKIN227"
+            }
+          ],
+          "Tokens": 50
+        },
+        {
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
+            }
+          ],
+          "Tokens": 110,
+          "FreeReward": []
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 50,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "dust"
+            }
+          ],
+          "Tokens": 180
+        },
+        {
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 50,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "Tokens": 260,
+          "FreeReward": []
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "ANIMATION",
+              "TypeInfo": "Victory064_FireworksLaunch"
+            }
+          ],
+          "Tokens": 350
+        },
+        {
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
+            }
+          ],
+          "Tokens": 440,
+          "FreeReward": []
+        },
+        {
           "FreeReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
+          "OverrideIndex": 0,
           "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 100,
-          "FreeReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
+          "Tokens": 535
+        },
+        {
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
+              "Amount": 50,
               "Type": "CURRENCY",
               "TypeInfo": "gems"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 630,
+          "FreeReward": []
         },
         {
-          "Tokens": 150,
           "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
+          "Tokens": 740
         },
         {
-          "Tokens": 200,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
             }
           ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 250,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 300,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 350,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 400,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 450,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 500,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 550,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 600,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 650,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 700,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 750,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
-          "Tokens": 800,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
-        },
-        {
           "Tokens": 850,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
+          "FreeReward": []
         },
         {
-          "Tokens": 900,
           "FreeReward": [
             {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "EMOTE",
+              "TypeInfo": "Emote125_Pizza"
             }
           ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "EMOTE",
+              "TypeInfo": "Emote136_NoCake"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 970
         },
         {
-          "Tokens": 950,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
+              "Amount": 50,
               "Type": "CURRENCY",
               "TypeInfo": "gems"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 1090,
+          "FreeReward": []
         },
         {
-          "Tokens": 1000,
           "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
+          "Tokens": 1225
         },
         {
-          "Tokens": 1050,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 1360,
+          "FreeReward": []
         },
         {
-          "Tokens": 1100,
           "FreeReward": [
             {
-              "Amount": 10,
+              "Amount": 50,
               "Type": "CURRENCY",
               "TypeInfo": "gems"
             }
           ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "EMOTE",
+              "TypeInfo": "Emote139_Taunt_FireworksLaunch"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 1510
         },
         {
-          "Tokens": 1150,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
+              "Amount": 50,
               "Type": "CURRENCY",
               "TypeInfo": "gems"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 1660,
+          "FreeReward": []
         },
         {
-          "Tokens": 1200,
           "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
+          "Tokens": 1825
         },
         {
-          "Tokens": 1250,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 1990,
+          "FreeReward": []
         },
         {
-          "Tokens": 1300,
           "FreeReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
+              "Amount": 50,
               "Type": "CURRENCY",
               "TypeInfo": "gems"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 2170
         },
         {
-          "Tokens": 1350,
-          "FreeReward": [
+          "OverrideIndex": 0,
+          "PremiumReward": [
             {
               "Amount": 10,
               "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "TypeInfo": "dust"
             }
           ],
-          "PremiumReward": [
-            {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
-          "OverrideIndex": 0
+          "Tokens": 2350,
+          "FreeReward": []
         },
         {
-          "Tokens": 1400,
           "FreeReward": [
             {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
             }
           ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "ANIMATION",
+              "TypeInfo": "Victory062_MoneyRain"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 2540
         },
         {
-          "Tokens": 1450,
-          "FreeReward": [
-            {
-              "Amount": 10,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
-            }
-          ],
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "Amount": 25,
-              "Type": "CURRENCY",
-              "TypeInfo": "gems"
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 2730,
+          "FreeReward": []
         },
         {
-          "Tokens": 1500,
           "FreeReward": [
             {
-              "Amount": 10,
+              "Amount": 1,
+              "Type": "EMOTE",
+              "TypeInfo": "Emote033_FoamHand"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 50,
               "Type": "CURRENCY",
               "TypeInfo": "gems"
             }
           ],
+          "Tokens": 2940
+        },
+        {
+          "OverrideIndex": 0,
           "PremiumReward": [
             {
-              "amount": 1,
-              "type": "SKIN",
-              "typeInfo": "SKIN999"
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "dust"
             }
           ],
-          "OverrideIndex": 0
+          "Tokens": 3150,
+          "FreeReward": []
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 50,
+              "Type": "CURRENCY",
+              "TypeInfo": "gems"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "FOOTSTEPS",
+              "TypeInfo": "Steps068_FlagOfCrowns"
+            }
+          ],
+          "Tokens": 3390
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 10,
+              "Type": "CURRENCY",
+              "TypeInfo": "dust"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
+            }
+          ],
+          "Tokens": 3630
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "COMMON"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "EMOTE",
+              "TypeInfo": "Emote137_Taunt_MoneyRain"
+            }
+          ],
+          "Tokens": 3900
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "FOOTSTEPS",
+              "TypeInfo": "Steps067_PizzaFlag"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "EPIC"
+            }
+          ],
+          "Tokens": 4170
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "RARE"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Type": "EMOTE",
+              "TypeInfo": "Emote055_Banana",
+              "Amount": 1
+            }
+          ],
+          "Tokens": 4450
+        },
+        {
+          "FreeReward": [
+            {
+              "Amount": 1,
+              "Type": "SKIN",
+              "TypeInfo": "SKIN429"
+            }
+          ],
+          "OverrideIndex": 0,
+          "PremiumReward": [
+            {
+              "Type": "SKIN",
+              "TypeInfo": "SKIN999",
+              "Amount": 1
+            }
+          ],
+          "Tokens": 4730
         }
       ]
     }
@@ -9169,159 +9025,1404 @@
   "LocalNotifications": {},
   "Emotes_v2": [
     {
-      "ID": "emote_angry",
+      "FriendlyName": "Happy",
       "Hidden": false,
-      "FriendlyName": "emote_angry"
-    },
-    {
-      "ID": "emote_boo",
-      "Hidden": false,
-      "FriendlyName": "emote_boo"
-    },
-    {
-      "ID": "emote_cool",
-      "Hidden": false,
-      "FriendlyName": "emote_cool"
-    },
-    {
-      "ID": "emote_crown",
-      "Hidden": false,
-      "FriendlyName": "emote_crown"
-    },
-    {
-      "ID": "emote_cry",
-      "Hidden": false,
-      "FriendlyName": "emote_cry"
-    },
-    {
-      "ID": "emote_dab",
-      "Hidden": false,
-      "FriendlyName": "emote_dab"
-    },
-    {
-      "ID": "emote_gg",
-      "Hidden": false,
-      "FriendlyName": "emote_gg"
-    },
-    {
-      "ID": "emote_go",
-      "Hidden": false,
-      "FriendlyName": "emote_go"
-    },
-    {
-      "ID": "emote_haha",
-      "Hidden": false,
-      "FriendlyName": "emote_haha"
-    },
-    {
       "ID": "emote_happy",
-      "Hidden": false,
-      "FriendlyName": "emote_happy"
+      "InternalID": 1,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
     },
     {
-      "ID": "emote_hi",
+      "FriendlyName": "Cry",
       "Hidden": false,
-      "FriendlyName": "emote_hi"
+      "ID": "emote_cry",
+      "InternalID": 2,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
     },
     {
-      "ID": "emote_hug",
+      "FriendlyName": "Angry",
       "Hidden": false,
-      "FriendlyName": "emote_hug"
+      "ID": "emote_angry",
+      "InternalID": 3,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
     },
     {
-      "ID": "emote_kick",
+      "FriendlyName": "Cool",
       "Hidden": false,
-      "FriendlyName": "emote_kick"
+      "ID": "emote_cool",
+      "InternalID": 4,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
     },
     {
-      "ID": "emote_punch",
+      "FriendlyName": "Thumbs Up",
       "Hidden": false,
-      "FriendlyName": "emote_punch"
-    },
-    {
-      "ID": "emote_rip",
-      "Hidden": false,
-      "FriendlyName": "emote_rip"
-    },
-    {
-      "ID": "emote_skull",
-      "Hidden": false,
-      "FriendlyName": "emote_skull"
-    },
-    {
-      "ID": "emote_taunt1",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt1"
-    },
-    {
-      "ID": "emote_taunt10",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt10"
-    },
-    {
-      "ID": "emote_taunt11",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt11"
-    },
-    {
-      "ID": "emote_taunt12",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt12"
-    },
-    {
-      "ID": "emote_taunt13",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt13"
-    },
-    {
-      "ID": "emote_taunt2",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt2"
-    },
-    {
-      "ID": "emote_taunt3",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt3"
-    },
-    {
-      "ID": "emote_taunt4",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt4"
-    },
-    {
-      "ID": "emote_taunt5",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt5"
-    },
-    {
-      "ID": "emote_taunt6",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt6"
-    },
-    {
-      "ID": "emote_taunt7",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt7"
-    },
-    {
-      "ID": "emote_taunt8",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt8"
-    },
-    {
-      "ID": "emote_taunt9",
-      "Hidden": false,
-      "FriendlyName": "emote_taunt9"
-    },
-    {
       "ID": "emote_thumb",
-      "Hidden": false,
-      "FriendlyName": "emote_thumb"
+      "InternalID": 5,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
     },
     {
-      "ID": "emote_thumb2",
+      "FriendlyName": "Skull",
       "Hidden": false,
-      "FriendlyName": "emote_thumb2"
+      "ID": "emote_skull",
+      "InternalID": 6,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Crown",
+      "Hidden": false,
+      "ID": "emote_crown",
+      "InternalID": 7,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Hug",
+      "Hidden": false,
+      "ID": "emote_hug",
+      "InternalID": 8,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Punch",
+      "Hidden": false,
+      "ID": "emote_punch",
+      "InternalID": 9,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Hi",
+      "Hidden": false,
+      "ID": "emote_hi",
+      "InternalID": 10,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Ha Ha",
+      "Hidden": false,
+      "ID": "emote_haha",
+      "InternalID": 11,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "GG",
+      "Hidden": false,
+      "ID": "emote_gg",
+      "InternalID": 12,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Kick",
+      "Hidden": false,
+      "ID": "emote_kick",
+      "InternalID": 13,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Posing",
+      "Hidden": false,
+      "ID": "emote_taunt1",
+      "InternalID": 14,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Backflip",
+      "Hidden": false,
+      "ID": "emote_taunt2",
+      "InternalID": 15,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Sleeping",
+      "Hidden": false,
+      "ID": "emote_taunt3",
+      "InternalID": 16,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Handstand",
+      "Hidden": false,
+      "ID": "emote_taunt4",
+      "InternalID": 17,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Ripaska",
+      "Hidden": false,
+      "ID": "emote_taunt5",
+      "InternalID": 18,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Spin",
+      "Hidden": false,
+      "ID": "emote_taunt6",
+      "InternalID": 19,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Push Up",
+      "Hidden": false,
+      "ID": "emote_taunt7",
+      "InternalID": 20,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Victory",
+      "Hidden": false,
+      "ID": "emote_taunt8",
+      "InternalID": 21,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Cry",
+      "Hidden": false,
+      "ID": "emote_taunt9",
+      "InternalID": 22,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Thumbs Down",
+      "Hidden": false,
+      "ID": "emote_thumb2",
+      "InternalID": 23,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Dab",
+      "Hidden": false,
+      "ID": "emote_taunt10",
+      "InternalID": 24,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "ROFL",
+      "Hidden": false,
+      "ID": "emote_taunt11",
+      "InternalID": 25,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Let's Go",
+      "Hidden": false,
+      "ID": "emote_go",
+      "InternalID": 26,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Dab",
+      "Hidden": false,
+      "ID": "emote_dab",
+      "InternalID": 27,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "RIP",
+      "Hidden": false,
+      "ID": "emote_rip",
+      "InternalID": 28,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Boo",
+      "Hidden": false,
+      "ID": "emote_boo",
+      "InternalID": 29,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Boo",
+      "Hidden": false,
+      "ID": "emote_taunt12",
+      "InternalID": 30,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Scared",
+      "Hidden": false,
+      "ID": "emote_taunt13",
+      "InternalID": 31,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Red Card",
+      "Hidden": false,
+      "ID": "Emote032_RedCard",
+      "InternalID": 32,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Foam Hand",
+      "Hidden": false,
+      "ID": "Emote033_FoamHand",
+      "InternalID": 33,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Happy Soccer Ball",
+      "Hidden": false,
+      "ID": "Emote034_HappySoccerBall",
+      "InternalID": 34,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Sad Soccer Ball",
+      "Hidden": false,
+      "ID": "Emote035_SadSoccerBall",
+      "InternalID": 35,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Too Cool",
+      "Hidden": false,
+      "ID": "Emote036_TooCool",
+      "InternalID": 36,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Selfie",
+      "Hidden": false,
+      "ID": "Emote037_Taunt_Selfie",
+      "InternalID": 37,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Lay On Ground",
+      "Hidden": false,
+      "ID": "Emote038_Taunt_LayOnGround",
+      "InternalID": 38,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Laughing At You",
+      "Hidden": false,
+      "ID": "Emote039_Taunt_LaughingAtYou",
+      "InternalID": 39,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Floss",
+      "Hidden": false,
+      "ID": "Emote040_Taunt_Floss",
+      "InternalID": 40,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Shoulder Brush",
+      "Hidden": false,
+      "ID": "Emote041_Taunt_ShoulderBrush",
+      "InternalID": 41,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Butt Shake",
+      "Hidden": false,
+      "ID": "Emote042_Taunt_ButtShake",
+      "InternalID": 42,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Plank",
+      "Hidden": false,
+      "ID": "Emote043_Taunt_Plank",
+      "InternalID": 43,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "<3",
+      "Hidden": false,
+      "ID": "Emote044_Taunt_Hearts",
+      "InternalID": 44,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Sit",
+      "Hidden": false,
+      "ID": "Emote045_Taunt_JumpingSit",
+      "InternalID": 45,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Let's Snow",
+      "Hidden": false,
+      "ID": "Emote046_LetsSnow",
+      "InternalID": 46,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Merry Skull",
+      "Hidden": false,
+      "ID": "Emote047_XmasSkull",
+      "InternalID": 47,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "2023",
+      "Hidden": false,
+      "ID": "Emote048_2023Glass",
+      "InternalID": 48,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Santa Thumbs Up",
+      "Hidden": false,
+      "ID": "Emote049_SantaThumb",
+      "InternalID": 49,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Cold",
+      "Hidden": false,
+      "ID": "Emote050_IceFace",
+      "InternalID": 50,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Mad Cookie",
+      "Hidden": false,
+      "ID": "Emote051_GingerFace",
+      "InternalID": 51,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Present",
+      "Hidden": false,
+      "ID": "Emote052_XmasGift",
+      "InternalID": 52,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Poop",
+      "Hidden": false,
+      "ID": "Emote053_Poop",
+      "InternalID": 53,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "LOL",
+      "Hidden": false,
+      "ID": "Emote054_Loling",
+      "InternalID": 54,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Banana",
+      "Hidden": false,
+      "ID": "Emote055_Banana",
+      "InternalID": 55,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Capybara",
+      "Hidden": false,
+      "ID": "Emote056_CapyIcon",
+      "InternalID": 56,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Party Popper",
+      "Hidden": false,
+      "ID": "Emote057_PartyPop",
+      "InternalID": 57,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Year of the Rabbit",
+      "Hidden": false,
+      "ID": "Emote058_RedRabbit",
+      "InternalID": 58,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Heart Eyes",
+      "Hidden": false,
+      "ID": "Emote059_HeartEyes",
+      "InternalID": 59,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Holding Back",
+      "Hidden": false,
+      "ID": "Emote060_HoldingTears",
+      "InternalID": 60,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Capybara Tie",
+      "Hidden": false,
+      "ID": "Emote061_CapybaraTie",
+      "InternalID": 61,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Oops!",
+      "Hidden": false,
+      "ID": "Emote062_Oops",
+      "InternalID": 62,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Zzzzzz",
+      "Hidden": false,
+      "ID": "Emote063_Zzzz",
+      "InternalID": 63,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Goal!",
+      "Hidden": false,
+      "ID": "Emote064_Goal",
+      "InternalID": 64,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Black Eye",
+      "Hidden": false,
+      "ID": "Emote065_BlackEye",
+      "InternalID": 65,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Football",
+      "Hidden": false,
+      "ID": "Emote066_AmericanFootball",
+      "InternalID": 66,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "KO!",
+      "Hidden": false,
+      "ID": "Emote067_KO",
+      "InternalID": 67,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Broken Heart",
+      "Hidden": false,
+      "ID": "Emote068_BrokenHeart",
+      "InternalID": 68,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "OMG",
+      "Hidden": false,
+      "ID": "Emote069_OMG",
+      "InternalID": 69,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Red Packet",
+      "Hidden": false,
+      "ID": "Emote070_RedPacket",
+      "InternalID": 70,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "The Wave",
+      "Hidden": false,
+      "ID": "Emote071_Taunt_TheWave",
+      "InternalID": 71,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Bow",
+      "Hidden": false,
+      "ID": "Emote072_Taunt_Bow",
+      "InternalID": 72,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "The Robot",
+      "Hidden": false,
+      "ID": "Emote073_Taunt_TheRobot",
+      "InternalID": 73,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "The Worm",
+      "Hidden": false,
+      "ID": "Emote074_Taunt_TheWorm",
+      "InternalID": 74,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Big Chicken",
+      "Hidden": false,
+      "ID": "Emote075_Taunt_Wings",
+      "InternalID": 75,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "So Sad!",
+      "Hidden": false,
+      "ID": "Emote076_Taunt_Sobs",
+      "InternalID": 76,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Shadow Boxing",
+      "Hidden": false,
+      "ID": "Emote077_Taunt_ShadowBoxing",
+      "InternalID": 77,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Crane Kick",
+      "Hidden": false,
+      "ID": "Emote078_Taunt_CraneKick",
+      "InternalID": 78,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Meditate",
+      "Hidden": false,
+      "ID": "Emote079_Taunt_Meditating",
+      "InternalID": 79,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "My Crown!",
+      "Hidden": false,
+      "ID": "Emote080_Taunt_Crown",
+      "InternalID": 80,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Guitar Solo!",
+      "Hidden": false,
+      "ID": "Emote081_Taunt_Guitar",
+      "InternalID": 81,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Champagne Shake",
+      "Hidden": false,
+      "ID": "Emote082_Taunt_Champagne",
+      "InternalID": 82,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Touchdown!",
+      "Hidden": false,
+      "ID": "Emote083_Taunt_Football",
+      "InternalID": 83,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Griddy Dance",
+      "Hidden": false,
+      "ID": "Emote084_Taunt_GriddyDance",
+      "InternalID": 84,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Fire Punch",
+      "Hidden": false,
+      "ID": "Emote085_FirePunch",
+      "InternalID": 85,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Angry Rabbid",
+      "Hidden": false,
+      "ID": "Emote086_AngryRabbidFace",
+      "InternalID": 86,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Gym Flex",
+      "Hidden": false,
+      "ID": "Emote087_Taunt_FlexingMuscles",
+      "InternalID": 87,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Samba Dance",
+      "Hidden": false,
+      "ID": "Emote088_Taunt_Samba",
+      "InternalID": 88,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Happy Rabbid",
+      "Hidden": false,
+      "ID": "Emote089_HappyRabbidFace",
+      "InternalID": 89,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Sad Rabbid",
+      "Hidden": false,
+      "ID": "Emote090_SadRabbidFace",
+      "InternalID": 90,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Hang Loose",
+      "Hidden": false,
+      "ID": "Emote091_HangLooseHand",
+      "InternalID": 91,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Happy Chibi",
+      "Hidden": false,
+      "ID": "Emote092_ChibiHappy",
+      "InternalID": 92,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Sad Chibi",
+      "Hidden": false,
+      "ID": "Emote093_ChibiSad",
+      "InternalID": 93,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Mad Chibi",
+      "Hidden": false,
+      "ID": "Emote094_ChibiMad",
+      "InternalID": 94,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "DJ Moves",
+      "Hidden": false,
+      "ID": "Emote095_Taunt_DJingMoves",
+      "InternalID": 95,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Going Super",
+      "Hidden": false,
+      "ID": "Emote096_Taunt_GoingSuper",
+      "InternalID": 96,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Head Spin",
+      "Hidden": false,
+      "ID": "Emote097_Taunt_HeadSpinBreakdance",
+      "InternalID": 97,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Surf Mime",
+      "Hidden": false,
+      "ID": "Emote098_Taunt_PretendSurfing",
+      "InternalID": 98,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Bunny Hop",
+      "Hidden": false,
+      "ID": "Emote099_Taunt_RabbitImitation",
+      "InternalID": 99,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "The Macarena",
+      "Hidden": false,
+      "ID": "Emote100_Taunt_TheMacarena",
+      "InternalID": 100,
+      "NoGacha": true,
+      "Rarity": "RARE",
+      "RequiredShards": 0,
+      "Tier": 3
+    },
+    {
+      "FriendlyName": "Neon Heart",
+      "Hidden": false,
+      "ID": "Emote101_Taunt_NeonHeart",
+      "InternalID": 101,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Neon Smiley Face",
+      "Hidden": false,
+      "ID": "Emote102_Taunt_NeonSmileyFace",
+      "InternalID": 102,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Rainbow Wave",
+      "Hidden": false,
+      "ID": "Emote103_Taunt_RainbowWave",
+      "InternalID": 103,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "PBJ Dance",
+      "Hidden": false,
+      "ID": "Emote104_Taunt_PBJDance",
+      "InternalID": 104,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Get Sturdy Dance",
+      "Hidden": false,
+      "ID": "Emote105_Taunt_GetSturdyDance",
+      "InternalID": 105,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Ninja Run",
+      "Hidden": false,
+      "ID": "Emote106_Taunt_NinjaRun",
+      "InternalID": 106,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Good Luck",
+      "Hidden": false,
+      "ID": "Emote107_GoodLuck",
+      "InternalID": 107,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "April Fools",
+      "Hidden": false,
+      "ID": "Emote108_AprilFools",
+      "InternalID": 108,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Fool Guy Glasses",
+      "Hidden": false,
+      "ID": "Emote109_FoolGuyGlasses",
+      "InternalID": 109,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Easter Egg",
+      "Hidden": false,
+      "ID": "Emote110_EasterEgg",
+      "InternalID": 110,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Easter Bunny",
+      "Hidden": false,
+      "ID": "Emote111_EasterBunny",
+      "InternalID": 111,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Angry Easter Bunny",
+      "Hidden": false,
+      "ID": "Emote112_AngryEasterBunny",
+      "InternalID": 112,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Storm Cloud",
+      "Hidden": false,
+      "ID": "Emote113_StormCloud",
+      "InternalID": 113,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Raspberries",
+      "Hidden": false,
+      "ID": "Emote114_BlowingRaspberries",
+      "InternalID": 114,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "UWU",
+      "Hidden": false,
+      "ID": "Emote115_UWU",
+      "InternalID": 115,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Vroom Vroom",
+      "Hidden": false,
+      "ID": "Emote116_Taunt_VroomVroom",
+      "InternalID": 116,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "RIP YOU",
+      "Hidden": false,
+      "ID": "Emote117_Taunt_RipYou",
+      "InternalID": 117,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Style Dance",
+      "Hidden": false,
+      "ID": "Emote118_Taunt_GSDance",
+      "InternalID": 118,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Fireworks Fire",
+      "Hidden": false,
+      "ID": "Emote119_Taunt_FireworksFire",
+      "InternalID": 119,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Tiny Bike",
+      "Hidden": false,
+      "ID": "Emote120_Taunt_TinyBike",
+      "InternalID": 120,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "You Like Me!",
+      "Hidden": false,
+      "ID": "Emote121_Taunt_YouLikeMe",
+      "InternalID": 121,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Golden Banana",
+      "Hidden": false,
+      "ID": "Emote122_Taunt_GoldenBanana",
+      "InternalID": 122,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Wet Kick",
+      "Hidden": false,
+      "ID": "Emote123_WaterSlideKick",
+      "InternalID": 123,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Charged Hug",
+      "Hidden": false,
+      "ID": "Emote124_ChargedHug",
+      "InternalID": 124,
+      "NoGacha": true,
+      "Rarity": "SPECIAL",
+      "RequiredShards": 0,
+      "Tier": 6
+    },
+    {
+      "FriendlyName": "Pizza",
+      "Hidden": false,
+      "ID": "Emote125_Pizza",
+      "InternalID": 125,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Pirate",
+      "Hidden": false,
+      "ID": "Emote126_Pirate",
+      "InternalID": 126,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Checkered Flag",
+      "Hidden": false,
+      "ID": "Emote127_CheckeredFlag",
+      "InternalID": 127,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Good/Evil",
+      "Hidden": false,
+      "ID": "Emote128_GoodEvil",
+      "InternalID": 128,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Flaming tire",
+      "Hidden": false,
+      "ID": "Emote129_FlamingTire",
+      "InternalID": 129,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Bullseye",
+      "Hidden": false,
+      "ID": "Emote130_Bullseye",
+      "InternalID": 130,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "Pride Eyes",
+      "Hidden": false,
+      "ID": "Emote131_Pride",
+      "InternalID": 131,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Burning Heart",
+      "Hidden": false,
+      "ID": "Emote132_BurningHeart",
+      "InternalID": 132,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Twisted",
+      "Hidden": false,
+      "ID": "Emote133_TwistedFace",
+      "InternalID": 133,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Rainbow",
+      "Hidden": false,
+      "ID": "Emote134_Rainbow",
+      "InternalID": 134,
+      "NoGacha": true,
+      "Rarity": "COMMON",
+      "RequiredShards": 0,
+      "Tier": 1
+    },
+    {
+      "FriendlyName": "3D Glasses",
+      "Hidden": false,
+      "ID": "Emote135_3DGlasses",
+      "InternalID": 135,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "No Cake 4U",
+      "Hidden": false,
+      "ID": "Emote136_NoCake",
+      "InternalID": 136,
+      "NoGacha": true,
+      "Rarity": "UNCOMMON",
+      "RequiredShards": 0,
+      "Tier": 2
+    },
+    {
+      "FriendlyName": "Make it Rain",
+      "Hidden": false,
+      "ID": "Emote137_Taunt_MoneyRain",
+      "InternalID": 137,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "Side Wiggle",
+      "Hidden": false,
+      "ID": "Emote138_Taunt_SideWiggle",
+      "InternalID": 138,
+      "NoGacha": true,
+      "Rarity": "EPIC",
+      "RequiredShards": 0,
+      "Tier": 4
+    },
+    {
+      "FriendlyName": "Fireworks Show",
+      "Hidden": false,
+      "ID": "Emote139_Taunt_FireworksLaunch",
+      "InternalID": 139,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
+    },
+    {
+      "FriendlyName": "2B or Not 2B",
+      "Hidden": false,
+      "ID": "Emote140_Taunt_Hamlet",
+      "InternalID": 140,
+      "NoGacha": true,
+      "Rarity": "LEGENDARY",
+      "RequiredShards": 0,
+      "Tier": 5
     }
   ],
   "Footsteps_v2": [

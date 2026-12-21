@@ -4,7 +4,11 @@ function fail(message,status=400){const e=new Error(message);e.status=status;thr
 function balance(u,name){let b=u.Balances.find(b=>b.Name===name);if(!b)u.Balances.push(b={Name:name,Amount:0});return b;}
 function charge(u,name,amount){if(!Number.isSafeInteger(amount)||amount<0)fail('Invalid price');const b=balance(u,name);if(b.Amount<amount)fail('Not enough '+name);b.Amount-=amount;}
 function award(u,raw,shared){
- const type=String(raw.Type??raw.type).toUpperCase(),info=raw.TypeInfo??raw.typeInfo??'';
+ const type=String(raw.Type??raw.type).toUpperCase();let info=raw.TypeInfo??raw.typeInfo??'';
+ if(type==='SKIN'&&['COMMON','UNCOMMON','RARE','EPIC','LEGENDARY','SPECIAL'].includes(info)){
+  const pool=shared.Skins_v4.filter(s=>s.Rarity===info&&s.Tier>0&&!s.Hidden&&!s.NoGacha&&s.SkinID!=='SKIN999');
+  if(!pool.length)fail('No compatible skin reward available');info=pool[randomInt(pool.length)].SkinID;
+ }
  const amount=raw.Amount??raw.amount??raw.min??1;
  if(!Number.isSafeInteger(amount)||amount<0)fail('Invalid reward');
  const r={Type:type,TypeInfo:info,Amount:amount};
@@ -16,6 +20,8 @@ function award(u,raw,shared){
  else {
   const key={SKIN:'Skins',EMOTE:'Emotes',ANIMATION:'Animations',FOOTSTEPS:'Footsteps'}[type];
   if(!key)fail('Unsupported reward');
+  const catalog={SKIN:shared.Skins_v4,EMOTE:shared.Emotes_v2,ANIMATION:shared.Animations_v2,FOOTSTEPS:shared.Footsteps_v2}[type];
+  if(!catalog.some(item=>(item.SkinID||item.ID)===info))fail('Reward is not available in this client');
   if(u[key].includes(info)){
    const tier=shared.Skins_v4.find(s=>s.SkinID===info)?.Tier||0;
    const duplicate=shared.GeneralSettings.SkinDrops_v2.DuplicateRewards.find(d=>d.Tier===tier);

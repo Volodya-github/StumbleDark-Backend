@@ -30,7 +30,7 @@ function createUser(device, shared, legacy={}) {
  Friends:legacy.Friends||[], Balances:legacy.Balances||shared.Currencies.General.map(c=>({Name:c.Name,Amount:c.Name==='gems'?1000:c.DefaultAmount||0})),
  Created:legacy.Created||now,LastLogin:now,SkillRating:legacy.SkillRating||0,Crowns:legacy.Crowns||0,HiddenRating:legacy.HiddenRating||0,Experience:legacy.Experience||0,
  NewsVersion:0,AvailableNewsVersion:0,PassTokens:0,FreePassRewards:[],SecondsSinceCreated:0,RewardID:'',
- BattlePass:legacy.BattlePass||{PassID:1,PassTokens:0,HasPurchased:false,SecondsToEnd:2592000,FreePassRewards:[],PremiumPassRewards:[]}};
+ BattlePass:legacy.BattlePass||{PassID:shared.BattlePasses?.[0]?.PassID||1,PassTokens:0,HasPurchased:false,SecondsToEnd:2592000,FreePassRewards:[],PremiumPassRewards:[]}};
 }
 class AccountStore {
  constructor(db,shared,{users='Users037',counters='Counters037'}={}) {this.users=db.collection(users);this.counters=db.collection(counters);this.shared=shared;}

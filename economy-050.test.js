@@ -5,7 +5,7 @@ const user=()=>applyPolicy({LeagueId:'123',Id:1,DeviceId:'test',Skins:['SKIN1','
 test('test grant removed once; earned skins, pass, rename and progress survive policy',()=>{
  const u=user();assert(!u.Skins.includes('SKIN999'));e.rename(u,'Pikachu Fan');e.purchasePass(u,shared);
  u.BattlePass.PassTokens=shared.BattlePass.Tiers.at(-1).Tokens;e.claimPass(u,{TierIndex:shared.BattlePass.Tiers.length-1,IsPremium:true},shared);
- const loggedIn=applyPolicy(u);assert(loggedIn.Skins.includes('SKIN999'));assert.equal(loggedIn.Username,'Pikachu Fan');assert(loggedIn.BattlePass.HasPurchased);assert.equal(loggedIn.PassTokens,1500);
+ const loggedIn=applyPolicy(u);assert(loggedIn.Skins.includes('SKIN999'));assert.equal(loggedIn.Username,'Pikachu Fan');assert(loggedIn.BattlePass.HasPurchased);assert.equal(loggedIn.PassTokens,shared.BattlePass.Tiers.at(-1).Tokens);
 });
 test('first name free, later names 100 gems; invalid and failed changes do not charge',()=>{
  const u=user();e.rename(u,'First');assert.equal(e.balance(u,'gems').Amount,3000);e.rename(u,'Second');assert.equal(e.balance(u,'gems').Amount,2900);
@@ -19,7 +19,7 @@ test('pass costs 2100 once; claims require progress and premium; repeat claim gi
  const poor=user();e.balance(poor,'gems').Amount=2099;assert.throws(()=>e.purchasePass(poor,shared));assert(!poor.BattlePass.HasPurchased);
 });
 test('tier purchases unlock exactly the next tier for configured price',()=>{
- const u=user();e.purchaseTier(u,shared);assert.equal(u.PassTokens,50);assert.equal(e.balance(u,'gems').Amount,2970);e.purchaseTier(u,shared);assert.equal(u.PassTokens,100);
+ const u=user();e.purchaseTier(u,shared);assert.equal(u.PassTokens,50);assert.equal(e.balance(u,'gems').Amount,2970);e.purchaseTier(u,shared);assert.equal(u.PassTokens,110);
 });
 test('free wheel has a persistent cooldown and only supported rewards',()=>{
  assert(shared.ShopDef.LuckySpinWheel.RotationItemList.length>0,'native rotating preview requires an item');
@@ -57,5 +57,12 @@ test('concurrent pass purchases charge once and claims award once',async()=>{
  await Promise.all([s.mutate('race',null,u=>e.purchasePass(u,shared)),s.mutate('race',null,u=>e.purchasePass(u,shared))]);
  assert.equal(e.balance(await s.find('race'),'gems').Amount,900);
  await Promise.all([s.mutate('race',null,u=>e.claimPass(u,{TierIndex:0,IsPremium:false},shared)),s.mutate('race',null,u=>e.claimPass(u,{TierIndex:0,IsPremium:false},shared))]);
- const u=await s.login('race');assert.equal(e.balance(u,'gems').Amount,910);assert.deepEqual(u.BattlePass.FreePassRewards,[0]);
+ const u=await s.login('race');assert.equal(e.balance(u,'gems').Amount,900);assert.deepEqual(u.BattlePass.FreePassRewards,[0]);
+});
+
+test('all sample pass rewards resolve to real 0.50 inventory items; Banana precedes Pikachu',()=>{
+ const u=user();e.balance(u,'gems').Amount=100000;e.purchasePass(u,shared);u.BattlePass.PassTokens=shared.BattlePass.Tiers.at(-1).Tokens;
+ for(let i=0;i<shared.BattlePass.Tiers.length;i++)for(const premium of [false,true])e.claimPass(u,{TierIndex:i,IsPremium:premium},shared);
+ assert(u.Emotes.includes('Emote055_Banana'));assert(u.Skins.includes('SKIN999'));assert(!u.Skins.includes('COMMON'));assert(!u.Skins.includes('RARE'));assert(!u.Skins.includes('EPIC'));
+ assert.equal(shared.BattlePass.Tiers[28].PremiumReward[0].TypeInfo,'Emote055_Banana');assert.equal(shared.BattlePass.Tiers[29].PremiumReward[0].TypeInfo,'SKIN999');
 });
