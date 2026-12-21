@@ -53,18 +53,30 @@ function claimPass(u,body,shared){
  u.Rewards=rewards.map(r=>award(u,r,shared));claimed.push(index);syncPass(u);
 }
 function purchaseTier(u,shared){const next=shared.BattlePass.Tiers.find(t=>t.Tokens>u.BattlePass.PassTokens);if(!next)fail('Pass already complete');charge(u,'gems',shared.BattlePass.TierCost);u.BattlePass.PassTokens=next.Tokens;u.Rewards=[];syncPass(u);}
-function chooseWeighted(items){const total=items.reduce((s,r)=>s+(r.chance||1),0);let pick=randomInt(1000000)/1000000*total;for(const r of items){pick-=r.chance||1;if(pick<0)return r;}return items.at(-1);}
+function chooseWeighted(items){
+ const weights=items.map(r=>r.chance===undefined?1:r.chance);
+ if(weights.some(w=>typeof w!=='number'||!Number.isFinite(w)||w<0))fail('Invalid wheel odds');
+ const total=weights.reduce((sum,w)=>sum+w,0);
+ if(!Number.isFinite(total)||total<=0)fail('Wheel reward unavailable');
+ let pick=randomInt(1000000)/1000000*total;
+ for(let i=0;i<items.length;i++){pick-=weights[i];if(pick<0)return items[i];}
+ return items[weights.findLastIndex(w=>w>0)];
+}
+function finishSpin(u){u.RewardID=u.Rewards.length===1?u.Rewards[0].TypeInfo:'deprecated';}
 function skinSpin(u,id,count,shared){
- if(!Number.isInteger(count)||count<1||count>10)fail('Choose 1â€“10 spins');
- const p=shared.GeneralSettings.SkinDrops_v2.Purchases.find(p=>p.ID===id);
- if(!p||id==='FREE')fail('Wheel unavailable');
- const price=p.Prices[0];charge(u,price.Currency,price.Amount*count);u.Rewards=[];
+ if(!Number.isInteger(count)||count<1||count>10)fail('Choose 1–10 spins');
+ const p=shared.GeneralSettings.SkinDrops_v2.Purchases.find(p=>p.ID===String(id).toUpperCase());
+ if(!p||p.ID==='FREE')fail('Wheel unavailable');
+ if(!Array.isArray(p.Drops)||!p.Drops.length)fail('Wheel reward unavailable');
+ const pools=new Map(p.Drops.map(tier=>[tier,shared.Skins_v4.filter(s=>s.Tier===tier&&!s.Hidden&&!s.NoGacha&&s.SkinID!=='SKIN999')]));
+ if([...pools.values()].some(pool=>!pool.length))fail('Wheel reward unavailable');
+ const price=p.Prices?.[0];if(!price||typeof price.Currency!=='string')fail('Invalid wheel price');
+ charge(u,price.Currency,price.Amount*count);u.Rewards=[];
  for(let i=0;i<count;i++){
-  const tier=p.Drops[randomInt(p.Drops.length)];
-  const skins=shared.Skins_v4.filter(s=>s.Tier===tier&&!s.Hidden&&!s.NoGacha&&s.SkinID!=='SKIN999');
-  if(!skins.length)fail('Wheel reward unavailable');
+  const skins=pools.get(p.Drops[randomInt(p.Drops.length)]);
   u.Rewards.push(award(u,{Type:'SKIN',TypeInfo:skins[randomInt(skins.length)].SkinID,Amount:1},shared));
  }
+ finishSpin(u);
 }
 function luckySpin(u,shared,now=Date.now()){
  const nextReset=(Math.floor(now/86400000)+1)*86400000;
@@ -72,7 +84,9 @@ function luckySpin(u,shared,now=Date.now()){
  const item=shared.ShopDef.LuckySpinWheelPurchasableItems.find(p=>(p.Name||p.name)==='lucky_spin_wheel');
  if(!item?.rewards?.length)fail('Wheel unavailable');
  const reward=chooseWeighted(item.rewards);
- u.Rewards=[award(u,reward,shared)];u.NextLuckySpinAt=nextReset;
+ const min=reward.min??reward.Amount??reward.amount??1,max=reward.max??min;
+ if(!Number.isSafeInteger(min)||!Number.isSafeInteger(max)||min<0||max<min||max-min>=2147483647)fail('Invalid wheel reward range');
+ u.Rewards=[award(u,{...reward,Amount:min===max?min:randomInt(min,max+1)},shared)];finishSpin(u);u.NextLuckySpinAt=nextReset;
  refresh(u,now);
 }
 function refresh(u,now=Date.now()){

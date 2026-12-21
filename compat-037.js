@@ -15,7 +15,7 @@ let accounts;
 const client=new MongoClient(process.env.mongoUri,{serverSelectionTimeoutMS:15000});
 function send(res, status, value) { const body=typeof value==='string'?value:JSON.stringify(value); res.writeHead(status, {'Content-Type':typeof value==='string'?'text/plain; charset=utf-8':'application/json; charset=utf-8','Content-Length':Buffer.byteLength(body)}); res.end(body); }
 const server = http.createServer(async (req,res) => {
- const url = new URL(req.url,'http://localhost'); const is050=url.pathname.startsWith('/v050/'); const route=is050?url.pathname.slice(5):url.pathname; let body={};
+ const url = new URL(req.url,'http://localhost'); const is050=url.pathname.startsWith('/v050/'); const route=(is050?url.pathname.slice(5):url.pathname).replace(/\/+$/,'')||'/'; let body={};
  try {
   const chunks=[]; let size=0; for await(const c of req) { size+=c.length; if(size>1048576) {send(res,413,{error:'Request too large'});return;} chunks.push(c); }
   let raw=Buffer.concat(chunks); const enc=req.headers['content-encoding'];
@@ -68,7 +68,26 @@ const server = http.createServer(async (req,res) => {
   if(['/battlepass/purchase','/battlepass/purchasev2'].includes(route))return respondUser(await mutate(updated=>economy.purchasePass(updated,config)));
   if(['/battlepass/claim','/battlepass/claimv2','/battlepass/claimv3'].includes(route))return respondUser(await mutate(updated=>economy.claimPass(updated,body,config)));
   if(['/battlepass/purchasetier','/battlepass/purchasetierv2'].includes(route))return respondUser(await mutate(updated=>economy.purchaseTier(updated,config)));
-  if(['/economy/purchaseluckyspinwheel','/economy/purchaseluckyspin'].includes(route))return respondUser(await mutate(updated=>economy.luckySpin(updated,config)));
+  const lucky=route.match(/^\/economy\/(?:purchaseluckyspinwheel|purchaseluckyspin|luckyspin)(?:\/([^/]+))?$/);
+  if(lucky){
+   const fields=['WheelId','wheelId','LuckySpinWheelId','luckySpinWheelId','LuckySpinWheelPurchasableItem','PurchasableItem','purchasableItem','ItemId','itemId','Id','id','Name','name'];
+   const sources=[body,body.Wheel,body.wheel,Object.fromEntries(url.searchParams)];
+   let wheel=lucky[1]?decodeURIComponent(lucky[1]):undefined;
+   if(wheel===undefined)for(const source of sources){if(typeof source==='string'){wheel=source;break;}if(source&&typeof source==='object'){const key=fields.find(k=>source[k]!==undefined);if(key){wheel=source[key];break;}}}
+   if(wheel!==undefined&&wheel!=='lucky_spin_wheel'){const error=new Error('Wheel unavailable');error.status=400;throw error;}
+   const count=body.Count??body.count??body.SpinCount??body.spinCount??url.searchParams.get('count')??1;
+   if(Number(count)!==1){const error=new Error('Choose one free spin');error.status=400;throw error;}
+   return respondUser(await mutate(updated=>economy.luckySpin(updated,config)));
+  }
+  const purchase=route.match(/^\/economy\/purchase\/([^/]+)$/);
+  if(purchase){
+   const id=decodeURIComponent(purchase[1]);
+   if(id==='lucky_spin_wheel'){
+    if(Number(body.Count??body.count??url.searchParams.get('count')??1)!==1){const error=new Error('Choose one free spin');error.status=400;throw error;}
+    return respondUser(await mutate(updated=>economy.luckySpin(updated,config)));
+   }
+   return respondUser(await mutate(updated=>economy.skinSpin(updated,id,Number(body.Count??body.count??url.searchParams.get('count')??1),config)));
+  }
   const spin=route.match(/^\/economy\/(?:purchasedrop|skindrop|purchasegasha|purchasegacha)\/([^/]+)\/(\d+)$/);
   if(spin)return respondUser(await mutate(updated=>economy.skinSpin(updated,decodeURIComponent(spin[1]),Number(spin[2]),config)));
   const skin=route.match(/^\/economy\/purchaseskinv2\/([^/]+)$/);

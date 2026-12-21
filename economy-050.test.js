@@ -68,3 +68,26 @@ test('all sample pass rewards resolve to real 0.50 inventory items; Banana prece
 });
 
 test('tiers without free rewards use null for the 0.50 client and cannot be claimed',()=>{assert.equal(shared.BattlePass.Tiers[1].FreeReward,null);assert.throws(()=>e.claimPass(user(),{TierIndex:1,IsPremium:false},shared),/No reward/);});
+
+test('multi-spin records every duplicate and a non-stale reward identifier',()=>{
+ const s=structuredClone(shared),u=user();
+ const skin=s.Skins_v4.find(s=>s.Tier>0&&!s.Hidden&&!s.NoGacha&&s.SkinID!=='SKIN999');
+ s.Skins_v4=[skin];s.GeneralSettings.SkinDrops_v2.Purchases=[{ID:'COMMON',Prices:[{Currency:'gems',Amount:55}],Drops:[skin.Tier]}];
+ u.Skins.push(skin.SkinID);const dust=e.balance(u,'dust').Amount;
+ e.skinSpin(u,'common',3,s);assert.equal(u.RewardID,'deprecated');assert.equal(u.Rewards.length,3);
+ assert.equal(e.balance(u,'gems').Amount,2835);assert.equal(e.balance(u,'dust').Amount,dust+u.Rewards.reduce((n,r)=>n+r.duplicateCurrencyAmount,0));
+ assert(u.Rewards.every(r=>r.isDuplicatedOrigin&&r.TypeInfo===skin.SkinID));
+ e.skinSpin(u,'COMMON',1,s);assert.equal(u.RewardID,skin.SkinID);
+});
+test('invalid wheel pools and counts leave currency unchanged',()=>{
+ const s=structuredClone(shared),u=user(),before=structuredClone(u);
+ s.GeneralSettings.SkinDrops_v2.Purchases[0].Drops=[9999];
+ assert.throws(()=>e.skinSpin(u,s.GeneralSettings.SkinDrops_v2.Purchases[0].ID,1,s));assert.deepEqual(u,before);
+ for(const count of [0,-1,1.5,NaN,11])assert.throws(()=>e.skinSpin(u,'COMMON',count,shared));
+ assert.deepEqual(u,before);
+});
+test('free wheel honors zero odds, configured ranges and rejects invalid weights',()=>{
+ const s=structuredClone(shared);s.ShopDef.LuckySpinWheelPurchasableItems[0].rewards=[{type:'CURRENCY',typeInfo:'gems',min:999,max:999,chance:0},{type:'CURRENCY',typeInfo:'gems',min:11,max:12,chance:1}];
+ for(let i=0;i<20;i++){const u=user();e.luckySpin(u,s);assert([11,12].includes(u.Rewards[0].Amount));assert.equal(u.RewardID,'gems');}
+ for(const weight of [-1,NaN,Infinity,0]){s.ShopDef.LuckySpinWheelPurchasableItems[0].rewards=[{type:'CURRENCY',typeInfo:'gems',min:10,max:10,chance:weight}];const u=user(),before=structuredClone(u);assert.throws(()=>e.luckySpin(u,s));assert.deepEqual(u,before);}
+});
