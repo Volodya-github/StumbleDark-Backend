@@ -50,8 +50,9 @@ const server = http.createServer(async (req,res) => {
   if(route==='/collection-events/me') return send(res,200,{CollectionEvents:[]});
   if(route.startsWith('/game-events/me')) return send(res,200,{GameEvents:[],Progressions:[],Events:[]});
   const u=await accounts.find(device,auth.Id);
-  const config=is050?shared050:shared;
-  const respondUser=updated=>send(res,200,{User:forVersion(updated,is050?'0.50':null),Rewards:updated.Rewards||[],BattlePass:updated.BattlePass});
+  const client050=is050||String(auth.Version||body.Version||u?.Version||'').startsWith('0.50');
+  const config=client050?shared050:shared;
+  const respondUser=updated=>send(res,200,{User:forVersion(updated,client050?'0.50':null),Rewards:updated.Rewards||[],BattlePass:updated.BattlePass});
   const mutate=async fn=>{
    if(!u){const e=new Error('Login required');e.status=401;throw e;}
    return accounts.mutate(device,auth.Id,updated=>{updated.Rewards=[];economy.refresh(updated);return fn(updated);});

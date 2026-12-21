@@ -12637,7 +12637,9 @@
         "PurchasableItem": "COMMON",
         "RotationItemList": [],
         "Popup": false,
-        "Version": "0.50"
+        "Version": "0.50",
+        "StartDateTime": "2020-01-01T00:00:00Z",
+        "EndDateTime": "2099-01-01T00:00:00Z"
       },
       {
         "Id": "RARE",
@@ -12649,7 +12651,9 @@
         "PurchasableItem": "RARE",
         "RotationItemList": [],
         "Popup": false,
-        "Version": "0.50"
+        "Version": "0.50",
+        "StartDateTime": "2020-01-01T00:00:00Z",
+        "EndDateTime": "2099-01-01T00:00:00Z"
       },
       {
         "Id": "EPIC",
@@ -12661,7 +12665,9 @@
         "PurchasableItem": "EPIC",
         "RotationItemList": [],
         "Popup": false,
-        "Version": "0.50"
+        "Version": "0.50",
+        "StartDateTime": "2020-01-01T00:00:00Z",
+        "EndDateTime": "2099-01-01T00:00:00Z"
       }
     ],
     "LuckySpinWheelPurchasableItems": [
