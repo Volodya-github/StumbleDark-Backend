@@ -47,7 +47,7 @@ function claimPass(u,body,shared){
  const rewards=premium?tier.PremiumReward:tier.FreeReward;
  if(!Array.isArray(rewards)||!rewards.length)fail('No reward on this tier');
  if(u.BattlePass.PassTokens<tier.Tokens)fail('Earn more pass stars first');
- if(premium&&!u.BattlePass.HasPurchased)fail('Purchase VZ Pass first');
+ if(premium&&!u.BattlePass.HasPurchased)fail('Purchase ZENO PASS first');
  const claimed=premium?u.BattlePass.PremiumPassRewards:u.BattlePass.FreePassRewards;
  u.Rewards=[];if(claimed.includes(index))return;
  u.Rewards=rewards.map(r=>award(u,r,shared));claimed.push(index);syncPass(u);
