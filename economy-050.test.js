@@ -106,8 +106,11 @@ test('all special emotes are granted once to existing and new accounts',async()=
 });
 
 
-test('default player names use Zeno without formatting, while custom names survive',async()=>{
- const s=store();const u=await s.login('zeno-default');assert.equal(u.Username,'Zeno');assert(!/[<>]/.test(u.Username));
- assert.equal(applyPolicy({...u,Username:'VZLeague<sup><#fc9803>001'}).Username,'Zeno');
+test('default player names have stable yellow superscript IDs, while custom names survive',async()=>{
+ const s=store();const u=await s.login('zeno-default');assert.equal(u.Username,`Zeno<sup><color=yellow>${u.LeagueId}`);
+ assert.equal(applyPolicy({...u,LeagueId:'001',Username:'Zeno'}).Username,'Zeno<sup><color=yellow>001');
+ assert.equal(applyPolicy({...u,LeagueId:'002'}).Username,'Zeno<sup><color=yellow>002');
+ assert.equal(applyPolicy({...u,LeagueId:'003'}).Username,'Zeno<sup><color=yellow>003');
+ const again=await s.login('zeno-default');assert.equal(again.Username,u.Username);
  e.rename(u,'My Name');assert.equal(applyPolicy(u).Username,'My Name');
 });
