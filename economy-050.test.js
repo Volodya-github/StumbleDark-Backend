@@ -104,3 +104,10 @@ test('all special emotes are granted once to existing and new accounts',async()=
  e.claimPass(u,{TierIndex:28,IsPremium:true},shared);assert.equal(e.balance(u,'gems').Amount,before+500);
  e.claimPass(u,{TierIndex:28,IsPremium:true},shared);assert.equal(e.balance(u,'gems').Amount,before+500);
 });
+
+
+test('default player names use Zeno without formatting, while custom names survive',async()=>{
+ const s=store();const u=await s.login('zeno-default');assert.equal(u.Username,'Zeno');assert(!/[<>]/.test(u.Username));
+ assert.equal(applyPolicy({...u,Username:'VZLeague<sup><#fc9803>001'}).Username,'Zeno');
+ e.rename(u,'My Name');assert.equal(applyPolicy(u).Username,'My Name');
+});

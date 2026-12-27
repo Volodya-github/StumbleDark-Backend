@@ -4,7 +4,7 @@ const SPECIAL_EMOTES = Object.freeze(require('./shared-050.json').Emotes_v2.filt
 const STARTER_SKINS = Object.freeze(['SKIN1', 'SKIN2']);
 function formatUsername(id) {
  if(!/^\d{3}$/.test(id)) throw new Error('Invalid league ID');
- return `VZLeague<sup><#fc9803>${id}`;
+ return 'Zeno';
 }
 function applyPolicy(user) {
  const u=structuredClone(user);
